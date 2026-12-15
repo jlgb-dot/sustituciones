@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#16324f" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Asignación de sustituciones del profesorado ausente">
+  <title>Sustituciones</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%2316324f'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='sans-serif'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <a class="saltar" href="#principal">Saltar al contenido</a>
+  <header class="cabecera">
+    <h1>Sustituciones</h1>
+    <span id="curso" class="curso"></span>
+  </header>
+
+  <nav class="pestanas" aria-label="Secciones">
+    <button type="button" data-tab="hoy" aria-current="page"><span aria-hidden="true">🏫</span>Hoy</button>
+    <button type="button" data-tab="horarios"><span aria-hidden="true">🗓️</span>Horarios</button>
+    <button type="button" data-tab="ausencias"><span aria-hidden="true">📋</span>Ausencias</button>
+    <button type="button" data-tab="ajustes"><span aria-hidden="true">⚙️</span>Ajustes</button>
+  </nav>
+
+  <main id="principal">
+    <p id="cargando" class="aviso">Cargando horarios…</p>
+    <section id="vista-hoy" class="vista" hidden></section>
+    <section id="vista-horarios" class="vista" hidden></section>
+    <section id="vista-ausencias" class="vista" hidden></section>
+    <section id="vista-ajustes" class="vista" hidden></section>
+  </main>
+
+  <dialog id="dlg" aria-labelledby="dlg-titulo">
+    <form id="dlg-form" method="dialog" novalidate></form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/motor.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/almacen.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>

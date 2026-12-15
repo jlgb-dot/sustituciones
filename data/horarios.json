@@ -1,0 +1,8485 @@
+{
+ "_nota": "DATOS FICTICIOS DE EJEMPLO. Sustituir por el horario real del centro (ver README).",
+ "curso": "2026-2027",
+ "sesiones": [
+  {
+   "id": "1",
+   "inicio": "08:15",
+   "fin": "09:15"
+  },
+  {
+   "id": "2",
+   "inicio": "09:15",
+   "fin": "10:15"
+  },
+  {
+   "id": "3",
+   "inicio": "10:15",
+   "fin": "11:15"
+  },
+  {
+   "id": "R",
+   "inicio": "11:15",
+   "fin": "11:45",
+   "recreo": true
+  },
+  {
+   "id": "4",
+   "inicio": "11:45",
+   "fin": "12:45"
+  },
+  {
+   "id": "5",
+   "inicio": "12:45",
+   "fin": "13:45"
+  },
+  {
+   "id": "6",
+   "inicio": "13:45",
+   "fin": "14:45"
+  }
+ ],
+ "grupos": {
+  "1ºESO A": {
+   "tutor": "ALM",
+   "horario": {
+    "L1": [
+     {
+      "asig": "Música",
+      "prof": "VAL"
+     }
+    ],
+    "L2": [
+     {
+      "asig": "Biología",
+      "prof": "PAR"
+     }
+    ],
+    "L3": [
+     {
+      "asig": "Tecnología",
+      "prof": "ARA"
+     }
+    ],
+    "L4": [
+     {
+      "asig": "Inglés",
+      "prof": "HUE"
+     }
+    ],
+    "L5": [
+     {
+      "asig": "Lengua",
+      "prof": "ALM"
+     }
+    ],
+    "L6": [
+     {
+      "asig": "Biología",
+      "prof": "PAR"
+     }
+    ],
+    "M1": [
+     {
+      "asig": "Geografía",
+      "prof": "MAR"
+     }
+    ],
+    "M2": [
+     {
+      "asig": "Inglés",
+      "prof": "HUE"
+     }
+    ],
+    "M3": [
+     {
+      "asig": "Francés",
+      "prof": "BRA"
+     },
+     {
+      "asig": "Refuerzo",
+      "prof": "FLO"
+     }
+    ],
+    "M4": [
+     {
+      "asig": "Tecnología",
+      "prof": "ARA"
+     }
+    ],
+    "M5": [
+     {
+      "asig": "Matemáticas",
+      "prof": "ESC"
+     }
+    ],
+    "M6": [
+     {
+      "asig": "Lengua",
+      "prof": "ALM"
+     }
+    ],
+    "X1": [
+     {
+      "asig": "EF",
+      "prof": "TOR"
+     }
+    ],
+    "X2": [
+     {
+      "asig": "Matemáticas",
+      "prof": "ESC"
+     }
+    ],
+    "X3": [
+     {
+      "asig": "Plástica",
+      "prof": "VIC"
+     }
+    ],
+    "X4": [
+     {
+      "asig": "Música",
+      "prof": "VAL"
+     }
+    ],
+    "X5": [
+     {
+      "asig": "Francés",
+      "prof": "BRA"
+     },
+     {
+      "asig": "Refuerzo",
+      "prof": "FLO"
+     }
+    ],
+    "X6": [
+     {
+      "asig": "Geografía",
+      "prof": "MAR"
+     }
+    ],
+    "J1": [
+     {
+      "asig": "Plástica",
+      "prof": "VIC"
+     }
+    ],
+    "J2": [
+     {
+      "asig": "Inglés",
+      "prof": "HUE"
+     }
+    ],
+    "J3": [
+     {
+      "asig": "Religión",
+      "prof": "CAM"
+     },
+     {
+      "asig": "Atención Educativa",
+      "prof": "ORI"
+     }
+    ],
+    "J4": [
+     {
+      "asig": "Biología",
+      "prof": "PAR"
+     }
+    ],
+    "J5": [
+     {
+      "asig": "Lengua",
+      "prof": "ALM"
+     }
+    ],
+    "J6": [
+     {
+      "asig": "Matemáticas",
+      "prof": "ESC"
+     }
+    ],
+    "V1": [
+     {
+      "asig": "EF",
+      "prof": "TOR"
+     }
+    ],
+    "V2": [
+     {
+      "asig": "Lengua",
+      "prof": "ALM"
+     }
+    ],
+    "V3": [
+     {
+      "asig": "Tutoría",
+      "prof": "ALM"
+     }
+    ],
+    "V4": [
+     {
+      "asig": "Geografía",
+      "prof": "MAR"
+     }
+    ],
+    "V5": [
+     {
+      "asig": "Inglés",
+      "prof": "HUE"
+     }
+    ],
+    "V6": [
+     {
+      "asig": "Matemáticas",
+      "prof": "ESC"
+     }
+    ]
+   }
+  },
+  "1ºESO B": {
+   "tutor": "DEL",
+   "horario": {
+    "L1": [
+     {
+      "asig": "Lengua",
+      "prof": "DEL"
+     }
+    ],
+    "L2": [
+     {
+      "asig": "Inglés",
+      "prof": "IGL"
+     }
+    ],
+    "L3": [
+     {
+      "asig": "Francés",
+      "prof": "BRA"
+     },
+     {
+      "asig": "Refuerzo",
+      "prof": "GOM"
+     }
+    ],
+    "L4": [
+     {
+      "asig": "Biología",
+      "prof": "QUI"
+     }
+    ],
+    "L5": [
+     {
+      "asig": "Matemáticas",
+      "prof": "FER"
+     }
+    ],
+    "L6": [
+     {
+      "asig": "Plástica",
+      "prof": "VIC"
+     }
+    ],
+    "M1": [
+     {
+      "asig": "Religión",
+      "prof": "CAM"
+     },
+     {
+      "asig": "Atención Educativa",
+      "prof": "DUR"
+     }
+    ],
+    "M2": [
+     {
+      "asig": "Francés",
+      "prof": "BRA"
+     },
+     {
+      "asig": "Refuerzo",
+      "prof": "GOM"
+     }
+    ],
+    "M3": [
+     {
+      "asig": "Geografía",
+      "prof": "ORT"
+     }
+    ],
+    "M4": [
+     {
+      "asig": "Lengua",
+      "prof": "DEL"
+     }
+    ],
+    "M5": [
+     {
+      "asig": "Matemáticas",
+      "prof": "FER"
+     }
+    ],
+    "M6": [
+     {
+      "asig": "Tecnología",
+      "prof": "ZAM"
+     }
+    ],
+    "X1": [
+     {
+      "asig": "Lengua",
+      "prof": "DEL"
+     }
+    ],
+    "X2": [
+     {
+      "asig": "Matemáticas",
+      "prof": "FER"
+     }
+    ],
+    "X3": [
+     {
+      "asig": "EF",
+      "prof": "URB"
+     }
+    ],
+    "X4": [
+     {
+      "asig": "Tutoría",
+      "prof": "DEL"
+     }
+    ],
+    "X5": [
+     {
+      "asig": "Geografía",
+      "prof": "ORT"
+     }
+    ],
+    "X6": [
+     {
+      "asig": "Inglés",
+      "prof": "IGL"
+     }
+    ],
+    "J1": [
+     {
+      "asig": "Inglés",
+      "prof": "IGL"
+     }
+    ],
+    "J2": [
+     {
+      "asig": "Geografía",
+      "prof": "ORT"
+     }
+    ],
+    "J3": [
+     {
+      "asig": "EF",
+      "prof": "URB"
+     }
+    ],
+    "J4": [
+     {
+      "asig": "Música",
+      "prof": "VAL"
+     }
+    ],
+    "J5": [
+     {
+      "asig": "Matemáticas",
+      "prof": "FER"
+     }
+    ],
+    "J6": [
+     {
+      "asig": "Biología",
+      "prof": "QUI"
+     }
+    ],
+    "V1": [
+     {
+      "asig": "Tecnología",
+      "prof": "ZAM"
+     }
+    ],
+    "V2": [
+     {
+      "asig": "Plástica",
+      "prof": "VIC"
+     }
+    ],
+    "V3": [
+     {
+      "asig": "Biología",
+      "prof": "QUI"
+     }
+    ],
+    "V4": [
+     {
+      "asig": "Lengua",
+      "prof": "DEL"
+     }
+    ],
+    "V5": [
+     {
+      "asig": "Inglés",
+      "prof": "IGL"
+     }
+    ],
+    "V6": [
+     {
+      "asig": "Música",
+      "prof": "VAL"
+     }
+    ]
+   }
+  },
+  "2ºESO A": {
+   "tutor": "CAS",
+   "horario": {
+    "L1": [
+     {
+      "asig": "Matemáticas",
+      "prof": "HER"
+     }
+    ],
+    "L2": [
+     {
+      "asig": "Plástica",
+      "prof": "VIC"
+     }
+    ],
+    "L3": [
+     {
+      "asig": "Inglés",
+      "prof": "LOP"
+     }
+    ],
+    "L4": [
+     {
+      "asig": "Música",
+      "prof": "VAL"
+     }
+    ],
+    "L5": [
+     {
+      "asig": "Tecnología",
+      "prof": "ARA"
+     }
+    ],
+    "L6": [
+     {
+      "asig": "Francés",
+      "prof": "BRA"
+     },
+     {
+      "asig": "Refuerzo",
+      "prof": "FLO"
+     }
+    ],
+    "M1": [
+     {
+      "asig": "Lengua",
+      "prof": "CAS"
+     }
+    ],
+    "M2": [
+     {
+      "asig": "Inglés",
+      "prof": "LOP"
+     }
+    ],
+    "M3": [
+     {
+      "asig": "Matemáticas",
+      "prof": "HER"
+     }
+    ],
+    "M4": [
+     {
+      "asig": "Geografía",
+      "prof": "NAV"
+     }
+    ],
+    "M5": [
+     {
+      "asig": "Religión",
+      "prof": "CAM"
+     },
+     {
+      "asig": "Atención Educativa",
+      "prof": "ORI"
+     }
+    ],
+    "M6": [
+     {
+      "asig": "EF",
+      "prof": "TOR"
+     }
+    ],
+    "X1": [
+     {
+      "asig": "FyQ",
+      "prof": "RAM"
+     }
+    ],
+    "X2": [
+     {
+      "asig": "Lengua",
+      "prof": "CAS"
+     }
+    ],
+    "X3": [
+     {
+      "asig": "Tecnología",
+      "prof": "ARA"
+     }
+    ],
+    "X4": [
+     {
+      "asig": "Inglés",
+      "prof": "LOP"
+     }
+    ],
+    "X5": [
+     {
+      "asig": "Matemáticas",
+      "prof": "HER"
+     }
+    ],
+    "X6": [
+     {
+      "asig": "Geografía",
+      "prof": "NAV"
+     }
+    ],
+    "J1": [
+     {
+      "asig": "EF",
+      "prof": "TOR"
+     }
+    ],
+    "J2": [
+     {
+      "asig": "FyQ",
+      "prof": "RAM"
+     }
+    ],
+    "J3": [
+     {
+      "asig": "Geografía",
+      "prof": "NAV"
+     }
+    ],
+    "J4": [
+     {
+      "asig": "Matemáticas",
+      "prof": "HER"
+     }
+    ],
+    "J5": [
+     {
+      "asig": "Lengua",
+      "prof": "CAS"
+     }
+    ],
+    "J6": [
+     {
+      "asig": "Plástica",
+      "prof": "VIC"
+     }
+    ],
+    "V1": [
+     {
+      "asig": "FyQ",
+      "prof": "RAM"
+     }
+    ],
+    "V2": [
+     {
+      "asig": "Matemáticas",
+      "prof": "HER"
+     }
+    ],
+    "V3": [
+     {
+      "asig": "Música",
+      "prof": "VAL"
+     }
+    ],
+    "V4": [
+     {
+      "asig": "Lengua",
+      "prof": "CAS"
+     }
+    ],
+    "V5": [
+     {
+      "asig": "Tutoría",
+      "prof": "CAS"
+     }
+    ],
+    "V6": [
+     {
+      "asig": "Francés",
+      "prof": "BRA"
+     },
+     {
+      "asig": "Refuerzo",
+      "prof": "FLO"
+     }
+    ]
+   }
+  },
+  "2ºESO B": {
+   "tutor": "BEN",
+   "horario": {
+    "L1": [
+     {
+      "asig": "Lengua",
+      "prof": "BEN"
+     }
+    ],
+    "L2": [
+     {
+      "asig": "Matemáticas",
+      "prof": "GAL"
+     }
+    ],
+    "L3": [
+     {
+      "asig": "Religión",
+      "prof": "CAM"
+     },
+     {
+      "asig": "Atención Educativa",
+      "prof": "DUR"
+     }
+    ],
+    "L4": [
+     {
+      "asig": "FyQ",
+      "prof": "SAL"
+     }
+    ],
+    "L5": [
+     {
+      "asig": "Música",
+      "prof": "VAL"
+     }
+    ],
+    "L6": [
+     {
+      "asig": "Inglés",
+      "prof": "JIM"
+     }
+    ],
+    "M1": [
+     {
+      "asig": "Tutoría",
+      "prof": "BEN"
+     }
+    ],
+    "M2": [
+     {
+      "asig": "Lengua",
+      "prof": "BEN"
+     }
+    ],
+    "M3": [
+     {
+      "asig": "Matemáticas",
+      "prof": "GAL"
+     }
+    ],
+    "M4": [
+     {
+      "asig": "Tecnología",
+      "prof": "ZAM"
+     }
+    ],
+    "M5": [
+     {
+      "asig": "Plástica",
+      "prof": "VIC"
+     }
+    ],
+    "M6": [
+     {
+      "asig": "Geografía",
+      "prof": "NAV"
+     }
+    ],
+    "X1": [
+     {
+      "asig": "Geografía",
+      "prof": "NAV"
+     }
+    ],
+    "X2": [
+     {
+      "asig": "Inglés",
+      "prof": "JIM"
+     }
+    ],
+    "X3": [
+     {
+      "asig": "Francés",
+      "prof": "BRA"
+     },
+     {
+      "asig": "Refuerzo",
+      "prof": "GOM"
+     }
+    ],
+    "X4": [
+     {
+      "asig": "EF",
+      "prof": "URB"
+     }
+    ],
+    "X5": [
+     {
+      "asig": "Plástica",
+      "prof": "VIC"
+     }
+    ],
+    "X6": [
+     {
+      "asig": "FyQ",
+      "prof": "SAL"
+     }
+    ],
+    "J1": [
+     {
+      "asig": "Matemáticas",
+      "prof": "GAL"
+     }
+    ],
+    "J2": [
+     {
+      "asig": "Geografía",
+      "prof": "NAV"
+     }
+    ],
+    "J3": [
+     {
+      "asig": "Matemáticas",
+      "prof": "GAL"
+     }
+    ],
+    "J4": [
+     {
+      "asig": "Lengua",
+      "prof": "BEN"
+     }
+    ],
+    "J5": [
+     {
+      "asig": "Inglés",
+      "prof": "JIM"
+     }
+    ],
+    "J6": [
+     {
+      "asig": "EF",
+      "prof": "URB"
+     }
+    ],
+    "V1": [
+     {
+      "asig": "Francés",
+      "prof": "BRA"
+     },
+     {
+      "asig": "Refuerzo",
+      "prof": "GOM"
+     }
+    ],
+    "V2": [
+     {
+      "asig": "Tecnología",
+      "prof": "ZAM"
+     }
+    ],
+    "V3": [
+     {
+      "asig": "Lengua",
+      "prof": "BEN"
+     }
+    ],
+    "V4": [
+     {
+      "asig": "FyQ",
+      "prof": "SAL"
+     }
+    ],
+    "V5": [
+     {
+      "asig": "Música",
+      "prof": "VAL"
+     }
+    ],
+    "V6": [
+     {
+      "asig": "Matemáticas",
+      "prof": "GAL"
+     }
+    ]
+   }
+  },
+  "3ºESO A": {
+   "tutor": "FER",
+   "horario": {
+    "L1": [
+     {
+      "asig": "EF",
+      "prof": "TOR"
+     }
+    ],
+    "L2": [
+     {
+      "asig": "Lengua",
+      "prof": "CAS"
+     }
+    ],
+    "L3": [
+     {
+      "asig": "Matemáticas",
+      "prof": "FER"
+     }
+    ],
+    "L4": [
+     {
+      "asig": "Francés",
+      "prof": "BRA"
+     },
+     {
+      "asig": "Cultura Clásica",
+      "prof": "DEL"
+     }
+    ],
+    "L5": [
+     {
+      "asig": "FyQ",
+      "prof": "RAM"
+     }
+    ],
+    "L6": [
+     {
+      "asig": "Inglés",
+      "prof": "LOP"
+     }
+    ],
+    "M1": [
+     {
+      "asig": "Educación Ciudadanía",
+      "prof": "NAV"
+     }
+    ],
+    "M2": [
+     {
+      "asig": "Geografía",
+      "prof": "MAR"
+     }
+    ],
+    "M3": [
+     {
+      "asig": "Biología",
+      "prof": "PAR"
+     }
+    ],
+    "M4": [
+     {
+      "asig": "Música",
+      "prof": "VAL"
+     }
+    ],
+    "M5": [
+     {
+      "asig": "Tecnología",
+      "prof": "ARA"
+     }
+    ],
+    "M6": [
+     {
+      "asig": "FyQ",
+      "prof": "RAM"
+     }
+    ],
+    "X1": [
+     {
+      "asig": "Música",
+      "prof": "VAL"
+     }
+    ],
+    "X2": [
+     {
+      "asig": "Inglés",
+      "prof": "LOP"
+     }
+    ],
+    "X3": [
+     {
+      "asig": "Religión",
+      "prof": "CAM"
+     },
+     {
+      "asig": "Atención Educativa",
+      "prof": "DUR"
+     }
+    ],
+    "X4": [
+     {
+      "asig": "FyQ",
+      "prof": "RAM"
+     }
+    ],
+    "X5": [
+     {
+      "asig": "Matemáticas",
+      "prof": "FER"
+     }
+    ],
+    "X6": [
+     {
+      "asig": "Lengua",
+      "prof": "CAS"
+     }
+    ],
+    "J1": [
+     {
+      "asig": "Geografía",
+      "prof": "MAR"
+     }
+    ],
+    "J2": [
+     {
+      "asig": "Matemáticas",
+      "prof": "FER"
+     }
+    ],
+    "J3": [
+     {
+      "asig": "Tecnología",
+      "prof": "ARA"
+     }
+    ],
+    "J4": [
+     {
+      "asig": "Lengua",
+      "prof": "CAS"
+     }
+    ],
+    "J5": [
+     {
+      "asig": "Francés",
+      "prof": "BRA"
+     },
+     {
+      "asig": "Cultura Clásica",
+      "prof": "DEL"
+     }
+    ],
+    "J6": [
+     {
+      "asig": "Geografía",
+      "prof": "MAR"
+     }
+    ],
+    "V1": [
+     {
+      "asig": "Inglés",
+      "prof": "LOP"
+     }
+    ],
+    "V2": [
+     {
+      "asig": "Lengua",
+      "prof": "CAS"
+     }
+    ],
+    "V3": [
+     {
+      "asig": "EF",
+      "prof": "TOR"
+     }
+    ],
+    "V4": [
+     {
+      "asig": "Biología",
+      "prof": "PAR"
+     }
+    ],
+    "V5": [
+     {
+      "asig": "Tutoría",
+      "prof": "FER"
+     }
+    ],
+    "V6": [
+     {
+      "asig": "Matemáticas",
+      "prof": "FER"
+     }
+    ]
+   }
+  },
+  "3ºESO B": {
+   "tutor": "GOM",
+   "horario": {
+    "L1": [
+     {
+      "asig": "Geografía",
+      "prof": "ORT"
+     }
+    ],
+    "L2": [
+     {
+      "asig": "Tutoría",
+      "prof": "GOM"
+     }
+    ],
+    "L3": [
+     {
+      "asig": "Música",
+      "prof": "VAL"
+     }
+    ],
+    "L4": [
+     {
+      "asig": "Educación Ciudadanía",
+      "prof": "NAV"
+     }
+    ],
+    "L5": [
+     {
+      "asig": "Inglés",
+      "prof": "JIM"
+     }
+    ],
+    "L6": [
+     {
+      "asig": "Lengua",
+      "prof": "ALM"
+     }
+    ],
+    "M1": [
+     {
+      "asig": "Matemáticas",
+      "prof": "GOM"
+     }
+    ],
+    "M2": [
+     {
+      "asig": "Tecnología",
+      "prof": "ZAM"
+     }
+    ],
+    "M3": [
+     {
+      "asig": "EF",
+      "prof": "URB"
+     }
+    ],
+    "M4": [
+     {
+      "asig": "Lengua",
+      "prof": "ALM"
+     }
+    ],
+    "M5": [
+     {
+      "asig": "Lengua",
+      "prof": "ALM"
+     }
+    ],
+    "M6": [
+     {
+      "asig": "Francés",
+      "prof": "BRA"
+     },
+     {
+      "asig": "Cultura Clásica",
+      "prof": "DEL"
+     }
+    ],
+    "X1": [
+     {
+      "asig": "Geografía",
+      "prof": "ORT"
+     }
+    ],
+    "X2": [
+     {
+      "asig": "Música",
+      "prof": "VAL"
+     }
+    ],
+    "X3": [
+     {
+      "asig": "FyQ",
+      "prof": "SAL"
+     }
+    ],
+    "X4": [
+     {
+      "asig": "Matemáticas",
+      "prof": "GOM"
+     }
+    ],
+    "X5": [
+     {
+      "asig": "Tecnología",
+      "prof": "ZAM"
+     }
+    ],
+    "X6": [
+     {
+      "asig": "Religión",
+      "prof": "CAM"
+     },
+     {
+      "asig": "Atención Educativa",
+      "prof": "ORI"
+     }
+    ],
+    "J1": [
+     {
+      "asig": "FyQ",
+      "prof": "SAL"
+     }
+    ],
+    "J2": [
+     {
+      "asig": "Lengua",
+      "prof": "ALM"
+     }
+    ],
+    "J3": [
+     {
+      "asig": "Matemáticas",
+      "prof": "GOM"
+     }
+    ],
+    "J4": [
+     {
+      "asig": "Geografía",
+      "prof": "ORT"
+     }
+    ],
+    "J5": [
+     {
+      "asig": "Biología",
+      "prof": "QUI"
+     }
+    ],
+    "J6": [
+     {
+      "asig": "Inglés",
+      "prof": "JIM"
+     }
+    ],
+    "V1": [
+     {
+      "asig": "Inglés",
+      "prof": "JIM"
+     }
+    ],
+    "V2": [
+     {
+      "asig": "Matemáticas",
+      "prof": "GOM"
+     }
+    ],
+    "V3": [
+     {
+      "asig": "EF",
+      "prof": "URB"
+     }
+    ],
+    "V4": [
+     {
+      "asig": "Biología",
+      "prof": "QUI"
+     }
+    ],
+    "V5": [
+     {
+      "asig": "Francés",
+      "prof": "BRA"
+     },
+     {
+      "asig": "Cultura Clásica",
+      "prof": "DEL"
+     }
+    ],
+    "V6": [
+     {
+      "asig": "FyQ",
+      "prof": "SAL"
+     }
+    ]
+   }
+  },
+  "4ºESO A": {
+   "tutor": "IGL",
+   "horario": {
+    "L1": [
+     {
+      "asig": "Inglés",
+      "prof": "IGL"
+     }
+    ],
+    "L2": [
+     {
+      "asig": "FyQ",
+      "prof": "SAL"
+     },
+     {
+      "asig": "TIC",
+      "prof": "ARA"
+     },
+     {
+      "asig": "Francés",
+      "prof": "BRA"
+     }
+    ],
+    "L3": [
+     {
+      "asig": "Matemáticas",
+      "prof": "ESC"
+     }
+    ],
+    "L4": [
+     {
+      "asig": "Lengua",
+      "prof": "BEN"
+     }
+    ],
+    "L5": [
+     {
+      "asig": "Biología",
+      "prof": "PAR"
+     },
+     {
+      "asig": "Economía",
+      "prof": "EST"
+     },
+     {
+      "asig": "Latín",
+      "prof": "DEL"
+     }
+    ],
+    "L6": [
+     {
+      "asig": "Geografía",
+      "prof": "ORT"
+     }
+    ],
+    "M1": [
+     {
+      "asig": "EF",
+      "prof": "TOR"
+     }
+    ],
+    "M2": [
+     {
+      "asig": "Biología",
+      "prof": "PAR"
+     },
+     {
+      "asig": "Economía",
+      "prof": "EST"
+     },
+     {
+      "asig": "Latín",
+      "prof": "DEL"
+     }
+    ],
+    "M3": [
+     {
+      "asig": "Música",
+      "prof": "VAL"
+     },
+     {
+      "asig": "Plástica",
+      "prof": "VIC"
+     },
+     {
+      "asig": "Tecnología",
+      "prof": "ZAM"
+     }
+    ],
+    "M4": [
+     {
+      "asig": "Inglés",
+      "prof": "IGL"
+     }
+    ],
+    "M5": [
+     {
+      "asig": "Inglés",
+      "prof": "IGL"
+     }
+    ],
+    "M6": [
+     {
+      "asig": "Lengua",
+      "prof": "BEN"
+     }
+    ],
+    "X1": [
+     {
+      "asig": "FyQ",
+      "prof": "SAL"
+     },
+     {
+      "asig": "TIC",
+      "prof": "ARA"
+     },
+     {
+      "asig": "Francés",
+      "prof": "BRA"
+     }
+    ],
+    "X2": [
+     {
+      "asig": "Lengua",
+      "prof": "BEN"
+     }
+    ],
+    "X3": [
+     {
+      "asig": "Geografía",
+      "prof": "ORT"
+     }
+    ],
+    "X4": [
+     {
+      "asig": "Religión",
+      "prof": "CAM"
+     },
+     {
+      "asig": "Atención Educativa",
+      "prof": "DUR"
+     }
+    ],
+    "X5": [
+     {
+      "asig": "Matemáticas",
+      "prof": "ESC"
+     }
+    ],
+    "X6": [
+     {
+      "asig": "Música",
+      "prof": "VAL"
+     },
+     {
+      "asig": "Plástica",
+      "prof": "VIC"
+     },
+     {
+      "asig": "Tecnología",
+      "prof": "ZAM"
+     }
+    ],
+    "J1": [
+     {
+      "asig": "Biología",
+      "prof": "PAR"
+     },
+     {
+      "asig": "Economía",
+      "prof": "EST"
+     },
+     {
+      "asig": "Latín",
+      "prof": "DEL"
+     }
+    ],
+    "J2": [
+     {
+      "asig": "Digitalización",
+      "prof": "HER"
+     }
+    ],
+    "J3": [
+     {
+      "asig": "Música",
+      "prof": "VAL"
+     },
+     {
+      "asig": "Plástica",
+      "prof": "VIC"
+     },
+     {
+      "asig": "Tecnología",
+      "prof": "ZAM"
+     }
+    ],
+    "J4": [
+     {
+      "asig": "Inglés",
+      "prof": "IGL"
+     }
+    ],
+    "J5": [
+     {
+      "asig": "Matemáticas",
+      "prof": "ESC"
+     }
+    ],
+    "J6": [
+     {
+      "asig": "FyQ",
+      "prof": "SAL"
+     },
+     {
+      "asig": "TIC",
+      "prof": "ARA"
+     },
+     {
+      "asig": "Francés",
+      "prof": "BRA"
+     }
+    ],
+    "V1": [
+     {
+      "asig": "Matemáticas",
+      "prof": "ESC"
+     }
+    ],
+    "V2": [
+     {
+      "asig": "Tutoría",
+      "prof": "IGL"
+     }
+    ],
+    "V3": [
+     {
+      "asig": "Geografía",
+      "prof": "ORT"
+     }
+    ],
+    "V4": [
+     {
+      "asig": "EF",
+      "prof": "TOR"
+     }
+    ],
+    "V5": [
+     {
+      "asig": "Lengua",
+      "prof": "BEN"
+     }
+    ],
+    "V6": [
+     {
+      "asig": "Digitalización",
+      "prof": "HER"
+     }
+    ]
+   }
+  },
+  "4ºESO B": {
+   "tutor": "HUE",
+   "horario": {
+    "L1": [
+     {
+      "asig": "Inglés",
+      "prof": "HUE"
+     }
+    ],
+    "L2": [
+     {
+      "asig": "FyQ",
+      "prof": "SAL"
+     },
+     {
+      "asig": "TIC",
+      "prof": "ARA"
+     },
+     {
+      "asig": "Francés",
+      "prof": "BRA"
+     }
+    ],
+    "L3": [
+     {
+      "asig": "Lengua",
+      "prof": "DEL"
+     }
+    ],
+    "L4": [
+     {
+      "asig": "Geografía",
+      "prof": "MAR"
+     }
+    ],
+    "L5": [
+     {
+      "asig": "Biología",
+      "prof": "PAR"
+     },
+     {
+      "asig": "Economía",
+      "prof": "EST"
+     },
+     {
+      "asig": "Latín",
+      "prof": "DEL"
+     }
+    ],
+    "L6": [
+     {
+      "asig": "Religión",
+      "prof": "CAM"
+     },
+     {
+      "asig": "Atención Educativa",
+      "prof": "ORI"
+     }
+    ],
+    "M1": [
+     {
+      "asig": "Matemáticas",
+      "prof": "GAL"
+     }
+    ],
+    "M2": [
+     {
+      "asig": "Biología",
+      "prof": "PAR"
+     },
+     {
+      "asig": "Economía",
+      "prof": "EST"
+     },
+     {
+      "asig": "Latín",
+      "prof": "DEL"
+     }
+    ],
+    "M3": [
+     {
+      "asig": "Música",
+      "prof": "VAL"
+     },
+     {
+      "asig": "Plástica",
+      "prof": "VIC"
+     },
+     {
+      "asig": "Tecnología",
+      "prof": "ZAM"
+     }
+    ],
+    "M4": [
+     {
+      "asig": "Inglés",
+      "prof": "HUE"
+     }
+    ],
+    "M5": [
+     {
+      "asig": "Geografía",
+      "prof": "MAR"
+     }
+    ],
+    "M6": [
+     {
+      "asig": "Matemáticas",
+      "prof": "GAL"
+     }
+    ],
+    "X1": [
+     {
+      "asig": "FyQ",
+      "prof": "SAL"
+     },
+     {
+      "asig": "TIC",
+      "prof": "ARA"
+     },
+     {
+      "asig": "Francés",
+      "prof": "BRA"
+     }
+    ],
+    "X2": [
+     {
+      "asig": "Lengua",
+      "prof": "DEL"
+     }
+    ],
+    "X3": [
+     {
+      "asig": "Matemáticas",
+      "prof": "GAL"
+     }
+    ],
+    "X4": [
+     {
+      "asig": "Digitalización",
+      "prof": "ZAM"
+     }
+    ],
+    "X5": [
+     {
+      "asig": "Inglés",
+      "prof": "HUE"
+     }
+    ],
+    "X6": [
+     {
+      "asig": "Música",
+      "prof": "VAL"
+     },
+     {
+      "asig": "Plástica",
+      "prof": "VIC"
+     },
+     {
+      "asig": "Tecnología",
+      "prof": "ZAM"
+     }
+    ],
+    "J1": [
+     {
+      "asig": "Biología",
+      "prof": "PAR"
+     },
+     {
+      "asig": "Economía",
+      "prof": "EST"
+     },
+     {
+      "asig": "Latín",
+      "prof": "DEL"
+     }
+    ],
+    "J2": [
+     {
+      "asig": "EF",
+      "prof": "URB"
+     }
+    ],
+    "J3": [
+     {
+      "asig": "Música",
+      "prof": "VAL"
+     },
+     {
+      "asig": "Plástica",
+      "prof": "VIC"
+     },
+     {
+      "asig": "Tecnología",
+      "prof": "ZAM"
+     }
+    ],
+    "J4": [
+     {
+      "asig": "Digitalización",
+      "prof": "ZAM"
+     }
+    ],
+    "J5": [
+     {
+      "asig": "Tutoría",
+      "prof": "HUE"
+     }
+    ],
+    "J6": [
+     {
+      "asig": "FyQ",
+      "prof": "SAL"
+     },
+     {
+      "asig": "TIC",
+      "prof": "ARA"
+     },
+     {
+      "asig": "Francés",
+      "prof": "BRA"
+     }
+    ],
+    "V1": [
+     {
+      "asig": "Matemáticas",
+      "prof": "GAL"
+     }
+    ],
+    "V2": [
+     {
+      "asig": "Geografía",
+      "prof": "MAR"
+     }
+    ],
+    "V3": [
+     {
+      "asig": "Lengua",
+      "prof": "DEL"
+     }
+    ],
+    "V4": [
+     {
+      "asig": "Inglés",
+      "prof": "HUE"
+     }
+    ],
+    "V5": [
+     {
+      "asig": "EF",
+      "prof": "URB"
+     }
+    ],
+    "V6": [
+     {
+      "asig": "Lengua",
+      "prof": "DEL"
+     }
+    ]
+   }
+  },
+  "1ºBach A": {
+   "tutor": "DUR",
+   "horario": {
+    "L1": [
+     {
+      "asig": "Religión",
+      "prof": "CAM"
+     },
+     {
+      "asig": "Atención Educativa",
+      "prof": "ORI"
+     }
+    ],
+    "L2": [
+     {
+      "asig": "Matemáticas",
+      "prof": "HER"
+     }
+    ],
+    "L3": [
+     {
+      "asig": "Lengua",
+      "prof": "CAS"
+     }
+    ],
+    "L4": [
+     {
+      "asig": "EF",
+      "prof": "TOR"
+     }
+    ],
+    "L5": [
+     {
+      "asig": "FyQ",
+      "prof": "SAL"
+     }
+    ],
+    "L6": [
+     {
+      "asig": "Biología Bach",
+      "prof": "QUI"
+     }
+    ],
+    "M1": [
+     {
+      "asig": "Inglés",
+      "prof": "LOP"
+     }
+    ],
+    "M2": [
+     {
+      "asig": "Biología Bach",
+      "prof": "QUI"
+     }
+    ],
+    "M3": [
+     {
+      "asig": "EF",
+      "prof": "TOR"
+     }
+    ],
+    "M4": [
+     {
+      "asig": "Anatomía",
+      "prof": "PAR"
+     }
+    ],
+    "M5": [
+     {
+      "asig": "Matemáticas",
+      "prof": "HER"
+     }
+    ],
+    "M6": [
+     {
+      "asig": "Tutoría",
+      "prof": "DUR"
+     }
+    ],
+    "X1": [
+     {
+      "asig": "Filosofía",
+      "prof": "DUR"
+     }
+    ],
+    "X2": [
+     {
+      "asig": "Matemáticas",
+      "prof": "HER"
+     }
+    ],
+    "X3": [
+     {
+      "asig": "Lengua",
+      "prof": "CAS"
+     }
+    ],
+    "X4": [
+     {
+      "asig": "Biología Bach",
+      "prof": "QUI"
+     }
+    ],
+    "X5": [
+     {
+      "asig": "FyQ",
+      "prof": "SAL"
+     }
+    ],
+    "X6": [
+     {
+      "asig": "Biología Bach",
+      "prof": "QUI"
+     }
+    ],
+    "J1": [
+     {
+      "asig": "Lengua",
+      "prof": "CAS"
+     }
+    ],
+    "J2": [
+     {
+      "asig": "Filosofía",
+      "prof": "DUR"
+     }
+    ],
+    "J3": [
+     {
+      "asig": "FyQ",
+      "prof": "SAL"
+     }
+    ],
+    "J4": [
+     {
+      "asig": "Francés",
+      "prof": "BRA"
+     },
+     {
+      "asig": "TIC",
+      "prof": "ARA"
+     }
+    ],
+    "J5": [
+     {
+      "asig": "Inglés",
+      "prof": "LOP"
+     }
+    ],
+    "J6": [
+     {
+      "asig": "Matemáticas",
+      "prof": "HER"
+     }
+    ],
+    "V1": [
+     {
+      "asig": "Filosofía",
+      "prof": "DUR"
+     }
+    ],
+    "V2": [
+     {
+      "asig": "FyQ",
+      "prof": "SAL"
+     }
+    ],
+    "V3": [
+     {
+      "asig": "Anatomía",
+      "prof": "PAR"
+     }
+    ],
+    "V4": [
+     {
+      "asig": "Francés",
+      "prof": "BRA"
+     },
+     {
+      "asig": "TIC",
+      "prof": "ARA"
+     }
+    ],
+    "V5": [
+     {
+      "asig": "Inglés",
+      "prof": "LOP"
+     }
+    ],
+    "V6": [
+     {
+      "asig": "Lengua",
+      "prof": "CAS"
+     }
+    ]
+   }
+  },
+  "1ºBach B": {
+   "tutor": "JIM",
+   "horario": {
+    "L1": [
+     {
+      "asig": "Francés",
+      "prof": "BRA"
+     },
+     {
+      "asig": "TIC",
+      "prof": "ZAM"
+     }
+    ],
+    "L2": [
+     {
+      "asig": "Inglés",
+      "prof": "JIM"
+     }
+    ],
+    "L3": [
+     {
+      "asig": "Lengua",
+      "prof": "BEN"
+     }
+    ],
+    "L4": [
+     {
+      "asig": "Economía",
+      "prof": "EST"
+     }
+    ],
+    "L5": [
+     {
+      "asig": "Filosofía",
+      "prof": "DUR"
+     }
+    ],
+    "L6": [
+     {
+      "asig": "EF",
+      "prof": "URB"
+     }
+    ],
+    "M1": [
+     {
+      "asig": "EF",
+      "prof": "URB"
+     }
+    ],
+    "M2": [
+     {
+      "asig": "Filosofía",
+      "prof": "DUR"
+     }
+    ],
+    "M3": [
+     {
+      "asig": "Economía",
+      "prof": "EST"
+     }
+    ],
+    "M4": [
+     {
+      "asig": "Matemáticas CCSS",
+      "prof": "FER"
+     }
+    ],
+    "M5": [
+     {
+      "asig": "Lengua",
+      "prof": "BEN"
+     }
+    ],
+    "M6": [
+     {
+      "asig": "Economía",
+      "prof": "EST"
+     }
+    ],
+    "X1": [
+     {
+      "asig": "Literatura Universal",
+      "prof": "BEN"
+     }
+    ],
+    "X2": [
+     {
+      "asig": "Historia Mundo",
+      "prof": "MAR"
+     }
+    ],
+    "X3": [
+     {
+      "asig": "Matemáticas CCSS",
+      "prof": "FER"
+     }
+    ],
+    "X4": [
+     {
+      "asig": "Tutoría",
+      "prof": "JIM"
+     }
+    ],
+    "X5": [
+     {
+      "asig": "Historia Mundo",
+      "prof": "MAR"
+     }
+    ],
+    "X6": [
+     {
+      "asig": "Filosofía",
+      "prof": "DUR"
+     }
+    ],
+    "J1": [
+     {
+      "asig": "Literatura Universal",
+      "prof": "BEN"
+     }
+    ],
+    "J2": [
+     {
+      "asig": "Inglés",
+      "prof": "JIM"
+     }
+    ],
+    "J3": [
+     {
+      "asig": "Matemáticas CCSS",
+      "prof": "FER"
+     }
+    ],
+    "J4": [
+     {
+      "asig": "Historia Mundo",
+      "prof": "MAR"
+     }
+    ],
+    "J5": [
+     {
+      "asig": "Lengua",
+      "prof": "BEN"
+     }
+    ],
+    "J6": [
+     {
+      "asig": "Matemáticas CCSS",
+      "prof": "FER"
+     }
+    ],
+    "V1": [
+     {
+      "asig": "Religión",
+      "prof": "CAM"
+     },
+     {
+      "asig": "Atención Educativa",
+      "prof": "FLO"
+     }
+    ],
+    "V2": [
+     {
+      "asig": "Inglés",
+      "prof": "JIM"
+     }
+    ],
+    "V3": [
+     {
+      "asig": "Francés",
+      "prof": "BRA"
+     },
+     {
+      "asig": "TIC",
+      "prof": "ZAM"
+     }
+    ],
+    "V4": [
+     {
+      "asig": "Lengua",
+      "prof": "BEN"
+     }
+    ],
+    "V5": [
+     {
+      "asig": "Economía",
+      "prof": "EST"
+     }
+    ],
+    "V6": [
+     {
+      "asig": "Historia Mundo",
+      "prof": "MAR"
+     }
+    ]
+   }
+  },
+  "2ºBach A": {
+   "tutor": "ORT",
+   "horario": {
+    "L1": [
+     {
+      "asig": "Lengua",
+      "prof": "ALM"
+     }
+    ],
+    "L2": [
+     {
+      "asig": "Biología Bach",
+      "prof": "QUI"
+     }
+    ],
+    "L3": [
+     {
+      "asig": "Física",
+      "prof": "SAL"
+     },
+     {
+      "asig": "Dibujo Técnico",
+      "prof": "VIC"
+     },
+     {
+      "asig": "Historia del Arte",
+      "prof": "NAV"
+     }
+    ],
+    "L4": [
+     {
+      "asig": "Química",
+      "prof": "RAM"
+     }
+    ],
+    "L5": [
+     {
+      "asig": "Historia España",
+      "prof": "ORT"
+     }
+    ],
+    "L6": [
+     {
+      "asig": "Matemáticas II",
+      "prof": "GAL"
+     }
+    ],
+    "M1": [
+     {
+      "asig": "Inglés",
+      "prof": "IGL"
+     }
+    ],
+    "M2": [
+     {
+      "asig": "Física",
+      "prof": "SAL"
+     },
+     {
+      "asig": "Dibujo Técnico",
+      "prof": "VIC"
+     },
+     {
+      "asig": "Historia del Arte",
+      "prof": "NAV"
+     }
+    ],
+    "M3": [
+     {
+      "asig": "Química",
+      "prof": "RAM"
+     }
+    ],
+    "M4": [
+     {
+      "asig": "Biología Bach",
+      "prof": "QUI"
+     }
+    ],
+    "M5": [
+     {
+      "asig": "Biología Bach",
+      "prof": "QUI"
+     }
+    ],
+    "M6": [
+     {
+      "asig": "Historia España",
+      "prof": "ORT"
+     }
+    ],
+    "X1": [
+     {
+      "asig": "Lengua",
+      "prof": "ALM"
+     }
+    ],
+    "X2": [
+     {
+      "asig": "Historia Filosofía",
+      "prof": "DUR"
+     }
+    ],
+    "X3": [
+     {
+      "asig": "Biología Bach",
+      "prof": "QUI"
+     }
+    ],
+    "X4": [
+     {
+      "asig": "Historia España",
+      "prof": "ORT"
+     }
+    ],
+    "X5": [
+     {
+      "asig": "Inglés",
+      "prof": "IGL"
+     }
+    ],
+    "X6": [
+     {
+      "asig": "Matemáticas II",
+      "prof": "GAL"
+     }
+    ],
+    "J1": [
+     {
+      "asig": "Química",
+      "prof": "RAM"
+     }
+    ],
+    "J2": [
+     {
+      "asig": "Inglés",
+      "prof": "IGL"
+     }
+    ],
+    "J3": [
+     {
+      "asig": "Lengua",
+      "prof": "ALM"
+     }
+    ],
+    "J4": [
+     {
+      "asig": "Física",
+      "prof": "SAL"
+     },
+     {
+      "asig": "Dibujo Técnico",
+      "prof": "VIC"
+     },
+     {
+      "asig": "Historia del Arte",
+      "prof": "NAV"
+     }
+    ],
+    "J5": [
+     {
+      "asig": "Matemáticas II",
+      "prof": "GAL"
+     }
+    ],
+    "J6": [
+     {
+      "asig": "Historia Filosofía",
+      "prof": "DUR"
+     }
+    ],
+    "V1": [
+     {
+      "asig": "Tutoría",
+      "prof": "ORT"
+     }
+    ],
+    "V2": [
+     {
+      "asig": "Química",
+      "prof": "RAM"
+     }
+    ],
+    "V3": [
+     {
+      "asig": "Matemáticas II",
+      "prof": "GAL"
+     }
+    ],
+    "V4": [
+     {
+      "asig": "Lengua",
+      "prof": "ALM"
+     }
+    ],
+    "V5": [
+     {
+      "asig": "Física",
+      "prof": "SAL"
+     },
+     {
+      "asig": "Dibujo Técnico",
+      "prof": "VIC"
+     },
+     {
+      "asig": "Historia del Arte",
+      "prof": "NAV"
+     }
+    ],
+    "V6": [
+     {
+      "asig": "Historia Filosofía",
+      "prof": "DUR"
+     }
+    ]
+   }
+  },
+  "2ºBach B": {
+   "tutor": "LOP",
+   "horario": {
+    "L1": [
+     {
+      "asig": "Inglés",
+      "prof": "LOP"
+     }
+    ],
+    "L2": [
+     {
+      "asig": "Historia Filosofía",
+      "prof": "DUR"
+     }
+    ],
+    "L3": [
+     {
+      "asig": "Física",
+      "prof": "SAL"
+     },
+     {
+      "asig": "Dibujo Técnico",
+      "prof": "VIC"
+     },
+     {
+      "asig": "Historia del Arte",
+      "prof": "NAV"
+     }
+    ],
+    "L4": [
+     {
+      "asig": "Matemáticas CCSS",
+      "prof": "FER"
+     }
+    ],
+    "L5": [
+     {
+      "asig": "Tutoría",
+      "prof": "LOP"
+     }
+    ],
+    "L6": [
+     {
+      "asig": "Empresa",
+      "prof": "EST"
+     }
+    ],
+    "M1": [
+     {
+      "asig": "Geografía Bach",
+      "prof": "ORT"
+     }
+    ],
+    "M2": [
+     {
+      "asig": "Física",
+      "prof": "SAL"
+     },
+     {
+      "asig": "Dibujo Técnico",
+      "prof": "VIC"
+     },
+     {
+      "asig": "Historia del Arte",
+      "prof": "NAV"
+     }
+    ],
+    "M3": [
+     {
+      "asig": "Historia España",
+      "prof": "MAR"
+     }
+    ],
+    "M4": [
+     {
+      "asig": "Geografía Bach",
+      "prof": "ORT"
+     }
+    ],
+    "M5": [
+     {
+      "asig": "Lengua",
+      "prof": "DEL"
+     }
+    ],
+    "M6": [
+     {
+      "asig": "Matemáticas CCSS",
+      "prof": "FER"
+     }
+    ],
+    "X1": [
+     {
+      "asig": "Inglés",
+      "prof": "LOP"
+     }
+    ],
+    "X2": [
+     {
+      "asig": "Geografía Bach",
+      "prof": "ORT"
+     }
+    ],
+    "X3": [
+     {
+      "asig": "Historia España",
+      "prof": "MAR"
+     }
+    ],
+    "X4": [
+     {
+      "asig": "Matemáticas CCSS",
+      "prof": "FER"
+     }
+    ],
+    "X5": [
+     {
+      "asig": "Empresa",
+      "prof": "EST"
+     }
+    ],
+    "X6": [
+     {
+      "asig": "Lengua",
+      "prof": "DEL"
+     }
+    ],
+    "J1": [
+     {
+      "asig": "Inglés",
+      "prof": "LOP"
+     }
+    ],
+    "J2": [
+     {
+      "asig": "Historia España",
+      "prof": "MAR"
+     }
+    ],
+    "J3": [
+     {
+      "asig": "Historia Filosofía",
+      "prof": "DUR"
+     }
+    ],
+    "J4": [
+     {
+      "asig": "Física",
+      "prof": "SAL"
+     },
+     {
+      "asig": "Dibujo Técnico",
+      "prof": "VIC"
+     },
+     {
+      "asig": "Historia del Arte",
+      "prof": "NAV"
+     }
+    ],
+    "J5": [
+     {
+      "asig": "Empresa",
+      "prof": "EST"
+     }
+    ],
+    "J6": [
+     {
+      "asig": "Lengua",
+      "prof": "DEL"
+     }
+    ],
+    "V1": [
+     {
+      "asig": "Lengua",
+      "prof": "DEL"
+     }
+    ],
+    "V2": [
+     {
+      "asig": "Empresa",
+      "prof": "EST"
+     }
+    ],
+    "V3": [
+     {
+      "asig": "Historia Filosofía",
+      "prof": "DUR"
+     }
+    ],
+    "V4": [
+     {
+      "asig": "Matemáticas CCSS",
+      "prof": "FER"
+     }
+    ],
+    "V5": [
+     {
+      "asig": "Física",
+      "prof": "SAL"
+     },
+     {
+      "asig": "Dibujo Técnico",
+      "prof": "VIC"
+     },
+     {
+      "asig": "Historia del Arte",
+      "prof": "NAV"
+     }
+    ],
+    "V6": [
+     {
+      "asig": "Geografía Bach",
+      "prof": "ORT"
+     }
+    ]
+   }
+  }
+ },
+ "profesores": {
+  "ALM": {
+   "nombre": "Almagro Ruiz, Ana",
+   "tutor": "1ºESO A",
+   "horario": {
+    "L1": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "2ºBach A"
+     ]
+    },
+    "L2": null,
+    "L3": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "L4": null,
+    "L5": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "L6": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "M1": null,
+    "M2": null,
+    "M3": null,
+    "M4": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "M5": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "M6": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "X1": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "2ºBach A"
+     ]
+    },
+    "X2": null,
+    "X3": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "X4": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "X5": null,
+    "X6": null,
+    "J1": null,
+    "J2": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "J3": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "2ºBach A"
+     ]
+    },
+    "J4": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "J5": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "J6": null,
+    "V1": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "V2": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "V3": {
+     "tipo": "clase",
+     "asig": "Tutoría",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "V4": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "2ºBach A"
+     ]
+    },
+    "V5": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "V6": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    }
+   }
+  },
+  "BEN": {
+   "nombre": "Benítez Soto, Carlos",
+   "tutor": "2ºESO B",
+   "horario": {
+    "L1": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "L2": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "L3": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "L4": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "4ºESO A"
+     ]
+    },
+    "L5": null,
+    "L6": null,
+    "M1": {
+     "tipo": "clase",
+     "asig": "Tutoría",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "M2": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "M3": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "M4": null,
+    "M5": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "M6": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "4ºESO A"
+     ]
+    },
+    "X1": {
+     "tipo": "clase",
+     "asig": "Literatura Universal",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "X2": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "4ºESO A"
+     ]
+    },
+    "X3": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "X4": null,
+    "X5": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "X6": null,
+    "J1": {
+     "tipo": "clase",
+     "asig": "Literatura Universal",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "J2": null,
+    "J3": null,
+    "J4": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "J5": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "J6": null,
+    "V1": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "V2": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "V3": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "V4": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "V5": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "4ºESO A"
+     ]
+    },
+    "V6": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    }
+   }
+  },
+  "CAS": {
+   "nombre": "Castaño Gil, Elena",
+   "tutor": "2ºESO A",
+   "horario": {
+    "L1": null,
+    "L2": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "L3": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "L4": null,
+    "L5": null,
+    "L6": null,
+    "M1": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "M2": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "M3": null,
+    "M4": null,
+    "M5": null,
+    "M6": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "X1": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "X2": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "X3": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "X4": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "X5": null,
+    "X6": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "J1": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "J2": null,
+    "J3": null,
+    "J4": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "J5": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "J6": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "V1": null,
+    "V2": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "V3": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "V4": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "V5": {
+     "tipo": "clase",
+     "asig": "Tutoría",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "V6": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "1ºBach A"
+     ]
+    }
+   }
+  },
+  "DEL": {
+   "nombre": "Delgado Mora, Javier",
+   "tutor": "1ºESO B",
+   "horario": {
+    "L1": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "L2": null,
+    "L3": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "4ºESO B"
+     ]
+    },
+    "L4": {
+     "tipo": "clase",
+     "asig": "Cultura Clásica",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "L5": {
+     "tipo": "clase",
+     "asig": "Latín",
+     "grupos": [
+      "4ºESO A",
+      "4ºESO B"
+     ]
+    },
+    "L6": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "M1": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "M2": {
+     "tipo": "clase",
+     "asig": "Latín",
+     "grupos": [
+      "4ºESO A",
+      "4ºESO B"
+     ]
+    },
+    "M3": null,
+    "M4": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "M5": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "2ºBach B"
+     ]
+    },
+    "M6": {
+     "tipo": "clase",
+     "asig": "Cultura Clásica",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "X1": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "X2": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "4ºESO B"
+     ]
+    },
+    "X3": null,
+    "X4": {
+     "tipo": "clase",
+     "asig": "Tutoría",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "X5": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "X6": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "2ºBach B"
+     ]
+    },
+    "J1": {
+     "tipo": "clase",
+     "asig": "Latín",
+     "grupos": [
+      "4ºESO A",
+      "4ºESO B"
+     ]
+    },
+    "J2": null,
+    "J3": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "J4": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "J5": {
+     "tipo": "clase",
+     "asig": "Cultura Clásica",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "J6": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "2ºBach B"
+     ]
+    },
+    "V1": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "2ºBach B"
+     ]
+    },
+    "V2": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "V3": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "4ºESO B"
+     ]
+    },
+    "V4": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "V5": {
+     "tipo": "clase",
+     "asig": "Cultura Clásica",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "V6": {
+     "tipo": "clase",
+     "asig": "Lengua",
+     "grupos": [
+      "4ºESO B"
+     ]
+    }
+   }
+  },
+  "ESC": {
+   "nombre": "Escudero Paz, Lucía",
+   "tutor": null,
+   "horario": {
+    "L1": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "L2": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "L3": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "4ºESO A"
+     ]
+    },
+    "L4": null,
+    "L5": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "L6": {
+     "tipo": "jefatura",
+     "codigo": "JE",
+     "perm": null
+    },
+    "M1": null,
+    "M2": {
+     "tipo": "jefatura",
+     "codigo": "JE",
+     "perm": null
+    },
+    "M3": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "M4": {
+     "tipo": "jefatura",
+     "codigo": "JE",
+     "perm": null
+    },
+    "M5": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "M6": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "X1": null,
+    "X2": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "X3": null,
+    "X4": null,
+    "X5": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "4ºESO A"
+     ]
+    },
+    "X6": null,
+    "J1": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "J2": null,
+    "J3": {
+     "tipo": "jefatura",
+     "codigo": "JE",
+     "perm": null
+    },
+    "J4": null,
+    "J5": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "4ºESO A"
+     ]
+    },
+    "J6": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "V1": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "4ºESO A"
+     ]
+    },
+    "V2": {
+     "tipo": "jefatura",
+     "codigo": "JE",
+     "perm": null
+    },
+    "V3": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "V4": {
+     "tipo": "jefatura",
+     "codigo": "JE",
+     "perm": null
+    },
+    "V5": null,
+    "V6": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "1ºESO A"
+     ]
+    }
+   }
+  },
+  "FER": {
+   "nombre": "Fernández Vela, Miguel",
+   "tutor": "3ºESO A",
+   "horario": {
+    "L1": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "L2": null,
+    "L3": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "L4": {
+     "tipo": "clase",
+     "asig": "Matemáticas CCSS",
+     "grupos": [
+      "2ºBach B"
+     ]
+    },
+    "L5": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "L6": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "M1": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "M2": null,
+    "M3": null,
+    "M4": {
+     "tipo": "clase",
+     "asig": "Matemáticas CCSS",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "M5": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "M6": {
+     "tipo": "clase",
+     "asig": "Matemáticas CCSS",
+     "grupos": [
+      "2ºBach B"
+     ]
+    },
+    "X1": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "X2": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "X3": {
+     "tipo": "clase",
+     "asig": "Matemáticas CCSS",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "X4": {
+     "tipo": "clase",
+     "asig": "Matemáticas CCSS",
+     "grupos": [
+      "2ºBach B"
+     ]
+    },
+    "X5": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "X6": null,
+    "J1": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "J2": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "J3": {
+     "tipo": "clase",
+     "asig": "Matemáticas CCSS",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "J4": null,
+    "J5": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "J6": {
+     "tipo": "clase",
+     "asig": "Matemáticas CCSS",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "V1": null,
+    "V2": null,
+    "V3": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "V4": {
+     "tipo": "clase",
+     "asig": "Matemáticas CCSS",
+     "grupos": [
+      "2ºBach B"
+     ]
+    },
+    "V5": {
+     "tipo": "clase",
+     "asig": "Tutoría",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "V6": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "3ºESO A"
+     ]
+    }
+   }
+  },
+  "GAL": {
+   "nombre": "Galán Ortiz, Rosa",
+   "tutor": null,
+   "horario": {
+    "L1": {
+     "tipo": "direccion",
+     "codigo": "DI",
+     "perm": null
+    },
+    "L2": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "L3": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "L4": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "L5": {
+     "tipo": "direccion",
+     "codigo": "DI",
+     "perm": null
+    },
+    "L6": {
+     "tipo": "clase",
+     "asig": "Matemáticas II",
+     "grupos": [
+      "2ºBach A"
+     ]
+    },
+    "M1": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "4ºESO B"
+     ]
+    },
+    "M2": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "M3": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "M4": null,
+    "M5": null,
+    "M6": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "4ºESO B"
+     ]
+    },
+    "X1": {
+     "tipo": "direccion",
+     "codigo": "DI",
+     "perm": null
+    },
+    "X2": null,
+    "X3": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "4ºESO B"
+     ]
+    },
+    "X4": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "X5": null,
+    "X6": {
+     "tipo": "clase",
+     "asig": "Matemáticas II",
+     "grupos": [
+      "2ºBach A"
+     ]
+    },
+    "J1": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "J2": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "J3": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "J4": {
+     "tipo": "direccion",
+     "codigo": "DI",
+     "perm": null
+    },
+    "J5": {
+     "tipo": "clase",
+     "asig": "Matemáticas II",
+     "grupos": [
+      "2ºBach A"
+     ]
+    },
+    "J6": {
+     "tipo": "direccion",
+     "codigo": "DI",
+     "perm": null
+    },
+    "V1": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "4ºESO B"
+     ]
+    },
+    "V2": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "V3": {
+     "tipo": "clase",
+     "asig": "Matemáticas II",
+     "grupos": [
+      "2ºBach A"
+     ]
+    },
+    "V4": {
+     "tipo": "direccion",
+     "codigo": "DI",
+     "perm": null
+    },
+    "V5": null,
+    "V6": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "2ºESO B"
+     ]
+    }
+   }
+  },
+  "HER": {
+   "nombre": "Hernández Rey, Pablo",
+   "tutor": null,
+   "horario": {
+    "L1": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "L2": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "L3": null,
+    "L4": null,
+    "L5": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "L6": null,
+    "M1": null,
+    "M2": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "M3": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "M4": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "M5": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "M6": null,
+    "X1": null,
+    "X2": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "X3": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "X4": null,
+    "X5": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "X6": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "J1": null,
+    "J2": {
+     "tipo": "clase",
+     "asig": "Digitalización",
+     "grupos": [
+      "4ºESO A"
+     ]
+    },
+    "J3": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "J4": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "J5": null,
+    "J6": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "V1": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "V2": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "V3": null,
+    "V4": null,
+    "V5": null,
+    "V6": {
+     "tipo": "clase",
+     "asig": "Digitalización",
+     "grupos": [
+      "4ºESO A"
+     ]
+    }
+   }
+  },
+  "IGL": {
+   "nombre": "Iglesias Mar, Sara",
+   "tutor": "4ºESO A",
+   "horario": {
+    "L1": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "4ºESO A"
+     ]
+    },
+    "L2": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "L3": null,
+    "L4": null,
+    "L5": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "L6": null,
+    "M1": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "2ºBach A"
+     ]
+    },
+    "M2": null,
+    "M3": null,
+    "M4": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "4ºESO A"
+     ]
+    },
+    "M5": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "4ºESO A"
+     ]
+    },
+    "M6": null,
+    "X1": null,
+    "X2": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "X3": null,
+    "X4": null,
+    "X5": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "2ºBach A"
+     ]
+    },
+    "X6": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "J1": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "J2": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "2ºBach A"
+     ]
+    },
+    "J3": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "J4": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "4ºESO A"
+     ]
+    },
+    "J5": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "J6": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "V1": null,
+    "V2": {
+     "tipo": "clase",
+     "asig": "Tutoría",
+     "grupos": [
+      "4ºESO A"
+     ]
+    },
+    "V3": null,
+    "V4": null,
+    "V5": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "V6": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    }
+   }
+  },
+  "JIM": {
+   "nombre": "Jiménez Cano, David",
+   "tutor": "1ºBach B",
+   "horario": {
+    "L1": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "L2": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "L3": null,
+    "L4": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "L5": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "L6": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "M1": null,
+    "M2": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "M3": null,
+    "M4": null,
+    "M5": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "M6": null,
+    "X1": null,
+    "X2": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "X3": null,
+    "X4": {
+     "tipo": "clase",
+     "asig": "Tutoría",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "X5": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "X6": null,
+    "J1": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "J2": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "J3": null,
+    "J4": null,
+    "J5": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "J6": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "V1": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "V2": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "V3": null,
+    "V4": null,
+    "V5": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "V6": null
+   }
+  },
+  "LOP": {
+   "nombre": "López Arias, Marta",
+   "tutor": "2ºBach B",
+   "horario": {
+    "L1": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "2ºBach B"
+     ]
+    },
+    "L2": null,
+    "L3": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "L4": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "L5": {
+     "tipo": "clase",
+     "asig": "Tutoría",
+     "grupos": [
+      "2ºBach B"
+     ]
+    },
+    "L6": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "M1": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "M2": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "M3": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "M4": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "M5": null,
+    "M6": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "X1": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "2ºBach B"
+     ]
+    },
+    "X2": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "X3": null,
+    "X4": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "X5": null,
+    "X6": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "J1": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "2ºBach B"
+     ]
+    },
+    "J2": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "J3": null,
+    "J4": null,
+    "J5": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "J6": null,
+    "V1": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "V2": null,
+    "V3": null,
+    "V4": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "V5": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "V6": null
+   }
+  },
+  "MAR": {
+   "nombre": "Marín Sanz, Jorge",
+   "tutor": null,
+   "horario": {
+    "L1": {
+     "tipo": "secretaria",
+     "codigo": "SE",
+     "perm": null
+    },
+    "L2": {
+     "tipo": "secretaria",
+     "codigo": "SE",
+     "perm": null
+    },
+    "L3": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "L4": {
+     "tipo": "clase",
+     "asig": "Geografía",
+     "grupos": [
+      "4ºESO B"
+     ]
+    },
+    "L5": {
+     "tipo": "secretaria",
+     "codigo": "SE",
+     "perm": null
+    },
+    "L6": {
+     "tipo": "secretaria",
+     "codigo": "SE",
+     "perm": null
+    },
+    "M1": {
+     "tipo": "clase",
+     "asig": "Geografía",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "M2": {
+     "tipo": "clase",
+     "asig": "Geografía",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "M3": {
+     "tipo": "clase",
+     "asig": "Historia España",
+     "grupos": [
+      "2ºBach B"
+     ]
+    },
+    "M4": null,
+    "M5": {
+     "tipo": "clase",
+     "asig": "Geografía",
+     "grupos": [
+      "4ºESO B"
+     ]
+    },
+    "M6": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "X1": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "X2": {
+     "tipo": "clase",
+     "asig": "Historia Mundo",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "X3": {
+     "tipo": "clase",
+     "asig": "Historia España",
+     "grupos": [
+      "2ºBach B"
+     ]
+    },
+    "X4": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "X5": {
+     "tipo": "clase",
+     "asig": "Historia Mundo",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "X6": {
+     "tipo": "clase",
+     "asig": "Geografía",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "J1": {
+     "tipo": "clase",
+     "asig": "Geografía",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "J2": {
+     "tipo": "clase",
+     "asig": "Historia España",
+     "grupos": [
+      "2ºBach B"
+     ]
+    },
+    "J3": null,
+    "J4": {
+     "tipo": "clase",
+     "asig": "Historia Mundo",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "J5": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "J6": {
+     "tipo": "clase",
+     "asig": "Geografía",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "V1": null,
+    "V2": {
+     "tipo": "clase",
+     "asig": "Geografía",
+     "grupos": [
+      "4ºESO B"
+     ]
+    },
+    "V3": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "V4": {
+     "tipo": "clase",
+     "asig": "Geografía",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "V5": {
+     "tipo": "secretaria",
+     "codigo": "SE",
+     "perm": null
+    },
+    "V6": {
+     "tipo": "clase",
+     "asig": "Historia Mundo",
+     "grupos": [
+      "1ºBach B"
+     ]
+    }
+   }
+  },
+  "NAV": {
+   "nombre": "Navarro Luna, Inés",
+   "tutor": null,
+   "horario": {
+    "L1": {
+     "tipo": "calidad",
+     "codigo": "CA",
+     "perm": null
+    },
+    "L2": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "L3": {
+     "tipo": "clase",
+     "asig": "Historia del Arte",
+     "grupos": [
+      "2ºBach A",
+      "2ºBach B"
+     ]
+    },
+    "L4": {
+     "tipo": "clase",
+     "asig": "Educación Ciudadanía",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "L5": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "L6": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "M1": {
+     "tipo": "clase",
+     "asig": "Educación Ciudadanía",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "M2": {
+     "tipo": "clase",
+     "asig": "Historia del Arte",
+     "grupos": [
+      "2ºBach A",
+      "2ºBach B"
+     ]
+    },
+    "M3": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "M4": {
+     "tipo": "clase",
+     "asig": "Geografía",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "M5": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "M6": {
+     "tipo": "clase",
+     "asig": "Geografía",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "X1": {
+     "tipo": "clase",
+     "asig": "Geografía",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "X2": {
+     "tipo": "calidad",
+     "codigo": "CA",
+     "perm": null
+    },
+    "X3": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "X4": null,
+    "X5": null,
+    "X6": {
+     "tipo": "clase",
+     "asig": "Geografía",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "J1": null,
+    "J2": {
+     "tipo": "clase",
+     "asig": "Geografía",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "J3": {
+     "tipo": "clase",
+     "asig": "Geografía",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "J4": {
+     "tipo": "clase",
+     "asig": "Historia del Arte",
+     "grupos": [
+      "2ºBach A",
+      "2ºBach B"
+     ]
+    },
+    "J5": null,
+    "J6": null,
+    "V1": null,
+    "V2": null,
+    "V3": null,
+    "V4": null,
+    "V5": {
+     "tipo": "clase",
+     "asig": "Historia del Arte",
+     "grupos": [
+      "2ºBach A",
+      "2ºBach B"
+     ]
+    },
+    "V6": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    }
+   }
+  },
+  "ORT": {
+   "nombre": "Ortega Blanco, Raúl",
+   "tutor": "2ºBach A",
+   "horario": {
+    "L1": {
+     "tipo": "clase",
+     "asig": "Geografía",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "L2": null,
+    "L3": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "L4": null,
+    "L5": {
+     "tipo": "clase",
+     "asig": "Historia España",
+     "grupos": [
+      "2ºBach A"
+     ]
+    },
+    "L6": {
+     "tipo": "clase",
+     "asig": "Geografía",
+     "grupos": [
+      "4ºESO A"
+     ]
+    },
+    "M1": {
+     "tipo": "clase",
+     "asig": "Geografía Bach",
+     "grupos": [
+      "2ºBach B"
+     ]
+    },
+    "M2": null,
+    "M3": {
+     "tipo": "clase",
+     "asig": "Geografía",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "M4": {
+     "tipo": "clase",
+     "asig": "Geografía Bach",
+     "grupos": [
+      "2ºBach B"
+     ]
+    },
+    "M5": null,
+    "M6": {
+     "tipo": "clase",
+     "asig": "Historia España",
+     "grupos": [
+      "2ºBach A"
+     ]
+    },
+    "X1": {
+     "tipo": "clase",
+     "asig": "Geografía",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "X2": {
+     "tipo": "clase",
+     "asig": "Geografía Bach",
+     "grupos": [
+      "2ºBach B"
+     ]
+    },
+    "X3": {
+     "tipo": "clase",
+     "asig": "Geografía",
+     "grupos": [
+      "4ºESO A"
+     ]
+    },
+    "X4": {
+     "tipo": "clase",
+     "asig": "Historia España",
+     "grupos": [
+      "2ºBach A"
+     ]
+    },
+    "X5": {
+     "tipo": "clase",
+     "asig": "Geografía",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "X6": null,
+    "J1": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "J2": {
+     "tipo": "clase",
+     "asig": "Geografía",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "J3": null,
+    "J4": {
+     "tipo": "clase",
+     "asig": "Geografía",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "J5": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "J6": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "V1": {
+     "tipo": "clase",
+     "asig": "Tutoría",
+     "grupos": [
+      "2ºBach A"
+     ]
+    },
+    "V2": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "V3": {
+     "tipo": "clase",
+     "asig": "Geografía",
+     "grupos": [
+      "4ºESO A"
+     ]
+    },
+    "V4": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "V5": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "V6": {
+     "tipo": "clase",
+     "asig": "Geografía Bach",
+     "grupos": [
+      "2ºBach B"
+     ]
+    }
+   }
+  },
+  "PAR": {
+   "nombre": "Pardo Vidal, Clara",
+   "tutor": null,
+   "horario": {
+    "L1": null,
+    "L2": {
+     "tipo": "clase",
+     "asig": "Biología",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "L3": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "L4": null,
+    "L5": {
+     "tipo": "clase",
+     "asig": "Biología",
+     "grupos": [
+      "4ºESO A",
+      "4ºESO B"
+     ]
+    },
+    "L6": {
+     "tipo": "clase",
+     "asig": "Biología",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "M1": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "M2": {
+     "tipo": "clase",
+     "asig": "Biología",
+     "grupos": [
+      "4ºESO A",
+      "4ºESO B"
+     ]
+    },
+    "M3": {
+     "tipo": "clase",
+     "asig": "Biología",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "M4": {
+     "tipo": "clase",
+     "asig": "Anatomía",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "M5": null,
+    "M6": null,
+    "X1": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "X2": null,
+    "X3": null,
+    "X4": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "X5": null,
+    "X6": null,
+    "J1": {
+     "tipo": "clase",
+     "asig": "Biología",
+     "grupos": [
+      "4ºESO A",
+      "4ºESO B"
+     ]
+    },
+    "J2": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "J3": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "J4": {
+     "tipo": "clase",
+     "asig": "Biología",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "J5": null,
+    "J6": null,
+    "V1": null,
+    "V2": null,
+    "V3": {
+     "tipo": "clase",
+     "asig": "Anatomía",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "V4": {
+     "tipo": "clase",
+     "asig": "Biología",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "V5": null,
+    "V6": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    }
+   }
+  },
+  "QUI": {
+   "nombre": "Quintana Díaz, Sergio",
+   "tutor": null,
+   "horario": {
+    "L1": null,
+    "L2": {
+     "tipo": "clase",
+     "asig": "Biología Bach",
+     "grupos": [
+      "2ºBach A"
+     ]
+    },
+    "L3": null,
+    "L4": {
+     "tipo": "clase",
+     "asig": "Biología",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "L5": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "L6": {
+     "tipo": "clase",
+     "asig": "Biología Bach",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "M1": null,
+    "M2": {
+     "tipo": "clase",
+     "asig": "Biología Bach",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "M3": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "M4": {
+     "tipo": "clase",
+     "asig": "Biología Bach",
+     "grupos": [
+      "2ºBach A"
+     ]
+    },
+    "M5": {
+     "tipo": "clase",
+     "asig": "Biología Bach",
+     "grupos": [
+      "2ºBach A"
+     ]
+    },
+    "M6": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "X1": null,
+    "X2": null,
+    "X3": {
+     "tipo": "clase",
+     "asig": "Biología Bach",
+     "grupos": [
+      "2ºBach A"
+     ]
+    },
+    "X4": {
+     "tipo": "clase",
+     "asig": "Biología Bach",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "X5": null,
+    "X6": {
+     "tipo": "clase",
+     "asig": "Biología Bach",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "J1": null,
+    "J2": null,
+    "J3": null,
+    "J4": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "J5": {
+     "tipo": "clase",
+     "asig": "Biología",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "J6": {
+     "tipo": "clase",
+     "asig": "Biología",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "V1": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "V2": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "V3": {
+     "tipo": "clase",
+     "asig": "Biología",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "V4": {
+     "tipo": "clase",
+     "asig": "Biología",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "V5": null,
+    "V6": null
+   }
+  },
+  "RAM": {
+   "nombre": "Ramos León, Nuria",
+   "tutor": null,
+   "horario": {
+    "L1": null,
+    "L2": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "L3": null,
+    "L4": {
+     "tipo": "clase",
+     "asig": "Química",
+     "grupos": [
+      "2ºBach A"
+     ]
+    },
+    "L5": {
+     "tipo": "clase",
+     "asig": "FyQ",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "L6": null,
+    "M1": null,
+    "M2": null,
+    "M3": {
+     "tipo": "clase",
+     "asig": "Química",
+     "grupos": [
+      "2ºBach A"
+     ]
+    },
+    "M4": null,
+    "M5": null,
+    "M6": {
+     "tipo": "clase",
+     "asig": "FyQ",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "X1": {
+     "tipo": "clase",
+     "asig": "FyQ",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "X2": null,
+    "X3": null,
+    "X4": {
+     "tipo": "clase",
+     "asig": "FyQ",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "X5": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "X6": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "J1": {
+     "tipo": "clase",
+     "asig": "Química",
+     "grupos": [
+      "2ºBach A"
+     ]
+    },
+    "J2": {
+     "tipo": "clase",
+     "asig": "FyQ",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "J3": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "J4": null,
+    "J5": null,
+    "J6": null,
+    "V1": {
+     "tipo": "clase",
+     "asig": "FyQ",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "V2": {
+     "tipo": "clase",
+     "asig": "Química",
+     "grupos": [
+      "2ºBach A"
+     ]
+    },
+    "V3": null,
+    "V4": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "V5": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "V6": null
+   }
+  },
+  "SAL": {
+   "nombre": "Salas Prieto, Álvaro",
+   "tutor": null,
+   "horario": {
+    "L1": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "L2": {
+     "tipo": "clase",
+     "asig": "FyQ",
+     "grupos": [
+      "4ºESO A",
+      "4ºESO B"
+     ]
+    },
+    "L3": {
+     "tipo": "clase",
+     "asig": "Física",
+     "grupos": [
+      "2ºBach A",
+      "2ºBach B"
+     ]
+    },
+    "L4": {
+     "tipo": "clase",
+     "asig": "FyQ",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "L5": {
+     "tipo": "clase",
+     "asig": "FyQ",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "L6": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "M1": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "M2": {
+     "tipo": "clase",
+     "asig": "Física",
+     "grupos": [
+      "2ºBach A",
+      "2ºBach B"
+     ]
+    },
+    "M3": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "M4": {
+     "tipo": "equipo_directivo",
+     "codigo": "ED",
+     "perm": null
+    },
+    "M5": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "M6": null,
+    "X1": {
+     "tipo": "clase",
+     "asig": "FyQ",
+     "grupos": [
+      "4ºESO A",
+      "4ºESO B"
+     ]
+    },
+    "X2": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "X3": {
+     "tipo": "clase",
+     "asig": "FyQ",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "X4": null,
+    "X5": {
+     "tipo": "clase",
+     "asig": "FyQ",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "X6": {
+     "tipo": "clase",
+     "asig": "FyQ",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "J1": {
+     "tipo": "clase",
+     "asig": "FyQ",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "J2": {
+     "tipo": "equipo_directivo",
+     "codigo": "ED",
+     "perm": null
+    },
+    "J3": {
+     "tipo": "clase",
+     "asig": "FyQ",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "J4": {
+     "tipo": "clase",
+     "asig": "Física",
+     "grupos": [
+      "2ºBach A",
+      "2ºBach B"
+     ]
+    },
+    "J5": null,
+    "J6": {
+     "tipo": "clase",
+     "asig": "FyQ",
+     "grupos": [
+      "4ºESO A",
+      "4ºESO B"
+     ]
+    },
+    "V1": null,
+    "V2": {
+     "tipo": "clase",
+     "asig": "FyQ",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "V3": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "V4": {
+     "tipo": "clase",
+     "asig": "FyQ",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "V5": {
+     "tipo": "clase",
+     "asig": "Física",
+     "grupos": [
+      "2ºBach A",
+      "2ºBach B"
+     ]
+    },
+    "V6": {
+     "tipo": "clase",
+     "asig": "FyQ",
+     "grupos": [
+      "3ºESO B"
+     ]
+    }
+   }
+  },
+  "TOR": {
+   "nombre": "Torres Moya, Beatriz",
+   "tutor": null,
+   "horario": {
+    "L1": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "L2": null,
+    "L3": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "L4": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "L5": null,
+    "L6": null,
+    "M1": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "4ºESO A"
+     ]
+    },
+    "M2": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "M3": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "M4": null,
+    "M5": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "M6": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "X1": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "X2": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "X3": null,
+    "X4": null,
+    "X5": null,
+    "X6": null,
+    "J1": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "J2": null,
+    "J3": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "J4": null,
+    "J5": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "J6": null,
+    "V1": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "V2": null,
+    "V3": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "V4": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "4ºESO A"
+     ]
+    },
+    "V5": null,
+    "V6": null
+   }
+  },
+  "URB": {
+   "nombre": "Urbano Cruz, Hugo",
+   "tutor": null,
+   "horario": {
+    "L1": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "L2": null,
+    "L3": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "L4": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "L5": null,
+    "L6": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "M1": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "M2": null,
+    "M3": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "M4": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "M5": null,
+    "M6": null,
+    "X1": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "X2": null,
+    "X3": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "X4": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "X5": null,
+    "X6": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "J1": null,
+    "J2": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "4ºESO B"
+     ]
+    },
+    "J3": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "J4": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "J5": null,
+    "J6": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "V1": null,
+    "V2": null,
+    "V3": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "V4": null,
+    "V5": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "4ºESO B"
+     ]
+    },
+    "V6": null
+   }
+  },
+  "VAL": {
+   "nombre": "Valero Ríos, Paula",
+   "tutor": null,
+   "horario": {
+    "L1": {
+     "tipo": "clase",
+     "asig": "Música",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "L2": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "L3": {
+     "tipo": "clase",
+     "asig": "Música",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "L4": {
+     "tipo": "clase",
+     "asig": "Música",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "L5": {
+     "tipo": "clase",
+     "asig": "Música",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "L6": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "M1": null,
+    "M2": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "M3": {
+     "tipo": "clase",
+     "asig": "Música",
+     "grupos": [
+      "4ºESO A",
+      "4ºESO B"
+     ]
+    },
+    "M4": {
+     "tipo": "clase",
+     "asig": "Música",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "M5": null,
+    "M6": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "X1": {
+     "tipo": "clase",
+     "asig": "Música",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "X2": {
+     "tipo": "clase",
+     "asig": "Música",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "X3": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "X4": {
+     "tipo": "clase",
+     "asig": "Música",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "X5": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "X6": {
+     "tipo": "clase",
+     "asig": "Música",
+     "grupos": [
+      "4ºESO A",
+      "4ºESO B"
+     ]
+    },
+    "J1": null,
+    "J2": null,
+    "J3": {
+     "tipo": "clase",
+     "asig": "Música",
+     "grupos": [
+      "4ºESO A",
+      "4ºESO B"
+     ]
+    },
+    "J4": {
+     "tipo": "clase",
+     "asig": "Música",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "J5": null,
+    "J6": null,
+    "V1": null,
+    "V2": null,
+    "V3": {
+     "tipo": "clase",
+     "asig": "Música",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "V4": null,
+    "V5": {
+     "tipo": "clase",
+     "asig": "Música",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "V6": {
+     "tipo": "clase",
+     "asig": "Música",
+     "grupos": [
+      "1ºESO B"
+     ]
+    }
+   }
+  },
+  "VIC": {
+   "nombre": "Vicente Lara, Óscar",
+   "tutor": null,
+   "horario": {
+    "L1": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "L2": {
+     "tipo": "clase",
+     "asig": "Plástica",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "L3": {
+     "tipo": "clase",
+     "asig": "Dibujo Técnico",
+     "grupos": [
+      "2ºBach A",
+      "2ºBach B"
+     ]
+    },
+    "L4": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "L5": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "L6": {
+     "tipo": "clase",
+     "asig": "Plástica",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "M1": null,
+    "M2": {
+     "tipo": "clase",
+     "asig": "Dibujo Técnico",
+     "grupos": [
+      "2ºBach A",
+      "2ºBach B"
+     ]
+    },
+    "M3": {
+     "tipo": "clase",
+     "asig": "Plástica",
+     "grupos": [
+      "4ºESO A",
+      "4ºESO B"
+     ]
+    },
+    "M4": null,
+    "M5": {
+     "tipo": "clase",
+     "asig": "Plástica",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "M6": null,
+    "X1": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "X2": null,
+    "X3": {
+     "tipo": "clase",
+     "asig": "Plástica",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "X4": null,
+    "X5": {
+     "tipo": "clase",
+     "asig": "Plástica",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "X6": {
+     "tipo": "clase",
+     "asig": "Plástica",
+     "grupos": [
+      "4ºESO A",
+      "4ºESO B"
+     ]
+    },
+    "J1": {
+     "tipo": "clase",
+     "asig": "Plástica",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "J2": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "J3": {
+     "tipo": "clase",
+     "asig": "Plástica",
+     "grupos": [
+      "4ºESO A",
+      "4ºESO B"
+     ]
+    },
+    "J4": {
+     "tipo": "clase",
+     "asig": "Dibujo Técnico",
+     "grupos": [
+      "2ºBach A",
+      "2ºBach B"
+     ]
+    },
+    "J5": null,
+    "J6": {
+     "tipo": "clase",
+     "asig": "Plástica",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "V1": null,
+    "V2": {
+     "tipo": "clase",
+     "asig": "Plástica",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "V3": null,
+    "V4": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "V5": {
+     "tipo": "clase",
+     "asig": "Dibujo Técnico",
+     "grupos": [
+      "2ºBach A",
+      "2ºBach B"
+     ]
+    },
+    "V6": null
+   }
+  },
+  "ZAM": {
+   "nombre": "Zamora Peña, Teresa",
+   "tutor": null,
+   "horario": {
+    "L1": {
+     "tipo": "clase",
+     "asig": "TIC",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "L2": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "L3": null,
+    "L4": null,
+    "L5": null,
+    "L6": null,
+    "M1": null,
+    "M2": {
+     "tipo": "clase",
+     "asig": "Tecnología",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "M3": {
+     "tipo": "clase",
+     "asig": "Tecnología",
+     "grupos": [
+      "4ºESO A",
+      "4ºESO B"
+     ]
+    },
+    "M4": {
+     "tipo": "clase",
+     "asig": "Tecnología",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "M5": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "M6": {
+     "tipo": "clase",
+     "asig": "Tecnología",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "X1": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "X2": null,
+    "X3": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "X4": {
+     "tipo": "clase",
+     "asig": "Digitalización",
+     "grupos": [
+      "4ºESO B"
+     ]
+    },
+    "X5": {
+     "tipo": "clase",
+     "asig": "Tecnología",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "X6": {
+     "tipo": "clase",
+     "asig": "Tecnología",
+     "grupos": [
+      "4ºESO A",
+      "4ºESO B"
+     ]
+    },
+    "J1": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "J2": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "J3": {
+     "tipo": "clase",
+     "asig": "Tecnología",
+     "grupos": [
+      "4ºESO A",
+      "4ºESO B"
+     ]
+    },
+    "J4": {
+     "tipo": "clase",
+     "asig": "Digitalización",
+     "grupos": [
+      "4ºESO B"
+     ]
+    },
+    "J5": null,
+    "J6": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "V1": {
+     "tipo": "clase",
+     "asig": "Tecnología",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "V2": {
+     "tipo": "clase",
+     "asig": "Tecnología",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "V3": {
+     "tipo": "clase",
+     "asig": "TIC",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "V4": null,
+    "V5": null,
+    "V6": null
+   }
+  },
+  "ARA": {
+   "nombre": "Aranda Fuentes, Luis",
+   "tutor": null,
+   "horario": {
+    "L1": null,
+    "L2": {
+     "tipo": "clase",
+     "asig": "TIC",
+     "grupos": [
+      "4ºESO A",
+      "4ºESO B"
+     ]
+    },
+    "L3": {
+     "tipo": "clase",
+     "asig": "Tecnología",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "L4": null,
+    "L5": {
+     "tipo": "clase",
+     "asig": "Tecnología",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "L6": null,
+    "M1": null,
+    "M2": null,
+    "M3": null,
+    "M4": {
+     "tipo": "clase",
+     "asig": "Tecnología",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "M5": {
+     "tipo": "clase",
+     "asig": "Tecnología",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "M6": null,
+    "X1": {
+     "tipo": "clase",
+     "asig": "TIC",
+     "grupos": [
+      "4ºESO A",
+      "4ºESO B"
+     ]
+    },
+    "X2": null,
+    "X3": {
+     "tipo": "clase",
+     "asig": "Tecnología",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "X4": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "X5": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "X6": null,
+    "J1": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "J2": null,
+    "J3": {
+     "tipo": "clase",
+     "asig": "Tecnología",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "J4": {
+     "tipo": "clase",
+     "asig": "TIC",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "J5": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "J6": {
+     "tipo": "clase",
+     "asig": "TIC",
+     "grupos": [
+      "4ºESO A",
+      "4ºESO B"
+     ]
+    },
+    "V1": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "V2": null,
+    "V3": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "V4": {
+     "tipo": "clase",
+     "asig": "TIC",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "V5": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "V6": null
+   }
+  },
+  "BRA": {
+   "nombre": "Bravo Herrero, Silvia",
+   "tutor": null,
+   "horario": {
+    "L1": {
+     "tipo": "clase",
+     "asig": "Francés",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "L2": {
+     "tipo": "clase",
+     "asig": "Francés",
+     "grupos": [
+      "4ºESO A",
+      "4ºESO B"
+     ]
+    },
+    "L3": {
+     "tipo": "clase",
+     "asig": "Francés",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "L4": {
+     "tipo": "clase",
+     "asig": "Francés",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "L5": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "L6": {
+     "tipo": "clase",
+     "asig": "Francés",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "M1": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "M2": {
+     "tipo": "clase",
+     "asig": "Francés",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "M3": {
+     "tipo": "clase",
+     "asig": "Francés",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "M4": null,
+    "M5": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "M6": {
+     "tipo": "clase",
+     "asig": "Francés",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "X1": {
+     "tipo": "clase",
+     "asig": "Francés",
+     "grupos": [
+      "4ºESO A",
+      "4ºESO B"
+     ]
+    },
+    "X2": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "X3": {
+     "tipo": "clase",
+     "asig": "Francés",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "X4": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "X5": {
+     "tipo": "clase",
+     "asig": "Francés",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "X6": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "J1": null,
+    "J2": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "J3": null,
+    "J4": {
+     "tipo": "clase",
+     "asig": "Francés",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "J5": {
+     "tipo": "clase",
+     "asig": "Francés",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "J6": {
+     "tipo": "clase",
+     "asig": "Francés",
+     "grupos": [
+      "4ºESO A",
+      "4ºESO B"
+     ]
+    },
+    "V1": {
+     "tipo": "clase",
+     "asig": "Francés",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "V2": null,
+    "V3": {
+     "tipo": "clase",
+     "asig": "Francés",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "V4": {
+     "tipo": "clase",
+     "asig": "Francés",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "V5": {
+     "tipo": "clase",
+     "asig": "Francés",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "V6": {
+     "tipo": "clase",
+     "asig": "Francés",
+     "grupos": [
+      "2ºESO A"
+     ]
+    }
+   }
+  },
+  "CAM": {
+   "nombre": "Campos Rubio, Andrés",
+   "tutor": null,
+   "horario": {
+    "L1": {
+     "tipo": "clase",
+     "asig": "Religión",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "L2": {
+     "tipo": "pastoral",
+     "codigo": "PA",
+     "perm": null
+    },
+    "L3": {
+     "tipo": "clase",
+     "asig": "Religión",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "L4": null,
+    "L5": null,
+    "L6": {
+     "tipo": "clase",
+     "asig": "Religión",
+     "grupos": [
+      "4ºESO B"
+     ]
+    },
+    "M1": {
+     "tipo": "clase",
+     "asig": "Religión",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "M2": null,
+    "M3": null,
+    "M4": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "M5": {
+     "tipo": "clase",
+     "asig": "Religión",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "M6": null,
+    "X1": null,
+    "X2": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "X3": {
+     "tipo": "clase",
+     "asig": "Religión",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "X4": {
+     "tipo": "clase",
+     "asig": "Religión",
+     "grupos": [
+      "4ºESO A"
+     ]
+    },
+    "X5": null,
+    "X6": {
+     "tipo": "clase",
+     "asig": "Religión",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "J1": null,
+    "J2": {
+     "tipo": "pastoral",
+     "codigo": "PA",
+     "perm": null
+    },
+    "J3": {
+     "tipo": "clase",
+     "asig": "Religión",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "J4": null,
+    "J5": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "J6": {
+     "tipo": "pastoral",
+     "codigo": "PA",
+     "perm": null
+    },
+    "V1": {
+     "tipo": "clase",
+     "asig": "Religión",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "V2": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "V3": null,
+    "V4": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "V5": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "V6": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    }
+   }
+  },
+  "DUR": {
+   "nombre": "Durán Molina, Irene",
+   "tutor": "1ºBach A",
+   "horario": {
+    "L1": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "L2": {
+     "tipo": "clase",
+     "asig": "Historia Filosofía",
+     "grupos": [
+      "2ºBach B"
+     ]
+    },
+    "L3": {
+     "tipo": "clase",
+     "asig": "Atención Educativa",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "L4": null,
+    "L5": {
+     "tipo": "clase",
+     "asig": "Filosofía",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "L6": null,
+    "M1": {
+     "tipo": "clase",
+     "asig": "Atención Educativa",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "M2": {
+     "tipo": "clase",
+     "asig": "Filosofía",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "M3": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "M4": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "M5": null,
+    "M6": {
+     "tipo": "clase",
+     "asig": "Tutoría",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "X1": {
+     "tipo": "clase",
+     "asig": "Filosofía",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "X2": {
+     "tipo": "clase",
+     "asig": "Historia Filosofía",
+     "grupos": [
+      "2ºBach A"
+     ]
+    },
+    "X3": {
+     "tipo": "clase",
+     "asig": "Atención Educativa",
+     "grupos": [
+      "3ºESO A"
+     ]
+    },
+    "X4": {
+     "tipo": "clase",
+     "asig": "Atención Educativa",
+     "grupos": [
+      "4ºESO A"
+     ]
+    },
+    "X5": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "X6": {
+     "tipo": "clase",
+     "asig": "Filosofía",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "J1": null,
+    "J2": {
+     "tipo": "clase",
+     "asig": "Filosofía",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "J3": {
+     "tipo": "clase",
+     "asig": "Historia Filosofía",
+     "grupos": [
+      "2ºBach B"
+     ]
+    },
+    "J4": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "J5": null,
+    "J6": {
+     "tipo": "clase",
+     "asig": "Historia Filosofía",
+     "grupos": [
+      "2ºBach A"
+     ]
+    },
+    "V1": {
+     "tipo": "clase",
+     "asig": "Filosofía",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "V2": null,
+    "V3": {
+     "tipo": "clase",
+     "asig": "Historia Filosofía",
+     "grupos": [
+      "2ºBach B"
+     ]
+    },
+    "V4": null,
+    "V5": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "V6": {
+     "tipo": "clase",
+     "asig": "Historia Filosofía",
+     "grupos": [
+      "2ºBach A"
+     ]
+    }
+   }
+  },
+  "EST": {
+   "nombre": "Esteban Gallego, Víctor",
+   "tutor": null,
+   "horario": {
+    "L1": null,
+    "L2": null,
+    "L3": null,
+    "L4": {
+     "tipo": "clase",
+     "asig": "Economía",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "L5": {
+     "tipo": "clase",
+     "asig": "Economía",
+     "grupos": [
+      "4ºESO A",
+      "4ºESO B"
+     ]
+    },
+    "L6": {
+     "tipo": "clase",
+     "asig": "Empresa",
+     "grupos": [
+      "2ºBach B"
+     ]
+    },
+    "M1": null,
+    "M2": {
+     "tipo": "clase",
+     "asig": "Economía",
+     "grupos": [
+      "4ºESO A",
+      "4ºESO B"
+     ]
+    },
+    "M3": {
+     "tipo": "clase",
+     "asig": "Economía",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "M4": null,
+    "M5": null,
+    "M6": {
+     "tipo": "clase",
+     "asig": "Economía",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "X1": null,
+    "X2": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "X3": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "X4": null,
+    "X5": {
+     "tipo": "clase",
+     "asig": "Empresa",
+     "grupos": [
+      "2ºBach B"
+     ]
+    },
+    "X6": null,
+    "J1": {
+     "tipo": "clase",
+     "asig": "Economía",
+     "grupos": [
+      "4ºESO A",
+      "4ºESO B"
+     ]
+    },
+    "J2": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "J3": null,
+    "J4": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "J5": {
+     "tipo": "clase",
+     "asig": "Empresa",
+     "grupos": [
+      "2ºBach B"
+     ]
+    },
+    "J6": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "V1": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "V2": {
+     "tipo": "clase",
+     "asig": "Empresa",
+     "grupos": [
+      "2ºBach B"
+     ]
+    },
+    "V3": null,
+    "V4": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "V5": {
+     "tipo": "clase",
+     "asig": "Economía",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "V6": null
+   }
+  },
+  "FLO": {
+   "nombre": "Flores Ibáñez, Alicia",
+   "tutor": null,
+   "horario": {
+    "L1": null,
+    "L2": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "L3": null,
+    "L4": null,
+    "L5": null,
+    "L6": {
+     "tipo": "clase",
+     "asig": "Refuerzo",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "M1": null,
+    "M2": null,
+    "M3": {
+     "tipo": "clase",
+     "asig": "Refuerzo",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "M4": null,
+    "M5": null,
+    "M6": null,
+    "X1": null,
+    "X2": null,
+    "X3": null,
+    "X4": null,
+    "X5": {
+     "tipo": "clase",
+     "asig": "Refuerzo",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "X6": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "J1": null,
+    "J2": null,
+    "J3": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "J4": null,
+    "J5": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "J6": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "V1": {
+     "tipo": "clase",
+     "asig": "Atención Educativa",
+     "grupos": [
+      "1ºBach B"
+     ]
+    },
+    "V2": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "V3": null,
+    "V4": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "V5": null,
+    "V6": {
+     "tipo": "clase",
+     "asig": "Refuerzo",
+     "grupos": [
+      "2ºESO A"
+     ]
+    }
+   }
+  },
+  "GOM": {
+   "nombre": "Gómez Serrano, Tomás",
+   "tutor": "3ºESO B",
+   "horario": {
+    "L1": null,
+    "L2": {
+     "tipo": "clase",
+     "asig": "Tutoría",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "L3": {
+     "tipo": "clase",
+     "asig": "Refuerzo",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "L4": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "L5": null,
+    "L6": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "M1": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "M2": {
+     "tipo": "clase",
+     "asig": "Refuerzo",
+     "grupos": [
+      "1ºESO B"
+     ]
+    },
+    "M3": null,
+    "M4": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "M5": null,
+    "M6": null,
+    "X1": null,
+    "X2": null,
+    "X3": {
+     "tipo": "clase",
+     "asig": "Refuerzo",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "X4": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "X5": null,
+    "X6": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "J1": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "J2": null,
+    "J3": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "J4": null,
+    "J5": null,
+    "J6": null,
+    "V1": {
+     "tipo": "clase",
+     "asig": "Refuerzo",
+     "grupos": [
+      "2ºESO B"
+     ]
+    },
+    "V2": {
+     "tipo": "clase",
+     "asig": "Matemáticas",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "V3": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "V4": null,
+    "V5": null,
+    "V6": null
+   }
+  },
+  "HUE": {
+   "nombre": "Huertas Calvo, Laura",
+   "tutor": "4ºESO B",
+   "horario": {
+    "L1": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "4ºESO B"
+     ]
+    },
+    "L2": null,
+    "L3": null,
+    "L4": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "L5": null,
+    "L6": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "M1": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "M2": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "M3": null,
+    "M4": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "4ºESO B"
+     ]
+    },
+    "M5": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "M6": null,
+    "X1": null,
+    "X2": null,
+    "X3": null,
+    "X4": null,
+    "X5": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "4ºESO B"
+     ]
+    },
+    "X6": null,
+    "J1": null,
+    "J2": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "J3": null,
+    "J4": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "J5": {
+     "tipo": "clase",
+     "asig": "Tutoría",
+     "grupos": [
+      "4ºESO B"
+     ]
+    },
+    "J6": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "V1": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "V2": null,
+    "V3": null,
+    "V4": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "4ºESO B"
+     ]
+    },
+    "V5": {
+     "tipo": "clase",
+     "asig": "Inglés",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "V6": null
+   }
+  },
+  "ORI": {
+   "nombre": "Ibarra Nieto, Carmen",
+   "tutor": null,
+   "horario": {
+    "L1": {
+     "tipo": "clase",
+     "asig": "Atención Educativa",
+     "grupos": [
+      "1ºBach A"
+     ]
+    },
+    "L2": {
+     "tipo": "orientacion",
+     "codigo": "OR",
+     "perm": "PERM3"
+    },
+    "L3": {
+     "tipo": "orientacion",
+     "codigo": "OR",
+     "perm": "PERM3"
+    },
+    "L4": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "L5": {
+     "tipo": "orientacion",
+     "codigo": "OR",
+     "perm": "PERM3"
+    },
+    "L6": {
+     "tipo": "clase",
+     "asig": "Atención Educativa",
+     "grupos": [
+      "4ºESO B"
+     ]
+    },
+    "M1": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "M2": {
+     "tipo": "guardia",
+     "codigo": "G3",
+     "perm": "PERM3"
+    },
+    "M3": {
+     "tipo": "orientacion",
+     "codigo": "OR",
+     "perm": "PERM3"
+    },
+    "M4": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "M5": {
+     "tipo": "clase",
+     "asig": "Atención Educativa",
+     "grupos": [
+      "2ºESO A"
+     ]
+    },
+    "M6": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "X1": null,
+    "X2": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "X3": {
+     "tipo": "orientacion",
+     "codigo": "OR",
+     "perm": "PERM3"
+    },
+    "X4": null,
+    "X5": {
+     "tipo": "orientacion",
+     "codigo": "OR",
+     "perm": "PERM3"
+    },
+    "X6": {
+     "tipo": "clase",
+     "asig": "Atención Educativa",
+     "grupos": [
+      "3ºESO B"
+     ]
+    },
+    "J1": {
+     "tipo": "orientacion",
+     "codigo": "OR",
+     "perm": "PERM3"
+    },
+    "J2": null,
+    "J3": {
+     "tipo": "clase",
+     "asig": "Atención Educativa",
+     "grupos": [
+      "1ºESO A"
+     ]
+    },
+    "J4": {
+     "tipo": "orientacion",
+     "codigo": "OR",
+     "perm": "PERM3"
+    },
+    "J5": {
+     "tipo": "orientacion",
+     "codigo": "OR",
+     "perm": "PERM3"
+    },
+    "J6": {
+     "tipo": "orientacion",
+     "codigo": "OR",
+     "perm": "PERM3"
+    },
+    "V1": null,
+    "V2": null,
+    "V3": {
+     "tipo": "orientacion",
+     "codigo": "OR",
+     "perm": "PERM3"
+    },
+    "V4": {
+     "tipo": "orientacion",
+     "codigo": "OR",
+     "perm": "PERM3"
+    },
+    "V5": null,
+    "V6": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    }
+   }
+  }
+ },
+ "permanencias": {
+  "PERM1": {
+   "L1": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "VIC"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "DUR"
+    }
+   ],
+   "L2": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "ESC"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "FLO"
+    }
+   ],
+   "L3": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "MAR"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "TOR"
+    }
+   ],
+   "L4": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "GAL"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "URB"
+    }
+   ],
+   "L5": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "ESC"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "QUI"
+    }
+   ],
+   "L6": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "VAL"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "HUE"
+    }
+   ],
+   "M1": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "PAR"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "BRA"
+    }
+   ],
+   "M2": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "CAS"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "VAL"
+    }
+   ],
+   "M3": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "NAV"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "SAL"
+    }
+   ],
+   "M4": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "HER"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "DUR"
+    }
+   ],
+   "M5": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "JIM"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "BRA"
+    }
+   ],
+   "M6": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "LOP"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "QUI"
+    }
+   ],
+   "X1": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "FER"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "URB"
+    }
+   ],
+   "X2": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "TOR"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "ORI"
+    }
+   ],
+   "X3": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "BEN"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "NAV"
+    }
+   ],
+   "X4": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "CAS"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "PAR"
+    }
+   ],
+   "X5": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "DEL"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "ARA"
+    }
+   ],
+   "X6": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "HER"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "GOM"
+    }
+   ],
+   "J1": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "ORT"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "GOM"
+    }
+   ],
+   "J2": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "LOP"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "ZAM"
+    }
+   ],
+   "J3": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "IGL"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "RAM"
+    }
+   ],
+   "J4": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "ALM"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "HUE"
+    }
+   ],
+   "J5": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "ARA"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "FLO"
+    }
+   ],
+   "J6": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "ZAM"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "EST"
+    }
+   ],
+   "V1": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "ALM"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "BEN"
+    }
+   ],
+   "V2": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "GAL"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "ORT"
+    }
+   ],
+   "V3": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "FER"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "MAR"
+    }
+   ],
+   "V4": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "RAM"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "CAM"
+    }
+   ],
+   "V5": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "JIM"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "CAM"
+    }
+   ],
+   "V6": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "IGL"
+    },
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "ORI"
+    }
+   ]
+  },
+  "PERM2": {
+   "L1": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "ESC"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "JIM"
+    },
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "URB"
+    }
+   ],
+   "L2": [
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "RAM"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "VAL"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "ZAM"
+    }
+   ],
+   "L3": [
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "ORT"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "PAR"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "URB"
+    }
+   ],
+   "L4": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "LOP"
+    },
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "VIC"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "GOM"
+    }
+   ],
+   "L5": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "IGL"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "NAV"
+    },
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "BRA"
+    }
+   ],
+   "L6": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "DEL"
+    },
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "SAL"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "GOM"
+    }
+   ],
+   "M1": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "FER"
+    },
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "HUE"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "ORI"
+    }
+   ],
+   "M2": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "HER"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "JIM"
+    },
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "TOR"
+    }
+   ],
+   "M3": [
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "ESC"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "LOP"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "QUI"
+    }
+   ],
+   "M4": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "URB"
+    },
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "CAM"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "ORI"
+    }
+   ],
+   "M5": [
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "NAV"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "SAL"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "TOR"
+    }
+   ],
+   "M6": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "CAS"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "MAR"
+    },
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "ORI"
+    }
+   ],
+   "X1": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "CAS"
+    },
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "VIC"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "ZAM"
+    }
+   ],
+   "X2": [
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "IGL"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "SAL"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "BRA"
+    }
+   ],
+   "X3": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "ALM"
+    },
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "HER"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "VAL"
+    }
+   ],
+   "X4": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "ALM"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "GAL"
+    },
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "ARA"
+    }
+   ],
+   "X5": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "BEN"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "RAM"
+    },
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "DUR"
+    }
+   ],
+   "X6": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "RAM"
+    },
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "BRA"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "FLO"
+    }
+   ],
+   "J1": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "ESC"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "FER"
+    },
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "ZAM"
+    }
+   ],
+   "J2": [
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "GAL"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "VIC"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "EST"
+    }
+   ],
+   "J3": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "DEL"
+    },
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "PAR"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "FLO"
+    }
+   ],
+   "J4": [
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "DEL"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "QUI"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "EST"
+    }
+   ],
+   "J5": [
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "MAR"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "TOR"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "CAM"
+    }
+   ],
+   "J6": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "IGL"
+    },
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "ORT"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "HUE"
+    }
+   ],
+   "V1": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "HER"
+    },
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "QUI"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "HUE"
+    }
+   ],
+   "V2": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "BEN"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "CAM"
+    },
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "FLO"
+    }
+   ],
+   "V3": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "SAL"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "ARA"
+    },
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "GOM"
+    }
+   ],
+   "V4": [
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "LOP"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "VIC"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "EST"
+    }
+   ],
+   "V5": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "ORT"
+    },
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "ARA"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "DUR"
+    }
+   ],
+   "V6": [
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "BEN"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "NAV"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "PAR"
+    }
+   ]
+  },
+  "PERM3": {
+   "L1": [
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "FER"
+    },
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "SAL"
+    }
+   ],
+   "L2": [
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "BEN"
+    },
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "NAV"
+    },
+    {
+     "codigo": "OR",
+     "tipo": "orientacion",
+     "prof": "ORI"
+    }
+   ],
+   "L3": [
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "ALM"
+    },
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "GAL"
+    },
+    {
+     "codigo": "OR",
+     "tipo": "orientacion",
+     "prof": "ORI"
+    }
+   ],
+   "L4": [
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "JIM"
+    },
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "ORI"
+    }
+   ],
+   "L5": [
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "HER"
+    },
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "VIC"
+    },
+    {
+     "codigo": "OR",
+     "tipo": "orientacion",
+     "prof": "ORI"
+    }
+   ],
+   "L6": [
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "FER"
+    },
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "NAV"
+    }
+   ],
+   "M1": [
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "DEL"
+    },
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "SAL"
+    }
+   ],
+   "M2": [
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "GAL"
+    },
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "ORI"
+    }
+   ],
+   "M3": [
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "BEN"
+    },
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "DUR"
+    },
+    {
+     "codigo": "OR",
+     "tipo": "orientacion",
+     "prof": "ORI"
+    }
+   ],
+   "M4": [
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "LOP"
+    },
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "GOM"
+    }
+   ],
+   "M5": [
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "ZAM"
+    },
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "HUE"
+    }
+   ],
+   "M6": [
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "ESC"
+    },
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "VAL"
+    }
+   ],
+   "X1": [
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "MAR"
+    },
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "PAR"
+    }
+   ],
+   "X2": [
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "CAM"
+    },
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "EST"
+    }
+   ],
+   "X3": [
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "ZAM"
+    },
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "EST"
+    },
+    {
+     "codigo": "OR",
+     "tipo": "orientacion",
+     "prof": "ORI"
+    }
+   ],
+   "X4": [
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "MAR"
+    },
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "BRA"
+    }
+   ],
+   "X5": [
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "JIM"
+    },
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "VAL"
+    },
+    {
+     "codigo": "OR",
+     "tipo": "orientacion",
+     "prof": "ORI"
+    }
+   ],
+   "X6": [
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "LOP"
+    },
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "URB"
+    }
+   ],
+   "J1": [
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "JIM"
+    },
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "ARA"
+    },
+    {
+     "codigo": "OR",
+     "tipo": "orientacion",
+     "prof": "ORI"
+    }
+   ],
+   "J2": [
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "PAR"
+    },
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "BRA"
+    }
+   ],
+   "J3": [
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "HER"
+    },
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "TOR"
+    }
+   ],
+   "J4": [
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "URB"
+    },
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "DUR"
+    },
+    {
+     "codigo": "OR",
+     "tipo": "orientacion",
+     "prof": "ORI"
+    }
+   ],
+   "J5": [
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "IGL"
+    },
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "ORT"
+    },
+    {
+     "codigo": "OR",
+     "tipo": "orientacion",
+     "prof": "ORI"
+    }
+   ],
+   "J6": [
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "CAS"
+    },
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "FLO"
+    },
+    {
+     "codigo": "OR",
+     "tipo": "orientacion",
+     "prof": "ORI"
+    }
+   ],
+   "V1": [
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "ARA"
+    },
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "EST"
+    }
+   ],
+   "V2": [
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "DEL"
+    },
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "QUI"
+    }
+   ],
+   "V3": [
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "CAS"
+    },
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "ESC"
+    },
+    {
+     "codigo": "OR",
+     "tipo": "orientacion",
+     "prof": "ORI"
+    }
+   ],
+   "V4": [
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "ORT"
+    },
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "FLO"
+    },
+    {
+     "codigo": "OR",
+     "tipo": "orientacion",
+     "prof": "ORI"
+    }
+   ],
+   "V5": [
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "ALM"
+    },
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "RAM"
+    }
+   ],
+   "V6": [
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "ALM"
+    },
+    {
+     "codigo": "G3",
+     "tipo": "guardia",
+     "prof": "CAM"
+    }
+   ]
+  }
+ },
+ "recreo": {
+  "zonas": [
+   "Aseos",
+   "Biblioteca",
+   "Capilla",
+   "Museo"
+  ],
+  "guardias": {
+   "L": {
+    "Aseos": "FER",
+    "Biblioteca": "QUI",
+    "Capilla": "ARA",
+    "Museo": "EST"
+   },
+   "M": {
+    "Aseos": "MAR",
+    "Biblioteca": "NAV",
+    "Capilla": "GAL",
+    "Museo": "CAM"
+   },
+   "X": {
+    "Aseos": "VAL",
+    "Biblioteca": "FER",
+    "Capilla": "CAS",
+    "Museo": "ARA"
+   },
+   "J": {
+    "Aseos": "IGL",
+    "Biblioteca": "ORI",
+    "Capilla": "ZAM",
+    "Museo": "BEN"
+   },
+   "V": {
+    "Aseos": "GOM",
+    "Biblioteca": "TOR",
+    "Capilla": "ZAM",
+    "Museo": "ARA"
+   }
+  }
+ }
+}
