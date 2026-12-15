@@ -1,0 +1,7110 @@
+{
+ "centro": "CDP San Antonio de Padua (Martos)",
+ "dias": {
+  "L": "Lunes",
+  "M": "Martes",
+  "X": "Miércoles",
+  "J": "Jueves",
+  "V": "Viernes"
+ },
+ "sesiones": [
+  {
+   "n": 1,
+   "inicio": "08:15",
+   "fin": "09:15"
+  },
+  {
+   "n": 2,
+   "inicio": "09:15",
+   "fin": "10:15"
+  },
+  {
+   "n": 3,
+   "inicio": "10:15",
+   "fin": "11:15"
+  },
+  {
+   "n": 4,
+   "inicio": "11:45",
+   "fin": "12:45"
+  },
+  {
+   "n": 5,
+   "inicio": "12:45",
+   "fin": "13:45"
+  },
+  {
+   "n": 6,
+   "inicio": "13:45",
+   "fin": "14:45"
+  }
+ ],
+ "recreo": {
+  "inicio": "11:15",
+  "fin": "11:45",
+  "zonas": {
+   "ASEOS": "Aseos",
+   "BIBLIOTECA": "Biblioteca (cerrar puerta escaleras)",
+   "CAPILLA": "Zona capilla (abrir puerta Bachillerato)",
+   "MUSEO": "Zona museo"
+  },
+  "guardias": {
+   "L": {
+    "ASEOS": "PEPI",
+    "BIBLIOTECA": "RAKE",
+    "CAPILLA": "VICT",
+    "MUSEO": "BERN"
+   },
+   "M": {
+    "ASEOS": "MAJO",
+    "BIBLIOTECA": "ANTO",
+    "CAPILLA": "CHAI",
+    "MUSEO": "CHEM"
+   },
+   "X": {
+    "ASEOS": "CHEL",
+    "BIBLIOTECA": "MUSI",
+    "CAPILLA": "CARM",
+    "MUSEO": "JLUI"
+   },
+   "J": {
+    "ASEOS": "ROCI",
+    "BIBLIOTECA": "ROR",
+    "CAPILLA": "SERG",
+    "MUSEO": "LUIS"
+   },
+   "V": {
+    "ASEOS": "MCAR",
+    "BIBLIOTECA": "MUSI",
+    "CAPILLA": "OLGA",
+    "MUSEO": "MARI"
+   }
+  }
+ },
+ "codigos": {
+  "gu/GU": "Guardia",
+  "co/CO": "Complementaria",
+  "PA": "Pastoral",
+  "CA": "Calidad",
+  "DI": "Dirección",
+  "SE": "Secretaría",
+  "OR": "Orientación",
+  "RL": "Refuerzo de Lengua",
+  "RI": "Refuerzo de Inglés",
+  "EQ": "Equipo directivo",
+  "JE": "Jefatura de estudios",
+  "1 (junto a un grupo)": "Optativa compartida: varias asignaturas a la vez en esa clase"
+ },
+ "orden_sustitucion": [
+  "PERM1 guardia",
+  "PERM2 guardia",
+  "Complementaria (co/CO)",
+  "PERM3",
+  "Dirección (DI)"
+ ],
+ "profesores": {
+  "MAJO": {
+   "nombre": "Mª José",
+   "tutor": "4ESOB",
+   "horario": {
+    "L1": null,
+    "M1": {
+     "tipo": "clase",
+     "asig": "in",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "X1": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "J1": {
+     "tipo": "clase",
+     "asig": "in",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "V1": {
+     "tipo": "clase",
+     "asig": "in",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "L2": {
+     "tipo": "clase",
+     "asig": "in",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "M2": {
+     "tipo": "clase",
+     "asig": "IN",
+     "grupos": [
+      "4ESOA"
+     ]
+    },
+    "X2": {
+     "tipo": "clase",
+     "asig": "IN",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "J2": {
+     "tipo": "clase",
+     "asig": "in",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "V2": {
+     "tipo": "clase",
+     "asig": "IN",
+     "grupos": [
+      "4ESOB"
+     ]
+    },
+    "L3": {
+     "tipo": "clase",
+     "asig": "in",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "M3": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM2"
+    },
+    "X3": {
+     "tipo": "clase",
+     "asig": "LI",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "J3": {
+     "tipo": "clase",
+     "asig": "IN",
+     "grupos": [
+      "4ESOB"
+     ]
+    },
+    "V3": {
+     "tipo": "clase",
+     "asig": "IN",
+     "grupos": [
+      "4ESOA"
+     ]
+    },
+    "L4": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "M4": {
+     "tipo": "clase",
+     "asig": "RI",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "X4": {
+     "tipo": "clase",
+     "asig": "IN",
+     "grupos": [
+      "4ESOB"
+     ]
+    },
+    "J4": {
+     "tipo": "clase",
+     "asig": "LI",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "V4": null,
+    "L5": {
+     "tipo": "clase",
+     "asig": "TU",
+     "grupos": [
+      "4ESOB"
+     ]
+    },
+    "M5": {
+     "tipo": "clase",
+     "asig": "IN",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "X5": {
+     "tipo": "clase",
+     "asig": "LI",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "J5": {
+     "tipo": "clase",
+     "asig": "IN",
+     "grupos": [
+      "4ESOA"
+     ]
+    },
+    "V5": null,
+    "L6": {
+     "tipo": "clase",
+     "asig": "IN",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "M6": {
+     "tipo": "clase",
+     "asig": "IN",
+     "grupos": [
+      "4ESOB"
+     ]
+    },
+    "X6": {
+     "tipo": "clase",
+     "asig": "IN",
+     "grupos": [
+      "4ESOA"
+     ]
+    },
+    "J6": {
+     "tipo": "clase",
+     "asig": "IN",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "V6": null
+   }
+  },
+  "LUIS": {
+   "nombre": "Luis",
+   "tutor": null,
+   "horario": {
+    "L1": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "M1": {
+     "tipo": "clase",
+     "asig": "FQ",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "X1": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "J1": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "V1": null,
+    "L2": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "M2": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM3"
+    },
+    "X2": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "J2": {
+     "tipo": "clase",
+     "asig": "FQ",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "V2": null,
+    "L3": {
+     "tipo": "clase",
+     "asig": "FQ",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "M3": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "X3": {
+     "tipo": "clase",
+     "asig": "FQ",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "J3": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "V3": null,
+    "L4": {
+     "tipo": "clase",
+     "asig": "FQ",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "M4": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "X4": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "J4": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "V4": null,
+    "L5": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "M5": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "X5": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM2"
+    },
+    "J5": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM2"
+    },
+    "V5": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "L6": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "M6": {
+     "tipo": "clase",
+     "asig": "FQ",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "X6": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "J6": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "V6": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "1ESOB"
+     ]
+    }
+   }
+  },
+  "PEPI": {
+   "nombre": "Pepi",
+   "tutor": "2ESOA",
+   "horario": {
+    "L1": {
+     "tipo": "clase",
+     "asig": "FR",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "M1": {
+     "tipo": "clase",
+     "asig": "FR",
+     "grupos": [
+      "4ESOA",
+      "4ESOB"
+     ]
+    },
+    "X1": null,
+    "J1": null,
+    "V1": {
+     "tipo": "clase",
+     "asig": "FR",
+     "grupos": [
+      "4ESOA",
+      "4ESOB"
+     ]
+    },
+    "L2": {
+     "tipo": "clase",
+     "asig": "FR",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "M2": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM2"
+    },
+    "X2": {
+     "tipo": "clase",
+     "asig": "FR",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "J2": null,
+    "V2": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "L3": {
+     "tipo": "clase",
+     "asig": "FR",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "M3": {
+     "tipo": "clase",
+     "asig": "FR",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "X3": {
+     "tipo": "clase",
+     "asig": "fr",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "J3": {
+     "tipo": "clase",
+     "asig": "fr",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "V3": {
+     "tipo": "clase",
+     "asig": "VC",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "L4": {
+     "tipo": "clase",
+     "asig": "FR",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "M4": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "X4": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "J4": {
+     "tipo": "clase",
+     "asig": "FR",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "V4": {
+     "tipo": "clase",
+     "asig": "TU",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "L5": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "M5": {
+     "tipo": "clase",
+     "asig": "FR",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "X5": {
+     "tipo": "clase",
+     "asig": "FR",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "J5": {
+     "tipo": "clase",
+     "asig": "FR",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "V5": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM2"
+    },
+    "L6": {
+     "tipo": "clase",
+     "asig": "FR",
+     "grupos": [
+      "4ESOA",
+      "4ESOB"
+     ]
+    },
+    "M6": null,
+    "X6": {
+     "tipo": "clase",
+     "asig": "VC",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "J6": {
+     "tipo": "clase",
+     "asig": "FR",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "V6": {
+     "tipo": "clase",
+     "asig": "FR",
+     "grupos": [
+      "2ESOA"
+     ]
+    }
+   }
+  },
+  "MARI": {
+   "nombre": "Mariuca",
+   "tutor": null,
+   "horario": {
+    "L1": {
+     "tipo": "clase",
+     "asig": "le",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "M1": {
+     "tipo": "clase",
+     "asig": "le",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "X1": {
+     "tipo": "clase",
+     "asig": "LA",
+     "grupos": [
+      "4ESOA",
+      "4ESOB"
+     ]
+    },
+    "J1": {
+     "tipo": "clase",
+     "asig": "LA",
+     "grupos": [
+      "4ESOA",
+      "4ESOB"
+     ]
+    },
+    "V1": {
+     "tipo": "clase",
+     "asig": "le",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "L2": {
+     "tipo": "clase",
+     "asig": "LA",
+     "grupos": [
+      "4ESOA",
+      "4ESOB"
+     ]
+    },
+    "M2": {
+     "tipo": "clase",
+     "asig": "le",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "X2": {
+     "tipo": "clase",
+     "asig": "la",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "J2": {
+     "tipo": "clase",
+     "asig": "la",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "V2": {
+     "tipo": "clase",
+     "asig": "le",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "L3": {
+     "tipo": "clase",
+     "asig": "LL",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "M3": {
+     "tipo": "clase",
+     "asig": "la",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "X3": {
+     "tipo": "clase",
+     "asig": "ct",
+     "grupos": [
+      "2BCA",
+      "2BCB"
+     ]
+    },
+    "J3": {
+     "tipo": "clase",
+     "asig": "la",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "V3": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM2"
+    },
+    "L4": null,
+    "M4": {
+     "tipo": "clase",
+     "asig": "ct",
+     "grupos": [
+      "2BCA",
+      "2BCB"
+     ]
+    },
+    "X4": {
+     "tipo": "clase",
+     "asig": "ct",
+     "grupos": [
+      "2BCA",
+      "2BCB"
+     ]
+    },
+    "J4": {
+     "tipo": "clase",
+     "asig": "la",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "V4": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "L5": null,
+    "M5": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "X5": {
+     "tipo": "clase",
+     "asig": "LL",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "J5": {
+     "tipo": "clase",
+     "asig": "ct",
+     "grupos": [
+      "2BCA",
+      "2BCB"
+     ]
+    },
+    "V5": {
+     "tipo": "clase",
+     "asig": "la",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "L6": null,
+    "M6": null,
+    "X6": {
+     "tipo": "clase",
+     "asig": "la",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "J6": {
+     "tipo": "clase",
+     "asig": "le",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "V6": {
+     "tipo": "clase",
+     "asig": "la",
+     "grupos": [
+      "1BCB"
+     ]
+    }
+   }
+  },
+  "SERG": {
+   "nombre": "Sergio",
+   "tutor": "3ESOB",
+   "horario": {
+    "L1": {
+     "tipo": "clase",
+     "asig": "BG",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "M1": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "X1": {
+     "tipo": "clase",
+     "asig": "BG",
+     "grupos": [
+      "4ESOA",
+      "4ESOB"
+     ]
+    },
+    "J1": {
+     "tipo": "clase",
+     "asig": "BG",
+     "grupos": [
+      "4ESOA",
+      "4ESOB"
+     ]
+    },
+    "V1": {
+     "tipo": "clase",
+     "asig": "BG",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "L2": {
+     "tipo": "clase",
+     "asig": "BG",
+     "grupos": [
+      "4ESOA",
+      "4ESOB"
+     ]
+    },
+    "M2": {
+     "tipo": "clase",
+     "asig": "bi",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "X2": {
+     "tipo": "clase",
+     "asig": "BG",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "J2": {
+     "tipo": "clase",
+     "asig": "bg",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "V2": {
+     "tipo": "clase",
+     "asig": "BG",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "L3": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "M3": {
+     "tipo": "clase",
+     "asig": "bg",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "X3": {
+     "tipo": "clase",
+     "asig": "BG",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "J3": {
+     "tipo": "clase",
+     "asig": "BG",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "V3": {
+     "tipo": "clase",
+     "asig": "bi",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "L4": {
+     "tipo": "clase",
+     "asig": "bi",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "M4": {
+     "tipo": "clase",
+     "asig": "BG",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "X4": {
+     "tipo": "clase",
+     "asig": "BG",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "J4": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "V4": {
+     "tipo": "clase",
+     "asig": "bg",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "L5": {
+     "tipo": "clase",
+     "asig": "bi",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "M5": null,
+    "X5": {
+     "tipo": "clase",
+     "asig": "TU",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "J5": {
+     "tipo": "clase",
+     "asig": "BG",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "V5": {
+     "tipo": "clase",
+     "asig": "bg",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "L6": {
+     "tipo": "calidad",
+     "codigo": "CA",
+     "perm": "PERM2"
+    },
+    "M6": null,
+    "X6": null,
+    "J6": null,
+    "V6": {
+     "tipo": "clase",
+     "asig": "BG",
+     "grupos": [
+      "1ESOA"
+     ]
+    }
+   }
+  },
+  "RAKE": {
+   "nombre": "Raquel L.",
+   "tutor": "1ESOB",
+   "horario": {
+    "L1": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM2"
+    },
+    "M1": {
+     "tipo": "clase",
+     "asig": "GH",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "X1": {
+     "tipo": "clase",
+     "asig": "GH",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "J1": {
+     "tipo": "clase",
+     "asig": "GH",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "V1": {
+     "tipo": "clase",
+     "asig": "GH",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "L2": {
+     "tipo": "clase",
+     "asig": "EP",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "M2": {
+     "tipo": "clase",
+     "asig": "GH",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "X2": {
+     "tipo": "clase",
+     "asig": "GH",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "J2": {
+     "tipo": "clase",
+     "asig": "PV",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "V2": {
+     "tipo": "clase",
+     "asig": "GH",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "L3": {
+     "tipo": "clase",
+     "asig": "GH",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "M3": {
+     "tipo": "clase",
+     "asig": "EP",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "X3": {
+     "tipo": "clase",
+     "asig": "eg",
+     "grupos": [
+      "2BCA",
+      "2BCB"
+     ]
+    },
+    "J3": {
+     "tipo": "clase",
+     "asig": "PV",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "V3": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "L4": {
+     "tipo": "clase",
+     "asig": "GH",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "M4": {
+     "tipo": "clase",
+     "asig": "EA",
+     "grupos": [
+      "4ESOA",
+      "4ESOB"
+     ]
+    },
+    "X4": {
+     "tipo": "clase",
+     "asig": "EP",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "J4": {
+     "tipo": "clase",
+     "asig": "EA",
+     "grupos": [
+      "4ESOA",
+      "4ESOB"
+     ]
+    },
+    "V4": {
+     "tipo": "clase",
+     "asig": "EP",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "L5": {
+     "tipo": "clase",
+     "asig": "GH",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "M5": {
+     "tipo": "clase",
+     "asig": "TU",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "X5": {
+     "tipo": "clase",
+     "asig": "GH",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "J5": {
+     "tipo": "clase",
+     "asig": "eg",
+     "grupos": [
+      "2BCA",
+      "2BCB"
+     ]
+    },
+    "V5": null,
+    "L6": {
+     "tipo": "clase",
+     "asig": "GH",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "M6": null,
+    "X6": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "J6": null,
+    "V6": null
+   }
+  },
+  "ANTO": {
+   "nombre": "Antonio",
+   "tutor": "2ESOB",
+   "horario": {
+    "L1": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "M1": {
+     "tipo": "clase",
+     "asig": "ed",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "X1": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "J1": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM2"
+    },
+    "V1": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "L2": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "M2": {
+     "tipo": "clase",
+     "asig": "TU",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "X2": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "4ESOA"
+     ]
+    },
+    "J2": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "V2": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "4ESOA"
+     ]
+    },
+    "L3": null,
+    "M3": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "X3": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "4ESOB"
+     ]
+    },
+    "J3": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "V3": {
+     "tipo": "clase",
+     "asig": "ed",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "L4": null,
+    "M4": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "X4": {
+     "tipo": "clase",
+     "asig": "ed",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "J4": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "V4": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "L5": null,
+    "M5": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "4ESOB"
+     ]
+    },
+    "X5": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "J5": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "V5": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "L6": null,
+    "M6": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM1"
+    },
+    "X6": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "J6": {
+     "tipo": "clase",
+     "asig": "EF",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "V6": {
+     "tipo": "clase",
+     "asig": "ed",
+     "grupos": [
+      "1BCA"
+     ]
+    }
+   }
+  },
+  "MCAR": {
+   "nombre": "Mª Carmen",
+   "tutor": "2BCB",
+   "horario": {
+    "L1": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "M1": {
+     "tipo": "clase",
+     "asig": "GH",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "X1": {
+     "tipo": "clase",
+     "asig": "ge",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "J1": null,
+    "V1": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM2"
+    },
+    "L2": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "M2": {
+     "tipo": "clase",
+     "asig": "fi",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "X2": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "J2": null,
+    "V2": {
+     "tipo": "clase",
+     "asig": "GH",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "L3": {
+     "tipo": "clase",
+     "asig": "fi",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "M3": {
+     "tipo": "clase",
+     "asig": "hf",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "X3": {
+     "tipo": "clase",
+     "asig": "GH",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "J3": null,
+    "V3": {
+     "tipo": "clase",
+     "asig": "ge",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "L4": {
+     "tipo": "clase",
+     "asig": "fi",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "M4": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "X4": {
+     "tipo": "clase",
+     "asig": "fi",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "J4": null,
+    "V4": {
+     "tipo": "clase",
+     "asig": "ge",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "L5": {
+     "tipo": "clase",
+     "asig": "hf",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "M5": {
+     "tipo": "clase",
+     "asig": "fi",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "X5": {
+     "tipo": "clase",
+     "asig": "hf",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "J5": null,
+    "V5": {
+     "tipo": "clase",
+     "asig": "hf",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "L6": {
+     "tipo": "clase",
+     "asig": "ge",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "M6": {
+     "tipo": "clase",
+     "asig": "fi",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "X6": {
+     "tipo": "clase",
+     "asig": "hf",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "J6": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "V6": {
+     "tipo": "clase",
+     "asig": "hf",
+     "grupos": [
+      "2BCA"
+     ]
+    }
+   }
+  },
+  "ROCI": {
+   "nombre": "Rocío",
+   "tutor": "4ESOA",
+   "horario": {
+    "L1": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "4ESOB"
+     ]
+    },
+    "M1": null,
+    "X1": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "J1": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "V1": null,
+    "L2": {
+     "tipo": "clase",
+     "asig": "LL",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "M2": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "X2": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "4ESOB"
+     ]
+    },
+    "J2": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "V2": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "L3": {
+     "tipo": "clase",
+     "asig": "TU",
+     "grupos": [
+      "4ESOA"
+     ]
+    },
+    "M3": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "4ESOB"
+     ]
+    },
+    "X3": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "J3": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "4ESOA"
+     ]
+    },
+    "V3": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "L4": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM2"
+    },
+    "M4": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "X4": {
+     "tipo": "clase",
+     "asig": "LL",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "J4": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "V4": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "4ESOA"
+     ]
+    },
+    "L5": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "M5": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "4ESOA"
+     ]
+    },
+    "X5": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "4ESOA"
+     ]
+    },
+    "J5": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "V5": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "L6": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "M6": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "X6": null,
+    "J6": null,
+    "V6": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "4ESOB"
+     ]
+    }
+   }
+  },
+  "JLUI": {
+   "nombre": "José Luis",
+   "tutor": null,
+   "horario": {
+    "L1": null,
+    "M1": {
+     "tipo": "clase",
+     "asig": "TE",
+     "grupos": [
+      "4ESOA",
+      "4ESOB"
+     ]
+    },
+    "X1": null,
+    "J1": {
+     "tipo": "clase",
+     "asig": "TE",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "V1": {
+     "tipo": "clase",
+     "asig": "TE",
+     "grupos": [
+      "4ESOA",
+      "4ESOB"
+     ]
+    },
+    "L2": null,
+    "M2": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM2"
+    },
+    "X2": null,
+    "J2": {
+     "tipo": "clase",
+     "asig": "TE",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "V2": {
+     "tipo": "clase",
+     "asig": "te",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "L3": {
+     "tipo": "clase",
+     "asig": "TE",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "M3": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "X3": {
+     "tipo": "clase",
+     "asig": "td",
+     "grupos": [
+      "2BCA",
+      "2BCB"
+     ]
+    },
+    "J3": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM2"
+    },
+    "V3": {
+     "tipo": "clase",
+     "asig": "te",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "L4": {
+     "tipo": "clase",
+     "asig": "RO",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "M4": {
+     "tipo": "clase",
+     "asig": "td",
+     "grupos": [
+      "2BCA",
+      "2BCB"
+     ]
+    },
+    "X4": {
+     "tipo": "clase",
+     "asig": "td",
+     "grupos": [
+      "2BCA",
+      "2BCB"
+     ]
+    },
+    "J4": {
+     "tipo": "clase",
+     "asig": "te",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "V4": {
+     "tipo": "clase",
+     "asig": "RO",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "L5": {
+     "tipo": "clase",
+     "asig": "TE",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "M5": {
+     "tipo": "clase",
+     "asig": "TE",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "X5": {
+     "tipo": "clase",
+     "asig": "te",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "J5": {
+     "tipo": "clase",
+     "asig": "td",
+     "grupos": [
+      "2BCA",
+      "2BCB"
+     ]
+    },
+    "V5": {
+     "tipo": "clase",
+     "asig": "TE",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "L6": {
+     "tipo": "clase",
+     "asig": "TE",
+     "grupos": [
+      "4ESOA",
+      "4ESOB"
+     ]
+    },
+    "M6": {
+     "tipo": "clase",
+     "asig": "RO",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "X6": {
+     "tipo": "clase",
+     "asig": "RO",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "J6": {
+     "tipo": "clase",
+     "asig": "TE",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "V6": {
+     "tipo": "clase",
+     "asig": "TE",
+     "grupos": [
+      "2ESOB"
+     ]
+    }
+   }
+  },
+  "OLGA": {
+   "nombre": "Olga",
+   "tutor": "1ESOA",
+   "horario": {
+    "L1": {
+     "tipo": "clase",
+     "asig": "IG",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "M1": {
+     "tipo": "clase",
+     "asig": "IG",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "X1": {
+     "tipo": "clase",
+     "asig": "TU",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "J1": {
+     "tipo": "clase",
+     "asig": "in",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "V1": {
+     "tipo": "clase",
+     "asig": "IG",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "L2": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM2"
+    },
+    "M2": {
+     "tipo": "clase",
+     "asig": "in",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "X2": {
+     "tipo": "clase",
+     "asig": "in",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "J2": {
+     "tipo": "clase",
+     "asig": "IN",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "V2": {
+     "tipo": "clase",
+     "asig": "in",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "L3": null,
+    "M3": {
+     "tipo": "clase",
+     "asig": "in",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "X3": {
+     "tipo": "clase",
+     "asig": "IG",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "J3": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "V3": {
+     "tipo": "clase",
+     "asig": "LI",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "L4": null,
+    "M4": {
+     "tipo": "clase",
+     "asig": "IN",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "X4": {
+     "tipo": "clase",
+     "asig": "IN",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "J4": {
+     "tipo": "clase",
+     "asig": "IG",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "V4": {
+     "tipo": "clase",
+     "asig": "IN",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "L5": null,
+    "M5": {
+     "tipo": "clase",
+     "asig": "in",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "X5": {
+     "tipo": "clase",
+     "asig": "IG",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "J5": {
+     "tipo": "clase",
+     "asig": "RI",
+     "grupos": [
+      "4ESOA"
+     ]
+    },
+    "V5": {
+     "tipo": "clase",
+     "asig": "IG",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "L6": null,
+    "M6": {
+     "tipo": "clase",
+     "asig": "in",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "X6": {
+     "tipo": "clase",
+     "asig": "in",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "J6": {
+     "tipo": "clase",
+     "asig": "IG",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "V6": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    }
+   }
+  },
+  "MANU": {
+   "nombre": "Manuel",
+   "tutor": null,
+   "horario": {
+    "L1": null,
+    "M1": null,
+    "X1": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "J1": null,
+    "V1": null,
+    "L2": {
+     "tipo": "clase",
+     "asig": "ms",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "M2": {
+     "tipo": "clase",
+     "asig": "ma",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "X2": {
+     "tipo": "clase",
+     "asig": "ms",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "J2": {
+     "tipo": "clase",
+     "asig": "ms",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "V2": {
+     "tipo": "jefatura",
+     "codigo": "JE",
+     "perm": null
+    },
+    "L3": {
+     "tipo": "clase",
+     "asig": "ms",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "M3": {
+     "tipo": "clase",
+     "asig": "ms",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "X3": {
+     "tipo": "equipo_directivo",
+     "codigo": "EQ",
+     "perm": null
+    },
+    "J3": {
+     "tipo": "clase",
+     "asig": "ms",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "V3": {
+     "tipo": "clase",
+     "asig": "ma",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "L4": {
+     "tipo": "clase",
+     "asig": "ma",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "M4": {
+     "tipo": "clase",
+     "asig": "ma",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "X4": {
+     "tipo": "equipo_directivo",
+     "codigo": "EQ",
+     "perm": null
+    },
+    "J4": {
+     "tipo": "clase",
+     "asig": "ms",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "V4": {
+     "tipo": "clase",
+     "asig": "ms",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "L5": {
+     "tipo": "clase",
+     "asig": "ma",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "M5": {
+     "tipo": "jefatura",
+     "codigo": "JE",
+     "perm": null
+    },
+    "X5": {
+     "tipo": "equipo_directivo",
+     "codigo": "EQ",
+     "perm": null
+    },
+    "J5": {
+     "tipo": "clase",
+     "asig": "ma",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "V5": {
+     "tipo": "clase",
+     "asig": "ms",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "L6": {
+     "tipo": "clase",
+     "asig": "ma",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "M6": {
+     "tipo": "clase",
+     "asig": "ms",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "X6": {
+     "tipo": "clase",
+     "asig": "ms",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "J6": {
+     "tipo": "clase",
+     "asig": "ma",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "V6": {
+     "tipo": "clase",
+     "asig": "ms",
+     "grupos": [
+      "1BCB"
+     ]
+    }
+   }
+  },
+  "RAFA": {
+   "nombre": "Rafa",
+   "tutor": null,
+   "horario": {
+    "L1": {
+     "tipo": "clase",
+     "asig": "RE",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "M1": {
+     "tipo": "secretaria",
+     "codigo": "SE",
+     "perm": "PERM3"
+    },
+    "X1": {
+     "tipo": "clase",
+     "asig": "re",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "J1": {
+     "tipo": "clase",
+     "asig": "RE",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "V1": null,
+    "L2": {
+     "tipo": "secretaria",
+     "codigo": "SE",
+     "perm": null
+    },
+    "M2": {
+     "tipo": "clase",
+     "asig": "RE",
+     "grupos": [
+      "4ESOB"
+     ]
+    },
+    "X2": {
+     "tipo": "secretaria",
+     "codigo": "SE",
+     "perm": "PERM3"
+    },
+    "J2": {
+     "tipo": "clase",
+     "asig": "RE",
+     "grupos": [
+      "4ESOA"
+     ]
+    },
+    "V2": null,
+    "L3": {
+     "tipo": "clase",
+     "asig": "RE",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "M3": {
+     "tipo": "clase",
+     "asig": "RE",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "X3": {
+     "tipo": "equipo_directivo",
+     "codigo": "EQ",
+     "perm": null
+    },
+    "J3": {
+     "tipo": "secretaria",
+     "codigo": "SE",
+     "perm": "PERM3"
+    },
+    "V3": null,
+    "L4": {
+     "tipo": "secretaria",
+     "codigo": "SE",
+     "perm": "PERM3"
+    },
+    "M4": {
+     "tipo": "clase",
+     "asig": "CC",
+     "grupos": [
+      "4ESOA",
+      "4ESOB"
+     ]
+    },
+    "X4": {
+     "tipo": "equipo_directivo",
+     "codigo": "EQ",
+     "perm": null
+    },
+    "J4": {
+     "tipo": "clase",
+     "asig": "CC",
+     "grupos": [
+      "4ESOA",
+      "4ESOB"
+     ]
+    },
+    "V4": null,
+    "L5": {
+     "tipo": "clase",
+     "asig": "re",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "M5": {
+     "tipo": "secretaria",
+     "codigo": "SE",
+     "perm": null
+    },
+    "X5": {
+     "tipo": "equipo_directivo",
+     "codigo": "EQ",
+     "perm": null
+    },
+    "J5": {
+     "tipo": "secretaria",
+     "codigo": "SE",
+     "perm": null
+    },
+    "V5": {
+     "tipo": "secretaria",
+     "codigo": "SE",
+     "perm": null
+    },
+    "L6": {
+     "tipo": "clase",
+     "asig": "RE",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "M6": {
+     "tipo": "clase",
+     "asig": "RE",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "X6": {
+     "tipo": "clase",
+     "asig": "re",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "J6": {
+     "tipo": "clase",
+     "asig": "re",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "V6": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM3"
+    }
+   }
+  },
+  "ROR": {
+   "nombre": "Raquel (Orientación)",
+   "tutor": null,
+   "horario": {
+    "L1": null,
+    "M1": null,
+    "X1": null,
+    "J1": null,
+    "V1": null,
+    "L2": null,
+    "M2": null,
+    "X2": {
+     "tipo": "orientacion",
+     "codigo": "OR",
+     "perm": null
+    },
+    "J2": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "V2": null,
+    "L3": {
+     "tipo": "orientacion",
+     "codigo": "OR",
+     "perm": null
+    },
+    "M3": {
+     "tipo": "orientacion",
+     "codigo": "OR",
+     "perm": null
+    },
+    "X3": {
+     "tipo": "orientacion",
+     "codigo": "OR",
+     "perm": "PERM3"
+    },
+    "J3": {
+     "tipo": "orientacion",
+     "codigo": "OR",
+     "perm": null
+    },
+    "V3": null,
+    "L4": {
+     "tipo": "orientacion",
+     "codigo": "OR",
+     "perm": null
+    },
+    "M4": {
+     "tipo": "orientacion",
+     "codigo": "OR",
+     "perm": "PERM3"
+    },
+    "X4": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "J4": {
+     "tipo": "orientacion",
+     "codigo": "OR",
+     "perm": "PERM3"
+    },
+    "V4": null,
+    "L5": {
+     "tipo": "orientacion",
+     "codigo": "OR",
+     "perm": "PERM3"
+    },
+    "M5": {
+     "tipo": "orientacion",
+     "codigo": "OR",
+     "perm": null
+    },
+    "X5": {
+     "tipo": "orientacion",
+     "codigo": "OR",
+     "perm": null
+    },
+    "J5": {
+     "tipo": "orientacion",
+     "codigo": "OR",
+     "perm": null
+    },
+    "V5": null,
+    "L6": null,
+    "M6": null,
+    "X6": null,
+    "J6": null,
+    "V6": null
+   }
+  },
+  "CHEM": {
+   "nombre": "Chema",
+   "tutor": "3ESOA",
+   "horario": {
+    "L1": {
+     "tipo": "clase",
+     "asig": "dt",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "M1": {
+     "tipo": "clase",
+     "asig": "TE",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "X1": {
+     "tipo": "clase",
+     "asig": "dt",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "J1": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "V1": {
+     "tipo": "clase",
+     "asig": "cd",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "L2": {
+     "tipo": "clase",
+     "asig": "cd",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "M2": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "X2": {
+     "tipo": "clase",
+     "asig": "dt",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "J2": {
+     "tipo": "clase",
+     "asig": "di",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "V2": {
+     "tipo": "guardia",
+     "codigo": "GU",
+     "perm": "PERM2"
+    },
+    "L3": {
+     "tipo": "clase",
+     "asig": "TU",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "M3": {
+     "tipo": "clase",
+     "asig": "di",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "X3": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM2"
+    },
+    "J3": null,
+    "V3": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "L4": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "M4": {
+     "tipo": "clase",
+     "asig": "pc",
+     "grupos": [
+      "2BCA",
+      "2BCB"
+     ]
+    },
+    "X4": {
+     "tipo": "clase",
+     "asig": "pc",
+     "grupos": [
+      "2BCA",
+      "2BCB"
+     ]
+    },
+    "J4": null,
+    "V4": {
+     "tipo": "clase",
+     "asig": "di",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "L5": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "M5": {
+     "tipo": "clase",
+     "asig": "dt",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "X5": {
+     "tipo": "clase",
+     "asig": "TE",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "J5": null,
+    "V5": {
+     "tipo": "clase",
+     "asig": "di",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "L6": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "M6": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "X6": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "J6": null,
+    "V6": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "3ESOA"
+     ]
+    }
+   }
+  },
+  "MUSI": {
+   "nombre": "Santi (Música)",
+   "tutor": null,
+   "horario": {
+    "L1": null,
+    "M1": {
+     "tipo": "clase",
+     "asig": "MU",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "X1": null,
+    "J1": null,
+    "V1": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "L2": null,
+    "M2": null,
+    "X2": null,
+    "J2": null,
+    "V2": {
+     "tipo": "clase",
+     "asig": "MU",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "L3": null,
+    "M3": null,
+    "X3": {
+     "tipo": "clase",
+     "asig": "MU",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "J3": null,
+    "V3": {
+     "tipo": "clase",
+     "asig": "MU",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "L4": null,
+    "M4": null,
+    "X4": {
+     "tipo": "clase",
+     "asig": "MU",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "J4": {
+     "tipo": "clase",
+     "asig": "MU",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "V4": {
+     "tipo": "clase",
+     "asig": "MU",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "L5": null,
+    "M5": null,
+    "X5": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "J5": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "V5": {
+     "tipo": "clase",
+     "asig": "MU",
+     "grupos": [
+      "1ESOA"
+     ]
+    },
+    "L6": null,
+    "M6": null,
+    "X6": null,
+    "J6": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "V6": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM2"
+    }
+   }
+  },
+  "IREN": {
+   "nombre": "Irene",
+   "tutor": null,
+   "horario": {
+    "L1": {
+     "tipo": "direccion",
+     "codigo": "DI",
+     "perm": "PERM3"
+    },
+    "M1": null,
+    "X1": {
+     "tipo": "clase",
+     "asig": "IN",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "J1": null,
+    "V1": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM3"
+    },
+    "L2": {
+     "tipo": "direccion",
+     "codigo": "DI",
+     "perm": "PERM3"
+    },
+    "M2": {
+     "tipo": "clase",
+     "asig": "IN",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "X2": {
+     "tipo": "clase",
+     "asig": "IN",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "J2": {
+     "tipo": "direccion",
+     "codigo": "DI",
+     "perm": "PERM3"
+    },
+    "V2": {
+     "tipo": "direccion",
+     "codigo": "DI",
+     "perm": "PERM3"
+    },
+    "L3": {
+     "tipo": "direccion",
+     "codigo": "DI",
+     "perm": "PERM3"
+    },
+    "M3": {
+     "tipo": "clase",
+     "asig": "DR",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "X3": {
+     "tipo": "equipo_directivo",
+     "codigo": "EQ",
+     "perm": null
+    },
+    "J3": {
+     "tipo": "clase",
+     "asig": "IN",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "V3": {
+     "tipo": "clase",
+     "asig": "IN",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "L4": {
+     "tipo": "clase",
+     "asig": "IN",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "M4": {
+     "tipo": "clase",
+     "asig": "IN",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "X4": {
+     "tipo": "equipo_directivo",
+     "codigo": "EQ",
+     "perm": null
+    },
+    "J4": {
+     "tipo": "clase",
+     "asig": "IN",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "V4": {
+     "tipo": "direccion",
+     "codigo": "DI",
+     "perm": "PERM3"
+    },
+    "L5": {
+     "tipo": "direccion",
+     "codigo": "DI",
+     "perm": "PERM3"
+    },
+    "M5": {
+     "tipo": "direccion",
+     "codigo": "DI",
+     "perm": "PERM3"
+    },
+    "X5": {
+     "tipo": "equipo_directivo",
+     "codigo": "EQ",
+     "perm": null
+    },
+    "J5": {
+     "tipo": "direccion",
+     "codigo": "DI",
+     "perm": "PERM3"
+    },
+    "V5": {
+     "tipo": "direccion",
+     "codigo": "DI",
+     "perm": "PERM3"
+    },
+    "L6": null,
+    "M6": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "X6": {
+     "tipo": "direccion",
+     "codigo": "DI",
+     "perm": "PERM3"
+    },
+    "J6": {
+     "tipo": "direccion",
+     "codigo": "DI",
+     "perm": "PERM3"
+    },
+    "V6": null
+   }
+  },
+  "CHEL": {
+   "nombre": "Chelo",
+   "tutor": null,
+   "horario": {
+    "L1": null,
+    "M1": null,
+    "X1": null,
+    "J1": null,
+    "V1": null,
+    "L2": null,
+    "M2": null,
+    "X2": null,
+    "J2": null,
+    "V2": null,
+    "L3": null,
+    "M3": {
+     "tipo": "clase",
+     "asig": "RL",
+     "grupos": [
+      "4ESOB"
+     ]
+    },
+    "X3": {
+     "tipo": "clase",
+     "asig": "ct",
+     "grupos": [
+      "2BCA",
+      "2BCB"
+     ]
+    },
+    "J3": null,
+    "V3": null,
+    "L4": null,
+    "M4": {
+     "tipo": "clase",
+     "asig": "ct",
+     "grupos": [
+      "2BCA",
+      "2BCB"
+     ]
+    },
+    "X4": {
+     "tipo": "clase",
+     "asig": "ct",
+     "grupos": [
+      "2BCA",
+      "2BCB"
+     ]
+    },
+    "J4": null,
+    "V4": null,
+    "L5": null,
+    "M5": null,
+    "X5": {
+     "tipo": "clase",
+     "asig": "RL",
+     "grupos": [
+      "4ESOA"
+     ]
+    },
+    "J5": {
+     "tipo": "clase",
+     "asig": "ct",
+     "grupos": [
+      "2BCA",
+      "2BCB"
+     ]
+    },
+    "V5": null,
+    "L6": null,
+    "M6": null,
+    "X6": null,
+    "J6": null,
+    "V6": null
+   }
+  },
+  "CARM": {
+   "nombre": "Carmen",
+   "tutor": null,
+   "horario": {
+    "L1": {
+     "tipo": "clase",
+     "asig": "hc",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "M1": {
+     "tipo": "pastoral",
+     "codigo": "PA",
+     "perm": "PERM2"
+    },
+    "X1": null,
+    "J1": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "V1": null,
+    "L2": {
+     "tipo": "clase",
+     "asig": "GH",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "M2": {
+     "tipo": "clase",
+     "asig": "GH",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "X2": null,
+    "J2": {
+     "tipo": "clase",
+     "asig": "GH",
+     "grupos": [
+      "4ESOB"
+     ]
+    },
+    "V2": null,
+    "L3": {
+     "tipo": "pastoral",
+     "codigo": "PA",
+     "perm": "PERM2"
+    },
+    "M3": {
+     "tipo": "clase",
+     "asig": "GH",
+     "grupos": [
+      "4ESOA"
+     ]
+    },
+    "X3": {
+     "tipo": "clase",
+     "asig": "GH",
+     "grupos": [
+      "4ESOA"
+     ]
+    },
+    "J3": {
+     "tipo": "clase",
+     "asig": "he",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "V3": {
+     "tipo": "clase",
+     "asig": "GH",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "L4": {
+     "tipo": "clase",
+     "asig": "he",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "M4": {
+     "tipo": "clase",
+     "asig": "hc",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "X4": {
+     "tipo": "pastoral",
+     "codigo": "PA",
+     "perm": "PERM3"
+    },
+    "J4": {
+     "tipo": "clase",
+     "asig": "he",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "V4": {
+     "tipo": "clase",
+     "asig": "GH",
+     "grupos": [
+      "4ESOB"
+     ]
+    },
+    "L5": {
+     "tipo": "clase",
+     "asig": "GH",
+     "grupos": [
+      "4ESOA"
+     ]
+    },
+    "M5": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "X5": {
+     "tipo": "clase",
+     "asig": "he",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "J5": {
+     "tipo": "clase",
+     "asig": "hc",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "V5": {
+     "tipo": "clase",
+     "asig": "he",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "L6": {
+     "tipo": "clase",
+     "asig": "he",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "M6": {
+     "tipo": "clase",
+     "asig": "he",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "X6": {
+     "tipo": "clase",
+     "asig": "GH",
+     "grupos": [
+      "4ESOB"
+     ]
+    },
+    "J6": {
+     "tipo": "clase",
+     "asig": "hc",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "V6": {
+     "tipo": "clase",
+     "asig": "he",
+     "grupos": [
+      "2BCB"
+     ]
+    }
+   }
+  },
+  "CHAI": {
+   "nombre": "Chai",
+   "tutor": "1BCB",
+   "horario": {
+    "L1": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "4ESOA"
+     ]
+    },
+    "M1": null,
+    "X1": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM2"
+    },
+    "J1": {
+     "tipo": "clase",
+     "asig": "ee",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "V1": {
+     "tipo": "clase",
+     "asig": "ce",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "L2": {
+     "tipo": "clase",
+     "asig": "ce",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "M2": null,
+    "X2": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "J2": {
+     "tipo": "clase",
+     "asig": "ee",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "V2": {
+     "tipo": "clase",
+     "asig": "ee",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "L3": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "4ESOB"
+     ]
+    },
+    "M3": null,
+    "X3": {
+     "tipo": "clase",
+     "asig": "ce",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "J3": {
+     "tipo": "clase",
+     "asig": "ce",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "V3": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "4ESOB"
+     ]
+    },
+    "L4": {
+     "tipo": "clase",
+     "asig": "EC",
+     "grupos": [
+      "4ESOA",
+      "4ESOB"
+     ]
+    },
+    "M4": null,
+    "X4": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "4ESOA"
+     ]
+    },
+    "J4": {
+     "tipo": "clase",
+     "asig": "ec",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "V4": {
+     "tipo": "clase",
+     "asig": "ec",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "L5": {
+     "tipo": "clase",
+     "asig": "ec",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "M5": {
+     "tipo": "clase",
+     "asig": "ee",
+     "grupos": [
+      "2BCB"
+     ]
+    },
+    "X5": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "4ESOB"
+     ]
+    },
+    "J5": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "4ESOB"
+     ]
+    },
+    "V5": {
+     "tipo": "clase",
+     "asig": "EC",
+     "grupos": [
+      "4ESOA",
+      "4ESOB"
+     ]
+    },
+    "L6": {
+     "tipo": "clase",
+     "asig": "ec",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "M6": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "4ESOA"
+     ]
+    },
+    "X6": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "J6": {
+     "tipo": "clase",
+     "asig": "EC",
+     "grupos": [
+      "4ESOA",
+      "4ESOB"
+     ]
+    },
+    "V6": {
+     "tipo": "clase",
+     "asig": "MA",
+     "grupos": [
+      "4ESOA"
+     ]
+    }
+   }
+  },
+  "BERN": {
+   "nombre": "Bernardo",
+   "tutor": "2BCA",
+   "horario": {
+    "L1": {
+     "tipo": "clase",
+     "asig": "qu",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "M1": null,
+    "X1": {
+     "tipo": "clase",
+     "asig": "qu",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "J1": null,
+    "V1": {
+     "tipo": "clase",
+     "asig": "FQ",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "L2": {
+     "tipo": "clase",
+     "asig": "fc",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "M2": null,
+    "X2": {
+     "tipo": "clase",
+     "asig": "qu",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "J2": {
+     "tipo": "clase",
+     "asig": "FQ",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "V2": {
+     "tipo": "clase",
+     "asig": "fq",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "L3": {
+     "tipo": "clase",
+     "asig": "fc",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "M3": null,
+    "X3": {
+     "tipo": "clase",
+     "asig": "cd",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "J3": {
+     "tipo": "clase",
+     "asig": "cd",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "V3": {
+     "tipo": "clase",
+     "asig": "fq",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "L4": {
+     "tipo": "clase",
+     "asig": "FQ",
+     "grupos": [
+      "4ESOA",
+      "4ESOB"
+     ]
+    },
+    "M4": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM2"
+    },
+    "X4": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "J4": {
+     "tipo": "clase",
+     "asig": "fq",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "V4": {
+     "tipo": "clase",
+     "asig": "fc",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "L5": {
+     "tipo": "complementaria",
+     "codigo": "CO",
+     "perm": "PERM2"
+    },
+    "M5": {
+     "tipo": "clase",
+     "asig": "qu",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "X5": {
+     "tipo": "clase",
+     "asig": "fq",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "J5": {
+     "tipo": "clase",
+     "asig": "FQ",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "V5": {
+     "tipo": "clase",
+     "asig": "FQ",
+     "grupos": [
+      "4ESOA",
+      "4ESOB"
+     ]
+    },
+    "L6": {
+     "tipo": "clase",
+     "asig": "FQ",
+     "grupos": [
+      "3ESOB"
+     ]
+    },
+    "M6": {
+     "tipo": "clase",
+     "asig": "fc",
+     "grupos": [
+      "2BCA"
+     ]
+    },
+    "X6": {
+     "tipo": "clase",
+     "asig": "FQ",
+     "grupos": [
+      "3ESOA"
+     ]
+    },
+    "J6": {
+     "tipo": "clase",
+     "asig": "FQ",
+     "grupos": [
+      "4ESOA",
+      "4ESOB"
+     ]
+    },
+    "V6": {
+     "tipo": "clase",
+     "asig": "FQ",
+     "grupos": [
+      "3ESOB"
+     ]
+    }
+   }
+  },
+  "VICT": {
+   "nombre": "Victoria",
+   "tutor": "1BCA",
+   "horario": {
+    "L1": {
+     "tipo": "clase",
+     "asig": "le",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "M1": {
+     "tipo": "clase",
+     "asig": "le",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "X1": {
+     "tipo": "clase",
+     "asig": "le",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "J1": {
+     "tipo": "clase",
+     "asig": "le",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "V1": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "L2": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "M2": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "X2": {
+     "tipo": "clase",
+     "asig": "le",
+     "grupos": [
+      "1BCA"
+     ]
+    },
+    "J2": {
+     "tipo": "clase",
+     "asig": "co",
+     "grupos": [
+      "4ESOA"
+     ]
+    },
+    "V2": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "L3": {
+     "tipo": "clase",
+     "asig": "le",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "M3": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "X3": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "J3": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "V3": {
+     "tipo": "complementaria",
+     "codigo": "co",
+     "perm": "PERM3"
+    },
+    "L4": {
+     "tipo": "clase",
+     "asig": "le",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "M4": {
+     "tipo": "clase",
+     "asig": "EL",
+     "grupos": [
+      "4ESOA",
+      "4ESOB"
+     ]
+    },
+    "X4": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "J4": {
+     "tipo": "clase",
+     "asig": "EL",
+     "grupos": [
+      "4ESOA",
+      "4ESOB"
+     ]
+    },
+    "V4": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "L5": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "M5": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "2ESOB"
+     ]
+    },
+    "X5": {
+     "tipo": "clase",
+     "asig": "le",
+     "grupos": [
+      "1BCB"
+     ]
+    },
+    "J5": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "2ESOA"
+     ]
+    },
+    "V5": {
+     "tipo": "guardia",
+     "codigo": "gu",
+     "perm": "PERM1"
+    },
+    "L6": null,
+    "M6": {
+     "tipo": "clase",
+     "asig": "LE",
+     "grupos": [
+      "1ESOB"
+     ]
+    },
+    "X6": null,
+    "J6": null,
+    "V6": null
+   }
+  }
+ },
+ "grupos": {
+  "1ESOA": {
+   "tutor": "OLGA",
+   "horario": {
+    "L1": [
+     {
+      "asig": "IG",
+      "prof": "OLGA"
+     }
+    ],
+    "M1": [
+     {
+      "asig": "MU",
+      "prof": "MUSI"
+     }
+    ],
+    "X1": [
+     {
+      "asig": "TU",
+      "prof": "OLGA"
+     }
+    ],
+    "J1": [
+     {
+      "asig": "GH",
+      "prof": "RAKE"
+     }
+    ],
+    "V1": [
+     {
+      "asig": "IG",
+      "prof": "OLGA"
+     }
+    ],
+    "L2": [
+     {
+      "asig": "EF",
+      "prof": "ANTO"
+     }
+    ],
+    "M2": [
+     {
+      "asig": "LE",
+      "prof": "ROCI"
+     }
+    ],
+    "X2": [
+     {
+      "asig": "MA",
+      "prof": "LUIS"
+     }
+    ],
+    "J2": [
+     {
+      "asig": "PV",
+      "prof": "RAKE"
+     }
+    ],
+    "V2": [
+     {
+      "asig": "GH",
+      "prof": "RAKE"
+     }
+    ],
+    "L3": [
+     {
+      "asig": "FR",
+      "prof": "PEPI"
+     },
+     {
+      "asig": "LL",
+      "prof": "MARI"
+     }
+    ],
+    "M3": [
+     {
+      "asig": "RE",
+      "prof": "RAFA"
+     }
+    ],
+    "X3": [
+     {
+      "asig": "IG",
+      "prof": "OLGA"
+     },
+     {
+      "asig": "LI",
+      "prof": "MAJO"
+     }
+    ],
+    "J3": [
+     {
+      "asig": "MA",
+      "prof": "LUIS"
+     }
+    ],
+    "V3": [
+     {
+      "asig": "LE",
+      "prof": "ROCI"
+     }
+    ],
+    "L4": [
+     {
+      "asig": "GH",
+      "prof": "RAKE"
+     }
+    ],
+    "M4": [
+     {
+      "asig": "BG",
+      "prof": "SERG"
+     }
+    ],
+    "X4": [
+     {
+      "asig": "BG",
+      "prof": "SERG"
+     }
+    ],
+    "J4": [
+     {
+      "asig": "IG",
+      "prof": "OLGA"
+     }
+    ],
+    "V4": [
+     {
+      "asig": "RO",
+      "prof": "JLUI"
+     }
+    ],
+    "L5": [
+     {
+      "asig": "MA",
+      "prof": "LUIS"
+     }
+    ],
+    "M5": [
+     {
+      "asig": "MA",
+      "prof": "LUIS"
+     }
+    ],
+    "X5": [
+     {
+      "asig": "FR",
+      "prof": "PEPI"
+     },
+     {
+      "asig": "LL",
+      "prof": "MARI"
+     }
+    ],
+    "J5": [
+     {
+      "asig": "LE",
+      "prof": "ROCI"
+     }
+    ],
+    "V5": [
+     {
+      "asig": "MU",
+      "prof": "MUSI"
+     }
+    ],
+    "L6": [
+     {
+      "asig": "LE",
+      "prof": "ROCI"
+     }
+    ],
+    "M6": [
+     {
+      "asig": "RO",
+      "prof": "JLUI"
+     }
+    ],
+    "X6": [
+     {
+      "asig": "EF",
+      "prof": "ANTO"
+     }
+    ],
+    "J6": [
+     {
+      "asig": "EF",
+      "prof": "ANTO"
+     }
+    ],
+    "V6": [
+     {
+      "asig": "BG",
+      "prof": "SERG"
+     }
+    ]
+   }
+  },
+  "1ESOB": {
+   "tutor": "RAKE",
+   "horario": {
+    "L1": [
+     {
+      "asig": "BG",
+      "prof": "SERG"
+     }
+    ],
+    "M1": [
+     {
+      "asig": "IG",
+      "prof": "OLGA"
+     }
+    ],
+    "X1": [
+     {
+      "asig": "GH",
+      "prof": "RAKE"
+     }
+    ],
+    "J1": [
+     {
+      "asig": "RE",
+      "prof": "RAFA"
+     }
+    ],
+    "V1": [
+     {
+      "asig": "EF",
+      "prof": "ANTO"
+     }
+    ],
+    "L2": [
+     {
+      "asig": "FR",
+      "prof": "PEPI"
+     }
+    ],
+    "M2": [
+     {
+      "asig": "GH",
+      "prof": "RAKE"
+     }
+    ],
+    "X2": [
+     {
+      "asig": "FR",
+      "prof": "PEPI"
+     }
+    ],
+    "J2": [
+     {
+      "asig": "EF",
+      "prof": "ANTO"
+     }
+    ],
+    "V2": [
+     {
+      "asig": "BG",
+      "prof": "SERG"
+     }
+    ],
+    "L3": [
+     {
+      "asig": "GH",
+      "prof": "RAKE"
+     }
+    ],
+    "M3": [
+     {
+      "asig": "MA",
+      "prof": "LUIS"
+     }
+    ],
+    "X3": [
+     {
+      "asig": "LE",
+      "prof": "VICT"
+     }
+    ],
+    "J3": [
+     {
+      "asig": "PV",
+      "prof": "RAKE"
+     }
+    ],
+    "V3": [
+     {
+      "asig": "MU",
+      "prof": "MUSI"
+     }
+    ],
+    "L4": [
+     {
+      "asig": "RO",
+      "prof": "JLUI"
+     }
+    ],
+    "M4": [
+     {
+      "asig": "EF",
+      "prof": "ANTO"
+     }
+    ],
+    "X4": [
+     {
+      "asig": "MA",
+      "prof": "LUIS"
+     }
+    ],
+    "J4": [
+     {
+      "asig": "MU",
+      "prof": "MUSI"
+     }
+    ],
+    "V4": [
+     {
+      "asig": "LE",
+      "prof": "VICT"
+     }
+    ],
+    "L5": [
+     {
+      "asig": "LE",
+      "prof": "VICT"
+     }
+    ],
+    "M5": [
+     {
+      "asig": "TU",
+      "prof": "RAKE"
+     }
+    ],
+    "X5": [
+     {
+      "asig": "IG",
+      "prof": "OLGA"
+     },
+     {
+      "asig": "LI",
+      "prof": "MAJO"
+     }
+    ],
+    "J5": [
+     {
+      "asig": "BG",
+      "prof": "SERG"
+     }
+    ],
+    "V5": [
+     {
+      "asig": "IG",
+      "prof": "OLGA"
+     }
+    ],
+    "L6": [
+     {
+      "asig": "MA",
+      "prof": "LUIS"
+     }
+    ],
+    "M6": [
+     {
+      "asig": "LE",
+      "prof": "VICT"
+     }
+    ],
+    "X6": [
+     {
+      "asig": "RO",
+      "prof": "JLUI"
+     }
+    ],
+    "J6": [
+     {
+      "asig": "IG",
+      "prof": "OLGA"
+     }
+    ],
+    "V6": [
+     {
+      "asig": "MA",
+      "prof": "LUIS"
+     }
+    ]
+   }
+  },
+  "2ESOA": {
+   "tutor": "PEPI",
+   "horario": {
+    "L1": [
+     {
+      "asig": "EF",
+      "prof": "ANTO"
+     }
+    ],
+    "M1": [
+     {
+      "asig": "GH",
+      "prof": "RAKE"
+     }
+    ],
+    "X1": [
+     {
+      "asig": "MA",
+      "prof": "LUIS"
+     }
+    ],
+    "J1": [
+     {
+      "asig": "TE",
+      "prof": "JLUI"
+     }
+    ],
+    "V1": [
+     {
+      "asig": "LE",
+      "prof": "VICT"
+     }
+    ],
+    "L2": [
+     {
+      "asig": "MA",
+      "prof": "LUIS"
+     }
+    ],
+    "M2": [
+     {
+      "asig": "IN",
+      "prof": "IREN"
+     }
+    ],
+    "X2": [
+     {
+      "asig": "IN",
+      "prof": "IREN"
+     }
+    ],
+    "J2": [
+     {
+      "asig": "FQ",
+      "prof": "LUIS"
+     }
+    ],
+    "V2": [
+     {
+      "asig": "MU",
+      "prof": "MUSI"
+     }
+    ],
+    "L3": [
+     {
+      "asig": "TE",
+      "prof": "JLUI"
+     }
+    ],
+    "M3": [
+     {
+      "asig": "LE",
+      "prof": "VICT"
+     }
+    ],
+    "X3": [
+     {
+      "asig": "MU",
+      "prof": "MUSI"
+     }
+    ],
+    "J3": [
+     {
+      "asig": "IN",
+      "prof": "IREN"
+     }
+    ],
+    "V3": [
+     {
+      "asig": "IN",
+      "prof": "IREN"
+     },
+     {
+      "asig": "LI",
+      "prof": "OLGA"
+     }
+    ],
+    "L4": [
+     {
+      "asig": "FQ",
+      "prof": "LUIS"
+     }
+    ],
+    "M4": [
+     {
+      "asig": "MA",
+      "prof": "LUIS"
+     }
+    ],
+    "X4": [
+     {
+      "asig": "LE",
+      "prof": "VICT"
+     },
+     {
+      "asig": "LL",
+      "prof": "ROCI"
+     }
+    ],
+    "J4": [
+     {
+      "asig": "EF",
+      "prof": "ANTO"
+     }
+    ],
+    "V4": [
+     {
+      "asig": "TU",
+      "prof": "PEPI"
+     }
+    ],
+    "L5": [
+     {
+      "asig": "GH",
+      "prof": "RAKE"
+     }
+    ],
+    "M5": [
+     {
+      "asig": "FR",
+      "prof": "PEPI"
+     }
+    ],
+    "X5": [
+     {
+      "asig": "GH",
+      "prof": "RAKE"
+     }
+    ],
+    "J5": [
+     {
+      "asig": "LE",
+      "prof": "VICT"
+     }
+    ],
+    "V5": [
+     {
+      "asig": "TE",
+      "prof": "JLUI"
+     }
+    ],
+    "L6": [
+     {
+      "asig": "RE",
+      "prof": "RAFA"
+     }
+    ],
+    "M6": [
+     {
+      "asig": "FQ",
+      "prof": "LUIS"
+     }
+    ],
+    "X6": [
+     {
+      "asig": "VC",
+      "prof": "PEPI"
+     }
+    ],
+    "J6": [
+     {
+      "asig": "MA",
+      "prof": "LUIS"
+     }
+    ],
+    "V6": [
+     {
+      "asig": "FR",
+      "prof": "PEPI"
+     }
+    ]
+   }
+  },
+  "2ESOB": {
+   "tutor": "ANTO",
+   "horario": {
+    "L1": [
+     {
+      "asig": "MA",
+      "prof": "LUIS"
+     }
+    ],
+    "M1": [
+     {
+      "asig": "FQ",
+      "prof": "LUIS"
+     }
+    ],
+    "X1": [
+     {
+      "asig": "IN",
+      "prof": "IREN"
+     }
+    ],
+    "J1": [
+     {
+      "asig": "MA",
+      "prof": "LUIS"
+     }
+    ],
+    "V1": [
+     {
+      "asig": "GH",
+      "prof": "RAKE"
+     }
+    ],
+    "L2": [
+     {
+      "asig": "LE",
+      "prof": "VICT"
+     },
+     {
+      "asig": "LL",
+      "prof": "ROCI"
+     }
+    ],
+    "M2": [
+     {
+      "asig": "TU",
+      "prof": "ANTO"
+     }
+    ],
+    "X2": [
+     {
+      "asig": "GH",
+      "prof": "RAKE"
+     }
+    ],
+    "J2": [
+     {
+      "asig": "TE",
+      "prof": "JLUI"
+     }
+    ],
+    "V2": [
+     {
+      "asig": "LE",
+      "prof": "VICT"
+     }
+    ],
+    "L3": [
+     {
+      "asig": "FQ",
+      "prof": "LUIS"
+     }
+    ],
+    "M3": [
+     {
+      "asig": "FR",
+      "prof": "PEPI"
+     }
+    ],
+    "X3": [
+     {
+      "asig": "FQ",
+      "prof": "LUIS"
+     }
+    ],
+    "J3": [
+     {
+      "asig": "LE",
+      "prof": "VICT"
+     }
+    ],
+    "V3": [
+     {
+      "asig": "VC",
+      "prof": "PEPI"
+     }
+    ],
+    "L4": [
+     {
+      "asig": "IN",
+      "prof": "IREN"
+     }
+    ],
+    "M4": [
+     {
+      "asig": "IN",
+      "prof": "IREN"
+     }
+    ],
+    "X4": [
+     {
+      "asig": "MU",
+      "prof": "MUSI"
+     }
+    ],
+    "J4": [
+     {
+      "asig": "LI",
+      "prof": "MAJO"
+     },
+     {
+      "asig": "IN",
+      "prof": "IREN"
+     }
+    ],
+    "V4": [
+     {
+      "asig": "MU",
+      "prof": "MUSI"
+     }
+    ],
+    "L5": [
+     {
+      "asig": "TE",
+      "prof": "JLUI"
+     }
+    ],
+    "M5": [
+     {
+      "asig": "LE",
+      "prof": "VICT"
+     }
+    ],
+    "X5": [
+     {
+      "asig": "EF",
+      "prof": "ANTO"
+     }
+    ],
+    "J5": [
+     {
+      "asig": "EF",
+      "prof": "ANTO"
+     }
+    ],
+    "V5": [
+     {
+      "asig": "MA",
+      "prof": "LUIS"
+     }
+    ],
+    "L6": [
+     {
+      "asig": "GH",
+      "prof": "RAKE"
+     }
+    ],
+    "M6": [
+     {
+      "asig": "RE",
+      "prof": "RAFA"
+     }
+    ],
+    "X6": [
+     {
+      "asig": "MA",
+      "prof": "LUIS"
+     }
+    ],
+    "J6": [
+     {
+      "asig": "FR",
+      "prof": "PEPI"
+     }
+    ],
+    "V6": [
+     {
+      "asig": "TE",
+      "prof": "JLUI"
+     }
+    ]
+   }
+  },
+  "3ESOA": {
+   "tutor": "CHEM",
+   "horario": {
+    "L1": [
+     {
+      "asig": "RE",
+      "prof": "RAFA"
+     }
+    ],
+    "M1": [
+     {
+      "asig": "TE",
+      "prof": "CHEM"
+     }
+    ],
+    "X1": [
+     {
+      "asig": "LE",
+      "prof": "ROCI"
+     }
+    ],
+    "J1": [
+     {
+      "asig": "MA",
+      "prof": "CHEM"
+     }
+    ],
+    "V1": [
+     {
+      "asig": "FQ",
+      "prof": "BERN"
+     }
+    ],
+    "L2": [
+     {
+      "asig": "GH",
+      "prof": "CARM"
+     }
+    ],
+    "M2": [
+     {
+      "asig": "GH",
+      "prof": "CARM"
+     }
+    ],
+    "X2": [
+     {
+      "asig": "IN",
+      "prof": "MAJO"
+     }
+    ],
+    "J2": [
+     {
+      "asig": "FQ",
+      "prof": "BERN"
+     }
+    ],
+    "V2": [
+     {
+      "asig": "LE",
+      "prof": "ROCI"
+     }
+    ],
+    "L3": [
+     {
+      "asig": "TU",
+      "prof": "CHEM"
+     }
+    ],
+    "M3": [
+     {
+      "asig": "EF",
+      "prof": "ANTO"
+     }
+    ],
+    "X3": [
+     {
+      "asig": "BG",
+      "prof": "SERG"
+     }
+    ],
+    "J3": [
+     {
+      "asig": "BG",
+      "prof": "SERG"
+     }
+    ],
+    "V3": [
+     {
+      "asig": "GH",
+      "prof": "CARM"
+     }
+    ],
+    "L4": [
+     {
+      "asig": "FR",
+      "prof": "PEPI"
+     }
+    ],
+    "M4": [
+     {
+      "asig": "LE",
+      "prof": "ROCI"
+     }
+    ],
+    "X4": [
+     {
+      "asig": "EP",
+      "prof": "RAKE"
+     }
+    ],
+    "J4": [
+     {
+      "asig": "LE",
+      "prof": "ROCI"
+     }
+    ],
+    "V4": [
+     {
+      "asig": "EP",
+      "prof": "RAKE"
+     }
+    ],
+    "L5": [
+     {
+      "asig": "MA",
+      "prof": "CHEM"
+     }
+    ],
+    "M5": [
+     {
+      "asig": "IN",
+      "prof": "MAJO"
+     }
+    ],
+    "X5": [
+     {
+      "asig": "TE",
+      "prof": "CHEM"
+     }
+    ],
+    "J5": [
+     {
+      "asig": "FR",
+      "prof": "PEPI"
+     }
+    ],
+    "V5": [
+     {
+      "asig": "EF",
+      "prof": "ANTO"
+     }
+    ],
+    "L6": [
+     {
+      "asig": "IN",
+      "prof": "MAJO"
+     }
+    ],
+    "M6": [
+     {
+      "asig": "MA",
+      "prof": "CHEM"
+     }
+    ],
+    "X6": [
+     {
+      "asig": "FQ",
+      "prof": "BERN"
+     }
+    ],
+    "J6": [
+     {
+      "asig": "IN",
+      "prof": "MAJO"
+     }
+    ],
+    "V6": [
+     {
+      "asig": "MA",
+      "prof": "CHEM"
+     }
+    ]
+   }
+  },
+  "3ESOB": {
+   "tutor": "SERG",
+   "horario": {
+    "L1": [
+     {
+      "asig": "FR",
+      "prof": "PEPI"
+     }
+    ],
+    "M1": [
+     {
+      "asig": "GH",
+      "prof": "MCAR"
+     }
+    ],
+    "X1": [
+     {
+      "asig": "EF",
+      "prof": "ANTO"
+     }
+    ],
+    "J1": [
+     {
+      "asig": "LE",
+      "prof": "ROCI"
+     }
+    ],
+    "V1": [
+     {
+      "asig": "BG",
+      "prof": "SERG"
+     }
+    ],
+    "L2": [
+     {
+      "asig": "EP",
+      "prof": "RAKE"
+     }
+    ],
+    "M2": [
+     {
+      "asig": "MA",
+      "prof": "CHEM"
+     }
+    ],
+    "X2": [
+     {
+      "asig": "BG",
+      "prof": "SERG"
+     }
+    ],
+    "J2": [
+     {
+      "asig": "IN",
+      "prof": "OLGA"
+     }
+    ],
+    "V2": [
+     {
+      "asig": "GH",
+      "prof": "MCAR"
+     }
+    ],
+    "L3": [
+     {
+      "asig": "RE",
+      "prof": "RAFA"
+     }
+    ],
+    "M3": [
+     {
+      "asig": "EP",
+      "prof": "RAKE"
+     }
+    ],
+    "X3": [
+     {
+      "asig": "GH",
+      "prof": "MCAR"
+     }
+    ],
+    "J3": [
+     {
+      "asig": "EF",
+      "prof": "ANTO"
+     }
+    ],
+    "V3": [
+     {
+      "asig": "MA",
+      "prof": "CHEM"
+     }
+    ],
+    "L4": [
+     {
+      "asig": "MA",
+      "prof": "CHEM"
+     }
+    ],
+    "M4": [
+     {
+      "asig": "IN",
+      "prof": "OLGA"
+     },
+     {
+      "asig": "RI",
+      "prof": "MAJO"
+     }
+    ],
+    "X4": [
+     {
+      "asig": "IN",
+      "prof": "OLGA"
+     }
+    ],
+    "J4": [
+     {
+      "asig": "FR",
+      "prof": "PEPI"
+     }
+    ],
+    "V4": [
+     {
+      "asig": "IN",
+      "prof": "OLGA"
+     }
+    ],
+    "L5": [
+     {
+      "asig": "LE",
+      "prof": "ROCI"
+     }
+    ],
+    "M5": [
+     {
+      "asig": "TE",
+      "prof": "JLUI"
+     }
+    ],
+    "X5": [
+     {
+      "asig": "TU",
+      "prof": "SERG"
+     }
+    ],
+    "J5": [
+     {
+      "asig": "FQ",
+      "prof": "BERN"
+     }
+    ],
+    "V5": [
+     {
+      "asig": "LE",
+      "prof": "ROCI"
+     }
+    ],
+    "L6": [
+     {
+      "asig": "FQ",
+      "prof": "BERN"
+     }
+    ],
+    "M6": [
+     {
+      "asig": "LE",
+      "prof": "ROCI"
+     }
+    ],
+    "X6": [
+     {
+      "asig": "MA",
+      "prof": "CHEM"
+     }
+    ],
+    "J6": [
+     {
+      "asig": "TE",
+      "prof": "JLUI"
+     }
+    ],
+    "V6": [
+     {
+      "asig": "FQ",
+      "prof": "BERN"
+     }
+    ]
+   }
+  },
+  "4ESOA": {
+   "tutor": "ROCI",
+   "horario": {
+    "L1": [
+     {
+      "asig": "MA",
+      "prof": "CHAI"
+     }
+    ],
+    "M1": [
+     {
+      "asig": "FR",
+      "prof": "PEPI"
+     },
+     {
+      "asig": "TE",
+      "prof": "JLUI"
+     }
+    ],
+    "X1": [
+     {
+      "asig": "BG",
+      "prof": "SERG"
+     },
+     {
+      "asig": "LA",
+      "prof": "MARI"
+     }
+    ],
+    "J1": [
+     {
+      "asig": "BG",
+      "prof": "SERG"
+     },
+     {
+      "asig": "LA",
+      "prof": "MARI"
+     }
+    ],
+    "V1": [
+     {
+      "asig": "FR",
+      "prof": "PEPI"
+     },
+     {
+      "asig": "TE",
+      "prof": "JLUI"
+     }
+    ],
+    "L2": [
+     {
+      "asig": "BG",
+      "prof": "SERG"
+     },
+     {
+      "asig": "LA",
+      "prof": "MARI"
+     }
+    ],
+    "M2": [
+     {
+      "asig": "IN",
+      "prof": "MAJO"
+     }
+    ],
+    "X2": [
+     {
+      "asig": "EF",
+      "prof": "ANTO"
+     }
+    ],
+    "J2": [
+     {
+      "asig": "RE",
+      "prof": "RAFA"
+     },
+     {
+      "asig": "co",
+      "prof": "VICT"
+     }
+    ],
+    "V2": [
+     {
+      "asig": "EF",
+      "prof": "ANTO"
+     }
+    ],
+    "L3": [
+     {
+      "asig": "TU",
+      "prof": "ROCI"
+     }
+    ],
+    "M3": [
+     {
+      "asig": "GH",
+      "prof": "CARM"
+     }
+    ],
+    "X3": [
+     {
+      "asig": "GH",
+      "prof": "CARM"
+     }
+    ],
+    "J3": [
+     {
+      "asig": "LE",
+      "prof": "ROCI"
+     }
+    ],
+    "V3": [
+     {
+      "asig": "IN",
+      "prof": "MAJO"
+     }
+    ],
+    "L4": [
+     {
+      "asig": "FQ",
+      "prof": "BERN"
+     },
+     {
+      "asig": "EC",
+      "prof": "CHAI"
+     }
+    ],
+    "M4": [
+     {
+      "asig": "EA",
+      "prof": "RAKE"
+     },
+     {
+      "asig": "EL",
+      "prof": "VICT"
+     },
+     {
+      "asig": "CC",
+      "prof": "RAFA"
+     }
+    ],
+    "X4": [
+     {
+      "asig": "MA",
+      "prof": "CHAI"
+     }
+    ],
+    "J4": [
+     {
+      "asig": "EA",
+      "prof": "RAKE"
+     },
+     {
+      "asig": "EL",
+      "prof": "VICT"
+     },
+     {
+      "asig": "CC",
+      "prof": "RAFA"
+     }
+    ],
+    "V4": [
+     {
+      "asig": "LE",
+      "prof": "ROCI"
+     }
+    ],
+    "L5": [
+     {
+      "asig": "GH",
+      "prof": "CARM"
+     }
+    ],
+    "M5": [
+     {
+      "asig": "LE",
+      "prof": "ROCI"
+     }
+    ],
+    "X5": [
+     {
+      "asig": "LE",
+      "prof": "ROCI"
+     },
+     {
+      "asig": "RL",
+      "prof": "CHEL"
+     }
+    ],
+    "J5": [
+     {
+      "asig": "IN",
+      "prof": "MAJO"
+     },
+     {
+      "asig": "RI",
+      "prof": "OLGA"
+     }
+    ],
+    "V5": [
+     {
+      "asig": "FQ",
+      "prof": "BERN"
+     },
+     {
+      "asig": "EC",
+      "prof": "CHAI"
+     }
+    ],
+    "L6": [
+     {
+      "asig": "FR",
+      "prof": "PEPI"
+     },
+     {
+      "asig": "TE",
+      "prof": "JLUI"
+     }
+    ],
+    "M6": [
+     {
+      "asig": "MA",
+      "prof": "CHAI"
+     }
+    ],
+    "X6": [
+     {
+      "asig": "IN",
+      "prof": "MAJO"
+     }
+    ],
+    "J6": [
+     {
+      "asig": "FQ",
+      "prof": "BERN"
+     },
+     {
+      "asig": "EC",
+      "prof": "CHAI"
+     }
+    ],
+    "V6": [
+     {
+      "asig": "MA",
+      "prof": "CHAI"
+     }
+    ]
+   }
+  },
+  "4ESOB": {
+   "tutor": "MAJO",
+   "horario": {
+    "L1": [
+     {
+      "asig": "LE",
+      "prof": "ROCI"
+     }
+    ],
+    "M1": [
+     {
+      "asig": "FR",
+      "prof": "PEPI"
+     },
+     {
+      "asig": "TE",
+      "prof": "JLUI"
+     }
+    ],
+    "X1": [
+     {
+      "asig": "BG",
+      "prof": "SERG"
+     },
+     {
+      "asig": "LA",
+      "prof": "MARI"
+     }
+    ],
+    "J1": [
+     {
+      "asig": "BG",
+      "prof": "SERG"
+     },
+     {
+      "asig": "LA",
+      "prof": "MARI"
+     }
+    ],
+    "V1": [
+     {
+      "asig": "FR",
+      "prof": "PEPI"
+     },
+     {
+      "asig": "TE",
+      "prof": "JLUI"
+     }
+    ],
+    "L2": [
+     {
+      "asig": "BG",
+      "prof": "SERG"
+     },
+     {
+      "asig": "LA",
+      "prof": "MARI"
+     }
+    ],
+    "M2": [
+     {
+      "asig": "RE",
+      "prof": "RAFA"
+     }
+    ],
+    "X2": [
+     {
+      "asig": "LE",
+      "prof": "ROCI"
+     }
+    ],
+    "J2": [
+     {
+      "asig": "GH",
+      "prof": "CARM"
+     }
+    ],
+    "V2": [
+     {
+      "asig": "IN",
+      "prof": "MAJO"
+     }
+    ],
+    "L3": [
+     {
+      "asig": "MA",
+      "prof": "CHAI"
+     }
+    ],
+    "M3": [
+     {
+      "asig": "LE",
+      "prof": "ROCI"
+     },
+     {
+      "asig": "RL",
+      "prof": "CHEL"
+     }
+    ],
+    "X3": [
+     {
+      "asig": "EF",
+      "prof": "ANTO"
+     }
+    ],
+    "J3": [
+     {
+      "asig": "IN",
+      "prof": "MAJO"
+     }
+    ],
+    "V3": [
+     {
+      "asig": "MA",
+      "prof": "CHAI"
+     }
+    ],
+    "L4": [
+     {
+      "asig": "FQ",
+      "prof": "BERN"
+     },
+     {
+      "asig": "EC",
+      "prof": "CHAI"
+     }
+    ],
+    "M4": [
+     {
+      "asig": "EA",
+      "prof": "RAKE"
+     },
+     {
+      "asig": "EL",
+      "prof": "VICT"
+     },
+     {
+      "asig": "CC",
+      "prof": "RAFA"
+     }
+    ],
+    "X4": [
+     {
+      "asig": "IN",
+      "prof": "MAJO"
+     }
+    ],
+    "J4": [
+     {
+      "asig": "EA",
+      "prof": "RAKE"
+     },
+     {
+      "asig": "EL",
+      "prof": "VICT"
+     },
+     {
+      "asig": "CC",
+      "prof": "RAFA"
+     }
+    ],
+    "V4": [
+     {
+      "asig": "GH",
+      "prof": "CARM"
+     }
+    ],
+    "L5": [
+     {
+      "asig": "TU",
+      "prof": "MAJO"
+     }
+    ],
+    "M5": [
+     {
+      "asig": "EF",
+      "prof": "ANTO"
+     }
+    ],
+    "X5": [
+     {
+      "asig": "MA",
+      "prof": "CHAI"
+     }
+    ],
+    "J5": [
+     {
+      "asig": "MA",
+      "prof": "CHAI"
+     }
+    ],
+    "V5": [
+     {
+      "asig": "FQ",
+      "prof": "BERN"
+     },
+     {
+      "asig": "EC",
+      "prof": "CHAI"
+     }
+    ],
+    "L6": [
+     {
+      "asig": "FR",
+      "prof": "PEPI"
+     },
+     {
+      "asig": "TE",
+      "prof": "JLUI"
+     }
+    ],
+    "M6": [
+     {
+      "asig": "IN",
+      "prof": "MAJO"
+     }
+    ],
+    "X6": [
+     {
+      "asig": "GH",
+      "prof": "CARM"
+     }
+    ],
+    "J6": [
+     {
+      "asig": "FQ",
+      "prof": "BERN"
+     },
+     {
+      "asig": "EC",
+      "prof": "CHAI"
+     }
+    ],
+    "V6": [
+     {
+      "asig": "LE",
+      "prof": "ROCI"
+     }
+    ]
+   }
+  },
+  "1BCA": {
+   "tutor": "VICT",
+   "horario": {
+    "L1": [
+     {
+      "asig": "le",
+      "prof": "VICT"
+     }
+    ],
+    "M1": [
+     {
+      "asig": "le",
+      "prof": "VICT"
+     }
+    ],
+    "X1": [
+     {
+      "asig": "le",
+      "prof": "VICT"
+     }
+    ],
+    "J1": [
+     {
+      "asig": "in",
+      "prof": "OLGA"
+     }
+    ],
+    "V1": [
+     {
+      "asig": "ce",
+      "prof": "CHAI"
+     }
+    ],
+    "L2": [
+     {
+      "asig": "ce",
+      "prof": "CHAI"
+     }
+    ],
+    "M2": [
+     {
+      "asig": "fi",
+      "prof": "MCAR"
+     }
+    ],
+    "X2": [
+     {
+      "asig": "le",
+      "prof": "VICT"
+     }
+    ],
+    "J2": [
+     {
+      "asig": "bg",
+      "prof": "SERG"
+     },
+     {
+      "asig": "di",
+      "prof": "CHEM"
+     }
+    ],
+    "V2": [
+     {
+      "asig": "fq",
+      "prof": "BERN"
+     },
+     {
+      "asig": "te",
+      "prof": "JLUI"
+     }
+    ],
+    "L3": [
+     {
+      "asig": "fi",
+      "prof": "MCAR"
+     }
+    ],
+    "M3": [
+     {
+      "asig": "bg",
+      "prof": "SERG"
+     },
+     {
+      "asig": "di",
+      "prof": "CHEM"
+     }
+    ],
+    "X3": [
+     {
+      "asig": "cd",
+      "prof": "BERN"
+     }
+    ],
+    "J3": [
+     {
+      "asig": "cd",
+      "prof": "BERN"
+     }
+    ],
+    "V3": [
+     {
+      "asig": "fq",
+      "prof": "BERN"
+     },
+     {
+      "asig": "te",
+      "prof": "JLUI"
+     }
+    ],
+    "L4": [
+     {
+      "asig": "fi",
+      "prof": "MCAR"
+     }
+    ],
+    "M4": [
+     {
+      "asig": "ma",
+      "prof": "MANU"
+     }
+    ],
+    "X4": [
+     {
+      "asig": "ed",
+      "prof": "ANTO"
+     }
+    ],
+    "J4": [
+     {
+      "asig": "fq",
+      "prof": "BERN"
+     },
+     {
+      "asig": "te",
+      "prof": "JLUI"
+     }
+    ],
+    "V4": [
+     {
+      "asig": "bg",
+      "prof": "SERG"
+     },
+     {
+      "asig": "di",
+      "prof": "CHEM"
+     }
+    ],
+    "L5": [
+     {
+      "asig": "re",
+      "prof": "RAFA"
+     }
+    ],
+    "M5": [
+     {
+      "asig": "in",
+      "prof": "OLGA"
+     }
+    ],
+    "X5": [
+     {
+      "asig": "fq",
+      "prof": "BERN"
+     },
+     {
+      "asig": "te",
+      "prof": "JLUI"
+     }
+    ],
+    "J5": [
+     {
+      "asig": "ma",
+      "prof": "MANU"
+     }
+    ],
+    "V5": [
+     {
+      "asig": "bg",
+      "prof": "SERG"
+     },
+     {
+      "asig": "di",
+      "prof": "CHEM"
+     }
+    ],
+    "L6": [
+     {
+      "asig": "ma",
+      "prof": "MANU"
+     }
+    ],
+    "M6": [
+     {
+      "asig": "in",
+      "prof": "OLGA"
+     }
+    ],
+    "X6": [
+     {
+      "asig": "in",
+      "prof": "OLGA"
+     }
+    ],
+    "J6": [
+     {
+      "asig": "ma",
+      "prof": "MANU"
+     }
+    ],
+    "V6": [
+     {
+      "asig": "ed",
+      "prof": "ANTO"
+     }
+    ]
+   }
+  },
+  "1BCB": {
+   "tutor": "CHAI",
+   "horario": {
+    "L1": [
+     {
+      "asig": "hc",
+      "prof": "CARM"
+     }
+    ],
+    "M1": [
+     {
+      "asig": "ed",
+      "prof": "ANTO"
+     }
+    ],
+    "X1": [
+     {
+      "asig": "re",
+      "prof": "RAFA"
+     }
+    ],
+    "J1": [
+     {
+      "asig": "le",
+      "prof": "VICT"
+     }
+    ],
+    "V1": [
+     {
+      "asig": "cd",
+      "prof": "CHEM"
+     }
+    ],
+    "L2": [
+     {
+      "asig": "cd",
+      "prof": "CHEM"
+     }
+    ],
+    "M2": [
+     {
+      "asig": "in",
+      "prof": "OLGA"
+     }
+    ],
+    "X2": [
+     {
+      "asig": "in",
+      "prof": "OLGA"
+     }
+    ],
+    "J2": [
+     {
+      "asig": "la",
+      "prof": "MARI"
+     },
+     {
+      "asig": "ms",
+      "prof": "MANU"
+     }
+    ],
+    "V2": [
+     {
+      "asig": "in",
+      "prof": "OLGA"
+     }
+    ],
+    "L3": [
+     {
+      "asig": "le",
+      "prof": "VICT"
+     }
+    ],
+    "M3": [
+     {
+      "asig": "in",
+      "prof": "OLGA"
+     },
+     {
+      "asig": "DR",
+      "prof": "IREN"
+     }
+    ],
+    "X3": [
+     {
+      "asig": "fr",
+      "prof": "PEPI"
+     },
+     {
+      "asig": "ce",
+      "prof": "CHAI"
+     }
+    ],
+    "J3": [
+     {
+      "asig": "fr",
+      "prof": "PEPI"
+     },
+     {
+      "asig": "ce",
+      "prof": "CHAI"
+     }
+    ],
+    "V3": [
+     {
+      "asig": "ed",
+      "prof": "ANTO"
+     }
+    ],
+    "L4": [
+     {
+      "asig": "le",
+      "prof": "VICT"
+     }
+    ],
+    "M4": [
+     {
+      "asig": "hc",
+      "prof": "CARM"
+     }
+    ],
+    "X4": [
+     {
+      "asig": "fi",
+      "prof": "MCAR"
+     }
+    ],
+    "J4": [
+     {
+      "asig": "ec",
+      "prof": "CHAI"
+     }
+    ],
+    "V4": [
+     {
+      "asig": "ec",
+      "prof": "CHAI"
+     }
+    ],
+    "L5": [
+     {
+      "asig": "ec",
+      "prof": "CHAI"
+     }
+    ],
+    "M5": [
+     {
+      "asig": "fi",
+      "prof": "MCAR"
+     }
+    ],
+    "X5": [
+     {
+      "asig": "le",
+      "prof": "VICT"
+     }
+    ],
+    "J5": [
+     {
+      "asig": "hc",
+      "prof": "CARM"
+     }
+    ],
+    "V5": [
+     {
+      "asig": "la",
+      "prof": "MARI"
+     },
+     {
+      "asig": "ms",
+      "prof": "MANU"
+     }
+    ],
+    "L6": [
+     {
+      "asig": "ec",
+      "prof": "CHAI"
+     }
+    ],
+    "M6": [
+     {
+      "asig": "fi",
+      "prof": "MCAR"
+     }
+    ],
+    "X6": [
+     {
+      "asig": "la",
+      "prof": "MARI"
+     },
+     {
+      "asig": "ms",
+      "prof": "MANU"
+     }
+    ],
+    "J6": [
+     {
+      "asig": "hc",
+      "prof": "CARM"
+     }
+    ],
+    "V6": [
+     {
+      "asig": "la",
+      "prof": "MARI"
+     },
+     {
+      "asig": "ms",
+      "prof": "MANU"
+     }
+    ]
+   }
+  },
+  "2BCA": {
+   "tutor": "BERN",
+   "horario": {
+    "L1": [
+     {
+      "asig": "dt",
+      "prof": "CHEM"
+     },
+     {
+      "asig": "qu",
+      "prof": "BERN"
+     }
+    ],
+    "M1": [
+     {
+      "asig": "in",
+      "prof": "MAJO"
+     }
+    ],
+    "X1": [
+     {
+      "asig": "dt",
+      "prof": "CHEM"
+     },
+     {
+      "asig": "qu",
+      "prof": "BERN"
+     }
+    ],
+    "J1": [
+     {
+      "asig": "in",
+      "prof": "MAJO"
+     }
+    ],
+    "V1": [
+     {
+      "asig": "le",
+      "prof": "MARI"
+     }
+    ],
+    "L2": [
+     {
+      "asig": "ms",
+      "prof": "MANU"
+     },
+     {
+      "asig": "fc",
+      "prof": "BERN"
+     }
+    ],
+    "M2": [
+     {
+      "asig": "ma",
+      "prof": "MANU"
+     },
+     {
+      "asig": "bi",
+      "prof": "SERG"
+     }
+    ],
+    "X2": [
+     {
+      "asig": "dt",
+      "prof": "CHEM"
+     },
+     {
+      "asig": "qu",
+      "prof": "BERN"
+     }
+    ],
+    "J2": [
+     {
+      "asig": "in",
+      "prof": "MAJO"
+     }
+    ],
+    "V2": [
+     {
+      "asig": "le",
+      "prof": "MARI"
+     }
+    ],
+    "L3": [
+     {
+      "asig": "ms",
+      "prof": "MANU"
+     },
+     {
+      "asig": "fc",
+      "prof": "BERN"
+     }
+    ],
+    "M3": [
+     {
+      "asig": "hf",
+      "prof": "MCAR"
+     }
+    ],
+    "X3": [
+     {
+      "asig": "ct",
+      "prof": "MARI"
+     },
+     {
+      "asig": "ct",
+      "prof": "CHEL"
+     },
+     {
+      "asig": "td",
+      "prof": "JLUI"
+     },
+     {
+      "asig": "eg",
+      "prof": "RAKE"
+     }
+    ],
+    "J3": [
+     {
+      "asig": "he",
+      "prof": "CARM"
+     }
+    ],
+    "V3": [
+     {
+      "asig": "ma",
+      "prof": "MANU"
+     },
+     {
+      "asig": "bi",
+      "prof": "SERG"
+     }
+    ],
+    "L4": [
+     {
+      "asig": "ma",
+      "prof": "MANU"
+     },
+     {
+      "asig": "bi",
+      "prof": "SERG"
+     }
+    ],
+    "M4": [
+     {
+      "asig": "ct",
+      "prof": "MARI"
+     },
+     {
+      "asig": "ct",
+      "prof": "CHEL"
+     },
+     {
+      "asig": "td",
+      "prof": "JLUI"
+     },
+     {
+      "asig": "pc",
+      "prof": "CHEM"
+     }
+    ],
+    "X4": [
+     {
+      "asig": "ct",
+      "prof": "MARI"
+     },
+     {
+      "asig": "ct",
+      "prof": "CHEL"
+     },
+     {
+      "asig": "td",
+      "prof": "JLUI"
+     },
+     {
+      "asig": "pc",
+      "prof": "CHEM"
+     }
+    ],
+    "J4": [
+     {
+      "asig": "he",
+      "prof": "CARM"
+     }
+    ],
+    "V4": [
+     {
+      "asig": "ms",
+      "prof": "MANU"
+     },
+     {
+      "asig": "fc",
+      "prof": "BERN"
+     }
+    ],
+    "L5": [
+     {
+      "asig": "ma",
+      "prof": "MANU"
+     },
+     {
+      "asig": "bi",
+      "prof": "SERG"
+     }
+    ],
+    "M5": [
+     {
+      "asig": "dt",
+      "prof": "CHEM"
+     },
+     {
+      "asig": "qu",
+      "prof": "BERN"
+     }
+    ],
+    "X5": [
+     {
+      "asig": "he",
+      "prof": "CARM"
+     }
+    ],
+    "J5": [
+     {
+      "asig": "ct",
+      "prof": "MARI"
+     },
+     {
+      "asig": "ct",
+      "prof": "CHEL"
+     },
+     {
+      "asig": "td",
+      "prof": "JLUI"
+     },
+     {
+      "asig": "eg",
+      "prof": "RAKE"
+     }
+    ],
+    "V5": [
+     {
+      "asig": "hf",
+      "prof": "MCAR"
+     }
+    ],
+    "L6": [
+     {
+      "asig": "he",
+      "prof": "CARM"
+     }
+    ],
+    "M6": [
+     {
+      "asig": "ms",
+      "prof": "MANU"
+     },
+     {
+      "asig": "fc",
+      "prof": "BERN"
+     }
+    ],
+    "X6": [
+     {
+      "asig": "re",
+      "prof": "RAFA"
+     }
+    ],
+    "J6": [
+     {
+      "asig": "le",
+      "prof": "MARI"
+     }
+    ],
+    "V6": [
+     {
+      "asig": "hf",
+      "prof": "MCAR"
+     }
+    ]
+   }
+  },
+  "2BCB": {
+   "tutor": "MCAR",
+   "horario": {
+    "L1": [
+     {
+      "asig": "le",
+      "prof": "MARI"
+     }
+    ],
+    "M1": [
+     {
+      "asig": "le",
+      "prof": "MARI"
+     }
+    ],
+    "X1": [
+     {
+      "asig": "ge",
+      "prof": "MCAR"
+     }
+    ],
+    "J1": [
+     {
+      "asig": "ee",
+      "prof": "CHAI"
+     }
+    ],
+    "V1": [
+     {
+      "asig": "in",
+      "prof": "MAJO"
+     }
+    ],
+    "L2": [
+     {
+      "asig": "in",
+      "prof": "MAJO"
+     }
+    ],
+    "M2": [
+     {
+      "asig": "le",
+      "prof": "MARI"
+     }
+    ],
+    "X2": [
+     {
+      "asig": "la",
+      "prof": "MARI"
+     },
+     {
+      "asig": "ms",
+      "prof": "MANU"
+     }
+    ],
+    "J2": [
+     {
+      "asig": "ee",
+      "prof": "CHAI"
+     }
+    ],
+    "V2": [
+     {
+      "asig": "ee",
+      "prof": "CHAI"
+     }
+    ],
+    "L3": [
+     {
+      "asig": "in",
+      "prof": "MAJO"
+     }
+    ],
+    "M3": [
+     {
+      "asig": "la",
+      "prof": "MARI"
+     },
+     {
+      "asig": "ms",
+      "prof": "MANU"
+     }
+    ],
+    "X3": [
+     {
+      "asig": "ct",
+      "prof": "MARI"
+     },
+     {
+      "asig": "ct",
+      "prof": "CHEL"
+     },
+     {
+      "asig": "td",
+      "prof": "JLUI"
+     },
+     {
+      "asig": "eg",
+      "prof": "RAKE"
+     }
+    ],
+    "J3": [
+     {
+      "asig": "la",
+      "prof": "MARI"
+     },
+     {
+      "asig": "ms",
+      "prof": "MANU"
+     }
+    ],
+    "V3": [
+     {
+      "asig": "ge",
+      "prof": "MCAR"
+     }
+    ],
+    "L4": [
+     {
+      "asig": "he",
+      "prof": "CARM"
+     }
+    ],
+    "M4": [
+     {
+      "asig": "ct",
+      "prof": "MARI"
+     },
+     {
+      "asig": "ct",
+      "prof": "CHEL"
+     },
+     {
+      "asig": "td",
+      "prof": "JLUI"
+     },
+     {
+      "asig": "pc",
+      "prof": "CHEM"
+     }
+    ],
+    "X4": [
+     {
+      "asig": "ct",
+      "prof": "MARI"
+     },
+     {
+      "asig": "ct",
+      "prof": "CHEL"
+     },
+     {
+      "asig": "td",
+      "prof": "JLUI"
+     },
+     {
+      "asig": "pc",
+      "prof": "CHEM"
+     }
+    ],
+    "J4": [
+     {
+      "asig": "la",
+      "prof": "MARI"
+     },
+     {
+      "asig": "ms",
+      "prof": "MANU"
+     }
+    ],
+    "V4": [
+     {
+      "asig": "ge",
+      "prof": "MCAR"
+     }
+    ],
+    "L5": [
+     {
+      "asig": "hf",
+      "prof": "MCAR"
+     }
+    ],
+    "M5": [
+     {
+      "asig": "ee",
+      "prof": "CHAI"
+     }
+    ],
+    "X5": [
+     {
+      "asig": "hf",
+      "prof": "MCAR"
+     }
+    ],
+    "J5": [
+     {
+      "asig": "ct",
+      "prof": "MARI"
+     },
+     {
+      "asig": "ct",
+      "prof": "CHEL"
+     },
+     {
+      "asig": "td",
+      "prof": "JLUI"
+     },
+     {
+      "asig": "eg",
+      "prof": "RAKE"
+     }
+    ],
+    "V5": [
+     {
+      "asig": "he",
+      "prof": "CARM"
+     }
+    ],
+    "L6": [
+     {
+      "asig": "ge",
+      "prof": "MCAR"
+     }
+    ],
+    "M6": [
+     {
+      "asig": "he",
+      "prof": "CARM"
+     }
+    ],
+    "X6": [
+     {
+      "asig": "hf",
+      "prof": "MCAR"
+     }
+    ],
+    "J6": [
+     {
+      "asig": "re",
+      "prof": "RAFA"
+     }
+    ],
+    "V6": [
+     {
+      "asig": "he",
+      "prof": "CARM"
+     }
+    ]
+   }
+  }
+ },
+ "permanencias": {
+  "PERM1": {
+   "L1": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "MCAR"
+    }
+   ],
+   "M1": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "SERG"
+    }
+   ],
+   "X1": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "MAJO"
+    }
+   ],
+   "J1": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "CARM"
+    }
+   ],
+   "V1": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "MUSI"
+    }
+   ],
+   "L2": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "MCAR"
+    }
+   ],
+   "M2": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "VICT"
+    }
+   ],
+   "X2": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "MCAR"
+    }
+   ],
+   "J2": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "ROCI"
+    }
+   ],
+   "V2": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "PEPI"
+    }
+   ],
+   "L3": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "SERG"
+    }
+   ],
+   "M3": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "JLUI"
+    }
+   ],
+   "X3": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "ROCI"
+    }
+   ],
+   "J3": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "OLGA"
+    }
+   ],
+   "V3": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "RAKE"
+    }
+   ],
+   "L4": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "MAJO"
+    }
+   ],
+   "M4": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "MCAR"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "PEPI"
+    }
+   ],
+   "X4": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "BERN"
+    },
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "PEPI"
+    }
+   ],
+   "J4": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "LUIS"
+    }
+   ],
+   "V4": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "MARI"
+    }
+   ],
+   "L5": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "PEPI"
+    }
+   ],
+   "M5": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "MARI"
+    }
+   ],
+   "X5": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "MUSI"
+    }
+   ],
+   "J5": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "MUSI"
+    }
+   ],
+   "V5": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "VICT"
+    }
+   ],
+   "L6": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "CHEM"
+    }
+   ],
+   "M6": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "ANTO"
+    }
+   ],
+   "X6": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "CHAI"
+    }
+   ],
+   "J6": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "MUSI"
+    }
+   ],
+   "V6": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "OLGA"
+    }
+   ]
+  },
+  "PERM2": {
+   "L1": [
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "RAKE"
+    }
+   ],
+   "M1": [
+    {
+     "codigo": "PA",
+     "tipo": "pastoral",
+     "prof": "CARM"
+    }
+   ],
+   "X1": [
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "CHAI"
+    }
+   ],
+   "J1": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "ANTO"
+    }
+   ],
+   "V1": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "MCAR"
+    }
+   ],
+   "L2": [
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "OLGA"
+    }
+   ],
+   "M2": [
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "JLUI"
+    },
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "PEPI"
+    }
+   ],
+   "X2": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "CHAI"
+    }
+   ],
+   "J2": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "ROR"
+    }
+   ],
+   "V2": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "CHEM"
+    }
+   ],
+   "L3": [
+    {
+     "codigo": "PA",
+     "tipo": "pastoral",
+     "prof": "CARM"
+    }
+   ],
+   "M3": [
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "MAJO"
+    }
+   ],
+   "X3": [
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "CHEM"
+    }
+   ],
+   "J3": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "JLUI"
+    }
+   ],
+   "V3": [
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "MARI"
+    }
+   ],
+   "L4": [
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "ROCI"
+    }
+   ],
+   "M4": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "BERN"
+    }
+   ],
+   "X4": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "ROR"
+    }
+   ],
+   "J4": [
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "SERG"
+    }
+   ],
+   "V4": [
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "ANTO"
+    }
+   ],
+   "L5": [
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "BERN"
+    }
+   ],
+   "M5": [
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "CARM"
+    }
+   ],
+   "X5": [
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "LUIS"
+    }
+   ],
+   "J5": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "LUIS"
+    }
+   ],
+   "V5": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "PEPI"
+    }
+   ],
+   "L6": [
+    {
+     "codigo": "CA",
+     "tipo": "calidad",
+     "prof": "SERG"
+    }
+   ],
+   "M6": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "IREN"
+    }
+   ],
+   "X6": [
+    {
+     "codigo": "gu",
+     "tipo": "guardia",
+     "prof": "RAKE"
+    }
+   ],
+   "J6": [
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "MCAR"
+    }
+   ],
+   "V6": [
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "MUSI"
+    }
+   ]
+  },
+  "PERM3": {
+   "L1": [
+    {
+     "codigo": "DI",
+     "tipo": "direccion",
+     "prof": "IREN"
+    }
+   ],
+   "M1": [
+    {
+     "codigo": "SE",
+     "tipo": "secretaria",
+     "prof": "RAFA"
+    }
+   ],
+   "X1": [
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "MANU"
+    }
+   ],
+   "J1": [],
+   "V1": [
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "IREN"
+    }
+   ],
+   "L2": [
+    {
+     "codigo": "DI",
+     "tipo": "direccion",
+     "prof": "IREN"
+    }
+   ],
+   "M2": [
+    {
+     "codigo": "GU",
+     "tipo": "guardia",
+     "prof": "LUIS"
+    }
+   ],
+   "X2": [
+    {
+     "codigo": "SE",
+     "tipo": "secretaria",
+     "prof": "RAFA"
+    }
+   ],
+   "J2": [
+    {
+     "codigo": "DI",
+     "tipo": "direccion",
+     "prof": "IREN"
+    }
+   ],
+   "V2": [
+    {
+     "codigo": "DI",
+     "tipo": "direccion",
+     "prof": "IREN"
+    }
+   ],
+   "L3": [
+    {
+     "codigo": "DI",
+     "tipo": "direccion",
+     "prof": "IREN"
+    }
+   ],
+   "M3": [
+    {
+     "codigo": "RL",
+     "tipo": "RL",
+     "prof": "CHEL"
+    }
+   ],
+   "X3": [
+    {
+     "codigo": "OR",
+     "tipo": "orientacion",
+     "prof": "ROR"
+    }
+   ],
+   "J3": [
+    {
+     "codigo": "SE",
+     "tipo": "secretaria",
+     "prof": "RAFA"
+    }
+   ],
+   "V3": [
+    {
+     "codigo": "co",
+     "tipo": "complementaria",
+     "prof": "VICT"
+    }
+   ],
+   "L4": [
+    {
+     "codigo": "SE",
+     "tipo": "secretaria",
+     "prof": "RAFA"
+    }
+   ],
+   "M4": [
+    {
+     "codigo": "OR",
+     "tipo": "orientacion",
+     "prof": "ROR"
+    }
+   ],
+   "X4": [
+    {
+     "codigo": "PA",
+     "tipo": "pastoral",
+     "prof": "CARM"
+    }
+   ],
+   "J4": [
+    {
+     "codigo": "OR",
+     "tipo": "orientacion",
+     "prof": "ROR"
+    }
+   ],
+   "V4": [
+    {
+     "codigo": "DI",
+     "tipo": "direccion",
+     "prof": "IREN"
+    }
+   ],
+   "L5": [
+    {
+     "codigo": "OR",
+     "tipo": "orientacion",
+     "prof": "ROR"
+    },
+    {
+     "codigo": "DI",
+     "tipo": "direccion",
+     "prof": "IREN"
+    }
+   ],
+   "M5": [
+    {
+     "codigo": "DI",
+     "tipo": "direccion",
+     "prof": "IREN"
+    }
+   ],
+   "X5": [
+    {
+     "codigo": "RL",
+     "tipo": "RL",
+     "prof": "CHEL"
+    }
+   ],
+   "J5": [
+    {
+     "codigo": "DI",
+     "tipo": "direccion",
+     "prof": "IREN"
+    }
+   ],
+   "V5": [
+    {
+     "codigo": "DI",
+     "tipo": "direccion",
+     "prof": "IREN"
+    }
+   ],
+   "L6": [],
+   "M6": [],
+   "X6": [
+    {
+     "codigo": "DI",
+     "tipo": "direccion",
+     "prof": "IREN"
+    }
+   ],
+   "J6": [
+    {
+     "codigo": "DI",
+     "tipo": "direccion",
+     "prof": "IREN"
+    }
+   ],
+   "V6": [
+    {
+     "codigo": "CO",
+     "tipo": "complementaria",
+     "prof": "RAFA"
+    }
+   ]
+  }
+ },
+ "dudas": []
+}
